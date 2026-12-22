@@ -1,0 +1,535 @@
+@@@ linkedin-y-tarjeta-nfc
+title: LinkedIn y tarjeta NFC: cómo combinarlos para multiplicar tus conexiones
+seo: LinkedIn + tarjeta NFC: cómo combinarlos | HolaTap
+desc: Cómo integrar LinkedIn con tu tarjeta de presentación NFC: enlazar tu perfil, cuándo usar el QR de LinkedIn, mensajes de conexión personalizados y por qué tu tarjeta no debe abrir solo LinkedIn.
+cat: networking
+product: pvc
+img: linkedin laptop professional
+alt: Profesional revisando su perfil en una laptop
+dek: LinkedIn es tu currículum público; tu tarjeta NFC es tu apretón de manos. Usados juntos, convierten un encuentro casual en una relación profesional duradera.
+tldr: LinkedIn es excelente para mantener relaciones, pero no todos tus prospectos lo usan activamente. | Tu tarjeta NFC debe abrir un perfil completo con LinkedIn como uno de varios enlaces, no solo LinkedIn. | El contacto en la agenda (teléfono, WhatsApp) suele generar respuestas más rápidas que una conexión en LinkedIn. | Después del encuentro, conecta en LinkedIn con un mensaje personalizado.
+---
+LinkedIn es la red profesional por excelencia y tiene su propio código QR para conectar en persona. Entonces, ¿para qué una tarjeta NFC? Porque resuelven problemas distintos, y juntos son mucho más poderosos.
+
+## Lo que LinkedIn hace bien
+
+- **Credibilidad**: tu experiencia, recomendaciones y publicaciones están a la vista.
+- **Relación a largo plazo**: tus contactos ven tus novedades y tú las suyas.
+- **Contenido**: publicar te posiciona como referente en tu tema.
+
+## Lo que LinkedIn no resuelve
+
+- **No todos lo usan.** Muchos dueños de negocio, compradores y clientes locales en México lo revisan poco o nada.
+- **No llega a la agenda.** Una conexión en LinkedIn no pone tu teléfono ni tu WhatsApp en su celular.
+- **Depende de que te acepten** y de que revisen sus notificaciones.
+- **Es de LinkedIn, no tuyo.** No controlas el formato ni ves métricas detalladas de quién llegó desde dónde.
+
+## Por qué tu tarjeta no debe abrir solo LinkedIn
+
+Algunas personas programan su tarjeta NFC para abrir directamente su perfil de LinkedIn. Es mejor que nada, pero desperdicia el potencial:
+
+| Tarjeta que abre solo LinkedIn | Tarjeta que abre tu perfil HolaTap |
+|---|---|
+| Requiere app o sesión iniciada para verse completo | Se abre en cualquier navegador |
+| No guarda tu contacto en la agenda | Botón de guardar contacto completo |
+| Sin WhatsApp directo | WhatsApp, correo, teléfono a un toque |
+| Sin formulario de leads | Formulario que llega a tu bandeja |
+| Sin métricas propias | Visitas, taps y clics en tu plataforma |
+| LinkedIn como único destino | LinkedIn como uno de tus enlaces |
+
+> LinkedIn es un gran destino. Tu tarjeta debe ser el punto de partida que lleve a todos tus destinos.
+
+## Cómo combinarlos paso a paso
+
+### 1. Agrega LinkedIn a tu perfil digital
+
+Como un botón más, en una posición visible si tu público es corporativo.
+
+### 2. En el encuentro, comparte tu tarjeta
+
+Un toque: te guardan con foto, teléfono y correo, y ven tu LinkedIn si quieren.
+
+### 3. Después, conecta con un mensaje personalizado
+
+> "Hola, Andrés. Fue un gusto conocerte en el foro de logística. Me quedé con tu idea sobre rutas compartidas; te comparto un artículo que te puede interesar."
+
+### 4. Publica sobre el evento
+
+Un post sobre lo que aprendiste, etiquetando a ponentes o personas que conociste (con su permiso), te mantiene presente.
+
+### 5. Revisa tus métricas
+
+En tu plataforma HolaTap puedes ver cuántas personas hicieron clic en tu LinkedIn desde tu perfil. Si casi nadie lo hace, quizá tu público prefiere WhatsApp: muévelo de lugar.
+
+[[cta]]
+
+## Ideas para tu perfil de LinkedIn
+
+- Usa la **misma foto** que en tu perfil digital, para que te reconozcan.
+- Incluye en tu sección de contacto el **enlace a tu perfil HolaTap**.
+- Escribe un titular que diga **qué resuelves**, no solo tu puesto.
+
+Más ideas de marca personal en [marca personal: cómo construirla y llevarla en el bolsillo](@branding-personal).
+
+?? ¿Puedo poner mi LinkedIn en mi tarjeta NFC?
+Sí. Lo ideal es que la tarjeta abra tu perfil digital completo, con LinkedIn como uno de los enlaces.
+
+?? ¿Es mejor el QR de LinkedIn o una tarjeta NFC?
+El QR de LinkedIn solo crea una conexión en esa red. Una tarjeta NFC guarda tu contacto en la agenda y muestra todos tus canales.
+
+?? ¿Qué escribo al conectar en LinkedIn después de un evento?
+Un mensaje breve que mencione dónde se conocieron y algo específico de la conversación.
+
+?? ¿Cómo sé si mis contactos visitan mi LinkedIn desde mi tarjeta?
+La plataforma de HolaTap muestra los clics por enlace, incluido LinkedIn.
+
+@@@ whatsapp-business-tarjeta-nfc
+title: WhatsApp Business y tu tarjeta NFC: del toque a la conversación en segundos
+seo: WhatsApp Business y tarjeta NFC: guía con plantillas
+desc: Cómo conectar tu tarjeta de presentación NFC con WhatsApp Business: enlaces wa.me, mensajes predefinidos, catálogo, respuestas rápidas y plantillas para dar seguimiento a prospectos.
+cat: networking
+product: pvc
+img: whatsapp chat phone
+alt: Celular con una conversación de chat abierta
+dek: En México, buena parte de las ventas empiezan con un "Hola, me interesa". Si tu tarjeta lleva a tus prospectos directo a tu WhatsApp con un mensaje ya escrito, eliminas el paso donde más gente se pierde.
+tldr: WhatsApp es uno de los canales de comunicación comercial más usados en México. | Un botón de WhatsApp en tu perfil con mensaje predefinido elimina la fricción de iniciar la conversación. | WhatsApp Business agrega catálogo, respuestas rápidas, etiquetas y mensajes de bienvenida. | Combina el contacto guardado en la agenda con WhatsApp para un seguimiento natural.
+---
+Si vendes en México, probablemente gran parte de tu negocio pasa por WhatsApp. Cotizaciones, citas, seguimiento, cierres. Tiene sentido que tu tarjeta de presentación lleve directo ahí.
+
+## Por qué WhatsApp y no solo el teléfono
+
+- **Es asíncrono**: el cliente escribe cuando puede y tú respondes cuando puedes.
+- **Es visual**: puedes mandar fotos, catálogos, ubicaciones y documentos.
+- **Es el canal que ya usan**: no tienen que instalar nada ni cambiar hábitos.
+- **Deja registro**: la conversación queda guardada para ambos.
+
+## Cómo funciona el enlace directo
+
+WhatsApp permite crear enlaces del tipo **wa.me/521XXXXXXXXXX** que abren una conversación contigo. Puedes añadir un mensaje predefinido para que el cliente solo presione enviar:
+
+> wa.me/52155XXXXXXXX?text=Hola%2C%20te%20conoc%C3%AD%20en%20la%20expo
+
+En tu perfil HolaTap, el botón de WhatsApp hace esto por ti: un toque y se abre el chat.
+
+> Cada paso que eliminas entre "me interesa" y "te escribí" aumenta la probabilidad de que la conversación suceda.
+
+## WhatsApp Business: funciones que vale la pena usar
+
+La app gratuita **WhatsApp Business** agrega herramientas pensadas para negocios:
+
+| Función | Para qué sirve |
+|---|---|
+| Perfil de empresa | Dirección, horario, sitio web, descripción |
+| Catálogo | Mostrar productos o servicios con fotos y precios |
+| Mensaje de bienvenida | Responder automáticamente al primer mensaje |
+| Mensaje de ausencia | Avisar fuera de horario |
+| Respuestas rápidas | Atajos para mensajes frecuentes |
+| Etiquetas | Clasificar chats: nuevo cliente, cotización enviada, pagado |
+
+## La combinación ganadora: agenda + WhatsApp
+
+Cuando alguien toca tu tarjeta y presiona "Guardar contacto", tu nombre y foto quedan en su agenda. Eso tiene un efecto directo en WhatsApp: **aparecerás con tu nombre y foto** en su lista de chats, en lugar de un número desconocido. Tus mensajes de seguimiento se reconocen y se abren. Lo explicamos en [vCard: por qué "Guardar contacto" vale más que un número](@guardar-contacto-vcard).
+
+[[cta]]
+
+## Plantillas de seguimiento por WhatsApp
+
+### Después de un evento
+
+> "Hola, Paola. Soy Luis, nos conocimos ayer en el congreso de franquicias. Te comparto el catálogo que te comenté. ¿Te funciona una llamada rápida el miércoles?"
+
+### Después de una visita
+
+> "Hola, Sr. Ramírez. Gracias por recibirme hoy. Como acordamos, le envío la cotización. Quedo atento a sus comentarios; si le parece, le marco el viernes para resolver dudas."
+
+### Recordatorio amable
+
+> "Hola, Carla. Te escribo para ver si pudiste revisar la propuesta. Si te ayuda, puedo ajustarla a otro volumen. ¡Quedo pendiente!"
+
+### Pedir una reseña
+
+> "Hola, Fernanda. Fue un gusto atenderte. Si te quedaste contenta con el servicio, nos ayudaría mucho tu opinión en Google: [enlace]. ¡Gracias!"
+
+Para reseñas en el local, una [tarjeta de reseñas de Google](/tarjeta-resenas-google.html) es todavía más práctica.
+
+## Buenas prácticas
+
+- **Responde rápido**, aunque sea para decir "lo reviso y te contesto hoy".
+- **No envíes audios largos** sin preguntar.
+- **Respeta horarios**: evita escribir muy tarde o en fin de semana salvo que el cliente lo haya iniciado.
+- **No agregues a grupos** sin permiso.
+- **Pide permiso** antes de enviar promociones recurrentes.
+
+Más sobre seguimiento en [la regla de las 24 horas](@seguimiento-despues-evento).
+
+?? ¿Puedo poner mi WhatsApp en mi tarjeta NFC?
+Sí. Tu perfil HolaTap incluye un botón que abre una conversación de WhatsApp contigo con un toque.
+
+?? ¿Qué es un enlace wa.me?
+Un enlace oficial de WhatsApp que abre un chat con un número específico, con la opción de incluir un mensaje predefinido.
+
+?? ¿Necesito WhatsApp Business?
+No es obligatorio, pero sus funciones de catálogo, respuestas rápidas y etiquetas ayudan mucho a vender.
+
+?? ¿Por qué es importante que me guarden en la agenda?
+Porque así tus mensajes aparecen con tu nombre y foto, y es más probable que los abran.
+
+@@@ guardar-contacto-vcard
+title: vCard: qué es y por qué "Guardar contacto" vale más que un número de teléfono
+seo: ¿Qué es una vCard? Por qué importa guardar el contacto
+desc: Qué es una vCard (.vcf), qué datos contiene, cómo funciona el botón de guardar contacto de una tarjeta NFC y por qué estar en la agenda de tu cliente cambia tus ventas.
+cat: networking
+product: pvc
+img: phone contacts list
+alt: Lista de contactos en la pantalla de un celular
+dek: Un número escrito en una servilleta se pierde. Un contacto guardado con nombre, foto, empresa y correo se queda. La diferencia tiene nombre técnico: vCard. Y tiene impacto directo en tus ventas.
+tldr: Una vCard es un archivo estándar (.vcf) que contiene los datos de un contacto. | El botón "Guardar contacto" de una tarjeta NFC descarga tu vCard completa a la agenda del otro. | Estar guardado con nombre y foto hace que tus llamadas y mensajes se reconozcan y se respondan. | Al vivir en tu perfil, tu vCard siempre está actualizada.
+---
+Piensa en las últimas tarjetas de papel que recibiste. ¿Cuántas capturaste en tu agenda? Probablemente pocas. Y las que no capturaste, para efectos prácticos, no existen. Ese es el problema que resuelve la vCard.
+
+## Qué es una vCard
+
+Una **vCard** es un formato estándar para intercambiar información de contacto. Es un archivo de texto con extensión **.vcf** que cualquier celular, cliente de correo o sistema de contactos puede importar. Existe desde los años noventa y su versión más reciente está definida en el estándar **RFC 6350** (vCard 4.0), aunque las versiones 2.1 y 3.0 siguen siendo muy comunes.
+
+## Qué datos puede contener
+
+- Nombre y apellidos.
+- Foto.
+- Empresa y puesto.
+- Teléfonos (móvil, oficina).
+- Correos electrónicos.
+- Dirección.
+- Sitio web y redes sociales.
+- Notas.
+
+Todo eso entra a la agenda del otro con un toque, en los campos correctos.
+
+## Cómo funciona en una tarjeta NFC
+
+1. La persona acerca su celular a tu tarjeta.
+2. Se abre tu perfil digital.
+3. Toca **"Guardar contacto"**.
+4. Su celular descarga tu vCard y le ofrece agregarla a sus contactos.
+5. Confirma y quedas guardado con todos tus datos y tu foto.
+
+¿Por qué no guardar la vCard directamente en el chip? Porque el chip tiene poca memoria y no se puede actualizar sin reprogramarlo. Al servirla desde tu perfil, **tu vCard siempre está al día**. Lo explicamos en [NDEF explicado](@ndef-explicado).
+
+> Estar en la agenda de alguien es la diferencia entre ser "un número desconocido" y ser "Diego Garza, HolaTap" cuando le llamas o le escribes.
+
+## Por qué importa tanto para vender
+
+### Tus llamadas se contestan
+
+Muchas personas no contestan números desconocidos por miedo a llamadas de spam. Si estás guardado, tu nombre aparece en pantalla.
+
+### Tus mensajes se reconocen
+
+En WhatsApp, apareces con nombre y foto. Más en [WhatsApp Business y tu tarjeta NFC](@whatsapp-business-tarjeta-nfc).
+
+### Te encuentran cuando te necesitan
+
+Semanas después, cuando el cliente esté listo, buscará "Diego" o "HolaTap" en su agenda. Si tu tarjeta de papel se perdió, no te encontrará.
+
+### Es menos trabajo para tu cliente
+
+No tiene que teclear nada ni corregir errores de dedo.
+
+## vCard en papel vs. vCard en perfil
+
+| | Tarjeta de papel | vCard dentro de un chip | vCard desde tu perfil |
+|---|---|---|---|
+| Llega a la agenda | Solo si la capturan a mano | Sí | Sí |
+| Incluye foto | No | Difícil por espacio | Sí |
+| Se actualiza | No | Reprogramando | Al instante |
+| Métricas | No | No | Sí |
+
+[[cta]]
+
+## Consejos para tu vCard
+
+- **Foto clara** de tu rostro: es lo que verán en llamadas y chats.
+- **Nombre como quieres que te busquen**: incluye tu empresa en el campo correspondiente.
+- **Un solo móvil principal**, para evitar confusiones.
+- **Correo profesional.**
+- **Actualízala** cuando cambies algo: en HolaTap, desde la plataforma.
+
+?? ¿Qué es un archivo .vcf?
+Es un archivo vCard: un formato estándar para guardar e intercambiar información de contacto entre teléfonos y aplicaciones.
+
+?? ¿La vCard funciona en iPhone y Android?
+Sí. Ambos sistemas importan archivos vCard a la agenda.
+
+?? ¿Mi vCard se actualiza si cambio mi número?
+La vCard de tu perfil HolaTap, sí: los próximos que te guarden recibirán tus datos nuevos. Quien ya te guardó conserva la versión anterior en su agenda, aunque siempre puede volver a tu perfil desde tu enlace.
+
+?? ¿Puedo incluir mi foto en la vCard?
+Sí. Tu perfil HolaTap incluye tu foto en el contacto que se guarda.
+
+@@@ vender-mas-tarjeta-nfc
+title: 9 formas de vender más con una tarjeta NFC (más allá de compartir tu contacto)
+seo: 9 formas de vender más con una tarjeta NFC | HolaTap
+desc: Estrategias concretas para convertir tu tarjeta NFC en una herramienta de ventas: perfil optimizado, captura de leads, métricas, perfiles por campaña, seguimiento y más.
+cat: networking
+product: plataforma
+img: sales team meeting
+alt: Equipo de ventas reunido revisando resultados
+dek: Muchas personas compran una tarjeta NFC, la usan para compartir su contacto y ahí se quedan. Eso es aprovechar el 20%. Estas nueve tácticas te ayudan a sacarle el 80% restante.
+tldr: Optimiza tu perfil para una acción principal: guardar contacto, escribir o dejar datos. | Usa el formulario de leads para capturar a quienes no están listos para escribirte. | Cambia tu perfil según el evento o la campaña. | Revisa tus métricas cada semana y ajusta según lo que funciona.
+---
+Una tarjeta NFC impresiona en el primer toque. Pero el valor real no está en el "¡wow!", sino en lo que pasa después. Estas son las nueve formas en que nuestros clientes más exitosos usan su tarjeta para vender.
+
+## 1. Define una acción principal
+
+¿Qué quieres que haga la persona al abrir tu perfil? Para la mayoría, es **guardar tu contacto** o **escribirte por WhatsApp**. Pon esa acción arriba, grande y clara. Todo lo demás, debajo. Más en [perfil digital: los 10 elementos que convierten](@perfil-digital-que-incluir).
+
+## 2. Activa el formulario de leads
+
+No todos van a escribirte en el momento. Un formulario sencillo ("Déjame tus datos y te contacto") captura a los interesados que no están listos. En HolaTap, esos datos llegan a tu bandeja de leads con nombre, correo, teléfono y mensaje.
+
+## 3. Cambia tu perfil según la ocasión
+
+Tu perfil no es estático. Antes de una expo, destaca el producto que vas a presentar. Antes de una reunión con un restaurante, sube tu caso de éxito con restaurantes. Después, regrésalo a la normalidad. Ninguna tarjeta de papel puede hacer eso.
+
+## 4. Mide cada evento
+
+Después de cada evento, revisa en tu plataforma:
+
+- Visitas al perfil ese día.
+- Taps NFC (interacciones presenciales).
+- Clics por enlace.
+- Leads nuevos.
+
+Con el tiempo sabrás qué eventos valen la pena y cuáles no.
+
+> Lo que no se mide no se puede mejorar. Por primera vez, tu tarjeta de presentación se puede medir.
+
+## 5. Reordena tus enlaces según los datos
+
+Si descubres que nadie abre tu LinkedIn pero todos abren tu catálogo, sube el catálogo. Si WhatsApp tiene cinco veces más clics que el correo, ponlo primero. Los datos te dicen qué prefiere tu cliente.
+
+## 6. Da seguimiento con contexto
+
+Cuando un lead llega a tu bandeja, escribe en menos de 24 horas mencionando dónde se conocieron. Plantillas en [la regla de las 24 horas](@seguimiento-despues-evento).
+
+## 7. Úsala en tu punto de venta
+
+Si tienes local, una tarjeta en el mostrador que abra tu catálogo o tus reseñas sigue trabajando aunque no estés. Y una [tarjeta de reseñas de Google](/tarjeta-resenas-google.html) ayuda a que tus clientes satisfechos te recomienden.
+
+## 8. Llévala a lo digital con el QR
+
+El QR de tu tarjeta abre el mismo perfil. Úsalo en tu firma de correo, en presentaciones, en tus redes o en una diapositiva al final de una charla. Todas esas visitas se suman a tus métricas.
+
+## 9. Equipa a todo tu equipo
+
+Si vendes con un equipo, la tarjeta NFC escala: imagen uniforme, perfiles individuales y leads de todos en un panel. Explicado en [tarjetas NFC para equipos de ventas](@tarjeta-nfc-para-vendedores).
+
+[[cta]]
+
+## Lo que no debes hacer
+
+- Dejar tu perfil sin foto o con enlaces rotos.
+- Llenarlo de botones sin orden.
+- No revisar nunca tus métricas.
+- No dar seguimiento a los leads.
+
+?? ¿Una tarjeta NFC realmente ayuda a vender?
+Sí, cuando se usa como herramienta: perfil optimizado, captura de leads, métricas y seguimiento. Sola, solo comparte un contacto.
+
+?? ¿Qué métricas puedo ver?
+En la plataforma de HolaTap: visitas al perfil, taps NFC, clics por enlace y leads con datos.
+
+?? ¿Puedo cambiar mi perfil para cada evento?
+Sí. Editas tu perfil desde la plataforma y el siguiente toque ya muestra el cambio.
+
+?? ¿Quién ve mis leads?
+Tú, en tu bandeja. Si es una cuenta de equipo, también el administrador del equipo.
+
+@@@ networking-mexico-eventos
+title: Dónde hacer networking en México: cámaras, expos, coworkings y comunidades
+seo: Dónde hacer networking en México: guía práctica | HolaTap
+desc: Los mejores lugares para hacer networking en México: cámaras empresariales, expos y ferias sectoriales, congresos, coworkings, comunidades de emprendimiento y eventos de tu industria.
+cat: networking
+product: pvc
+img: mexico city business skyline
+alt: Edificios de negocios en una ciudad de México
+dek: Saber hacer networking sirve de poco si no sabes dónde. Esta es una guía de los espacios donde se hacen negocios en México y cómo aprovechar cada uno.
+tldr: Las cámaras y organismos empresariales ofrecen eventos, comités y vinculación con empresas de tu sector. | Las expos y ferias sectoriales concentran compradores en pocos días. | Coworkings y comunidades de emprendimiento son ideales para pymes y freelancers. | En cualquier espacio, lleva una forma rápida de compartir tu contacto y un plan de seguimiento.
+---
+México tiene un ecosistema de negocios enorme y diverso. Desde grandes recintos de exposiciones hasta reuniones de comunidad en un café. Cada espacio tiene su dinámica y su forma de aprovecharse.
+
+## Cámaras y organismos empresariales
+
+Organizaciones como las **cámaras nacionales de comercio** (CANACO) locales, la **COPARMEX**, la **CANACINTRA** y las cámaras sectoriales (construcción, restaurantes, tecnología, entre muchas otras) organizan:
+
+- Desayunos y reuniones de socios.
+- Comités por sector o tema.
+- Ruedas de negocios y vinculación con grandes empresas.
+- Capacitaciones.
+
+**Cómo aprovecharlas:** participa en un comité, no solo en los eventos grandes. Las relaciones se construyen con constancia, viendo a las mismas personas mes con mes.
+
+## Expos y ferias sectoriales
+
+Los grandes recintos de las principales ciudades del país, como la Ciudad de México, Guadalajara y Monterrey, albergan cada año expos de construcción, alimentos, manufactura, tecnología, salud, belleza, franquicias y muchos sectores más.
+
+**Cómo aprovecharlas:**
+
+- Revisa la lista de expositores antes y elige a quién visitar.
+- Si expones, prepara tu sistema de captura de leads. Guía en [cómo capturar leads en ferias y expos](@captura-de-leads-en-ferias).
+- Si visitas, lleva tu tarjeta y un pitch claro. Ver [elevator pitch](@elevator-pitch).
+
+## Congresos y conferencias
+
+Eventos de asociaciones profesionales (médicas, legales, contables, de recursos humanos, marketing) y congresos de la industria.
+
+**Cómo aprovecharlos:** las pausas de café y las comidas son el verdadero espacio de networking. Haz preguntas a los ponentes al final y da seguimiento en LinkedIn.
+
+## Coworkings
+
+Los espacios de trabajo compartido se multiplicaron en las ciudades mexicanas y muchos organizan eventos para su comunidad.
+
+**Cómo aprovecharlos:** preséntate con tus vecinos de escritorio, participa en eventos internos y ofrece ayuda. Muchas colaboraciones nacen ahí.
+
+## Comunidades de emprendimiento e innovación
+
+Incubadoras, aceleradoras, universidades y comunidades de emprendedores organizan demo days, meetups y talleres.
+
+**Cómo aprovecharlas:** ve con la intención de aportar, no solo de vender. La reputación en estas comunidades viaja rápido.
+
+## Grupos de referidos
+
+Grupos que se reúnen semanal o quincenalmente con la dinámica de recomendarse negocios entre miembros de giros distintos.
+
+**Cómo aprovecharlos:** son disciplinados y requieren compromiso, pero bien aprovechados generan un flujo constante de referidos.
+
+> El mejor lugar para hacer networking no es el más grande, sino donde está tu cliente ideal y al que puedes volver con constancia.
+
+[[cta|Lleva tu contacto a cualquier evento.|Una tarjeta HolaTap no se acaba, no se queda en la oficina y te dice qué evento generó más interés.]]
+
+## Tabla rápida: qué espacio elegir
+
+| Si eres… | Prioriza |
+|---|---|
+| Pyme B2B | Cámaras sectoriales y expos de tu industria |
+| Freelancer o creativo | Coworkings y comunidades |
+| Profesionista (médico, abogado, contador) | Colegios profesionales y congresos |
+| Startup | Comunidades de emprendimiento y demo days |
+| Negocio local | Cámaras de comercio locales y grupos de referidos |
+
+## En todos: la misma disciplina
+
+1. Objetivo claro.
+2. Forma rápida y memorable de compartir tu contacto.
+3. Notas después de cada conversación.
+4. Seguimiento en 24 horas.
+5. Medir qué espacios te traen resultados.
+
+La guía completa de cómo comportarte en el evento está en [cómo hacer networking en eventos y ferias](@networking-eventos-guia).
+
+?? ¿Dónde puedo hacer networking en México?
+En cámaras y organismos empresariales, expos sectoriales, congresos, coworkings, comunidades de emprendimiento y grupos de referidos.
+
+?? ¿Vale la pena afiliarse a una cámara empresarial?
+Depende de tu sector y objetivos. Su valor aumenta si participas activamente en comités y eventos, no solo si pagas la cuota.
+
+?? ¿Qué llevo a una expo?
+Un objetivo claro, una forma rápida de compartir tu contacto como una tarjeta NFC, un pitch breve y un plan de seguimiento.
+
+?? ¿Cómo sé qué evento me funciona mejor?
+Mide: compara las visitas, leads y ventas que te generó cada evento.
+
+@@@ tarjeta-nfc-para-vendedores
+title: Tarjetas NFC para equipos de ventas: el playbook completo
+seo: Tarjetas NFC para equipos de ventas: playbook | HolaTap
+desc: Cómo implementar tarjetas NFC en un equipo de ventas: diseño corporativo, perfiles individuales, capacitación, métricas por vendedor, gestión de leads y manejo de la rotación de personal.
+cat: networking
+product: equipos
+img: corporate sales team office
+alt: Equipo de ventas corporativo trabajando en una oficina
+dek: Darle una tarjeta NFC a cada vendedor es fácil. Convertirla en un sistema que genere datos, leads y una imagen impecable requiere un plan. Este es el nuestro.
+tldr: Un equipo con tarjetas NFC tiene imagen uniforme, datos siempre actualizados y leads de todos en un panel. | Define un diseño corporativo, una estructura de perfil común y lineamientos de uso. | Capacita al equipo en una frase de entrega y en el seguimiento de leads. | Usa las métricas por persona para entrenar, no solo para vigilar.
+---
+Cuando una empresa equipa a su fuerza de ventas con tarjetas NFC, pasa algo interesante: la tarjeta deja de ser un accesorio personal y se convierte en **un sistema comercial**. Para que funcione, conviene implementarla con método.
+
+## Por qué tiene sentido para un equipo
+
+| Problema con tarjetas de papel | Solución con tarjetas NFC |
+|---|---|
+| Cada vendedor imprime "a su manera" | Diseño corporativo idéntico para todos |
+| Cambios de puesto o teléfono obligan a reimprimir | Se actualiza el perfil; la tarjeta sigue |
+| Cuando alguien se va, sus tarjetas se tiran | La tarjeta se reasigna al nuevo integrante |
+| No sabes qué genera cada vendedor en campo | Visitas, taps y leads por persona |
+| Los leads se quedan en libretas personales | Leads en un panel central |
+
+## Paso 1: diseño corporativo
+
+Define con tu equipo de marca un diseño único: logo, colores, tipografía. Cada tarjeta lleva el nombre y puesto de la persona, pero todas se ven como parte de la misma familia. Puedes combinar materiales: [metal para dirección y PVC para el equipo](@tarjeta-pvc-vs-metal).
+
+## Paso 2: estructura de perfil común
+
+Acuerden qué elementos lleva cada perfil y en qué orden:
+
+1. Foto profesional con lineamientos (fondo, encuadre).
+2. Nombre, puesto y empresa.
+3. Guardar contacto.
+4. WhatsApp individual.
+5. Catálogo o sitio corporativo.
+6. Formulario de leads.
+7. Redes corporativas.
+
+Así todos ofrecen la misma experiencia y la marca se ve consistente.
+
+## Paso 3: carga de datos
+
+Envía una hoja de cálculo con nombre, puesto, teléfono y correo de cada persona. En HolaTap, cada tarjeta llega con su perfil configurado. Detalles en [para equipos y empresas](/para-equipos.html).
+
+## Paso 4: capacitación (30 minutos bastan)
+
+- **Cómo entregarla**: *"Te comparto mi contacto, acerca tu celular aquí; si no reacciona, escanea el código."*
+- **Dónde está la antena**: arriba en iPhone, al centro en Android. Ver [cómo usar tu tarjeta NFC](@como-usar-tarjeta-nfc).
+- **Cómo revisar sus leads** en la plataforma.
+- **Plazo de seguimiento**: 24 horas para leads nuevos.
+
+> La tecnología no vende sola. Un equipo que sabe entregar la tarjeta y dar seguimiento convierte mucho más que uno que solo la carga en la cartera.
+
+## Paso 5: mide y entrena
+
+Con el panel de equipo puedes ver la actividad de cada integrante. Úsalo para:
+
+- **Detectar buenas prácticas**: ¿quién genera más leads y qué hace diferente?
+- **Apoyar a quien se queda atrás**: quizá no está usando la tarjeta o su perfil necesita ajustes.
+- **Evaluar eventos y campañas**.
+
+Usa los datos para entrenar y reconocer, no solo para vigilar. Un equipo que se siente espiado deja de usar la herramienta.
+
+[[cta]]
+
+## Paso 6: gestiona la rotación
+
+Cuando alguien deja la empresa:
+
+1. Desde el panel, actualizas o reasignas su perfil.
+2. La tarjeta física puede entregarse a quien tome su lugar, con el perfil actualizado.
+3. Los contactos que esa persona generó quedan en el historial de la empresa.
+
+Hablamos del costo oculto de la rotación en [tarjetas cuando entra o sale alguien del equipo](@onboarding-empleados-tarjetas).
+
+## Indicadores que vale la pena revisar
+
+- Visitas al perfil por vendedor por semana.
+- Taps NFC por evento.
+- Leads generados por vendedor.
+- Tiempo promedio de primer seguimiento.
+- Leads que avanzan a cotización o venta (en tu CRM).
+
+?? ¿Cómo implemento tarjetas NFC en mi equipo?
+Define un diseño corporativo, una estructura de perfil común, carga los datos del equipo, capacita en entrega y seguimiento y mide resultados.
+
+?? ¿Puedo ver la actividad de cada vendedor?
+Sí. El panel de equipo de HolaTap muestra la actividad de los perfiles de tu equipo.
+
+?? ¿Qué pasa cuando un vendedor se va?
+Actualizas o reasignas su perfil desde el panel y la tarjeta puede usarla la persona que tome su lugar.
+
+?? ¿Hay precio especial para equipos?
+Sí. A partir de 10 tarjetas preparamos una cotización especial para tu equipo.

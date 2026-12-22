@@ -1,0 +1,589 @@
+@@@ como-elegir-tarjeta-nfc
+title: Cómo elegir una tarjeta NFC: checklist de 12 puntos antes de comprar
+seo: Cómo elegir una tarjeta NFC: checklist de 12 puntos
+desc: Checklist para elegir una tarjeta de presentación NFC: perfil editable, QR, compatibilidad, guardar contacto, leads, métricas, diseño, material, equipos, privacidad, costos y soporte.
+cat: guias
+product: pvc
+img: checklist clipboard
+alt: Lista de verificación sobre una tabla con pluma
+dek: Hay tarjetas NFC desde muy baratas hasta muy caras, y por fuera todas se parecen. Lo que las distingue está en lo que no se ve. Usa esta lista antes de decidir.
+tldr: Lo más importante: perfil editable sin reprogramar, QR de respaldo y botón de guardar contacto. | Para vender, busca formulario de leads y métricas de visitas, taps y clics. | Revisa diseño, material, pruebas de compatibilidad y gestión de equipos. | Pregunta por costos recurrentes, privacidad y qué pasa si cambias de proveedor.
+---
+Comprar una tarjeta NFC parece sencillo hasta que comparas opciones. Algunas son stickers programados con tu contacto; otras, sistemas completos con plataforma. Esta lista te ayuda a saber exactamente qué estás comprando.
+
+## Funcionalidad básica
+
+### 1. ¿El perfil es editable sin reprogramar la tarjeta?
+
+Si la tarjeta guarda tus datos directamente en el chip, cada cambio implica reprogramarla. Lo ideal es que abra un **perfil en línea** que editas desde una plataforma. Ver [qué es un chip NFC](@que-es-un-chip-nfc).
+
+### 2. ¿Incluye código QR?
+
+Sin QR, pierdes a quien tiene un teléfono sin NFC o con NFC desactivado. Ver [código QR vs. NFC](@qr-vs-nfc).
+
+### 3. ¿Funciona en iPhone y Android sin apps?
+
+Pregunta si el proveedor **prueba cada tarjeta** en ambos sistemas antes de enviarla.
+
+### 4. ¿Tiene botón de guardar contacto?
+
+Que tu información llegue completa a la agenda del otro, con foto. Ver [vCard: por qué "Guardar contacto" vale más](@guardar-contacto-vcard).
+
+## Herramientas de venta
+
+### 5. ¿Captura leads?
+
+Un formulario en tu perfil para que el prospecto deje sus datos, que lleguen a una bandeja.
+
+### 6. ¿Muestra métricas?
+
+Visitas, taps NFC y clics por enlace. Sin métricas, no sabes si funciona.
+
+## Diseño y material
+
+### 7. ¿El diseño es personalizado y lo apruebas antes?
+
+Tu logo, tus colores y una propuesta para revisar antes de producir.
+
+### 8. ¿Qué materiales ofrecen?
+
+PVC a color para el día a día; metal para un posicionamiento premium. Ver [tarjeta NFC de PVC o de metal](@tarjeta-pvc-vs-metal).
+
+## Equipos y empresas
+
+### 9. ¿Hay gestión de equipo?
+
+Si son varias personas: diseño uniforme, panel de administración, reasignación de tarjetas y leads de todos en un lugar. Ver [tarjetas NFC para equipos de ventas](@tarjeta-nfc-para-vendedores).
+
+## Letra chica
+
+### 10. ¿Hay costos recurrentes?
+
+Algunas soluciones cobran mensualidad por el perfil o la plataforma. No es malo en sí, pero debes saberlo. Ver [¿mensualidad o pago único?](@tarjeta-nfc-sin-mensualidad).
+
+### 11. ¿Cómo manejan la privacidad?
+
+¿Qué datos registran de las visitas? ¿Identifican a quien abre tu perfil? ¿Tienen aviso de privacidad?
+
+### 12. ¿Qué pasa si quieres cambiar algo o tienes un problema?
+
+Soporte, tiempos de respuesta y qué sucede si pierdes la tarjeta.
+
+> Una tarjeta NFC barata que solo guarda tu contacto y una tarjeta con perfil, QR, leads y métricas no son el mismo producto, aunque se vean igual.
+
+## Resumen rápido
+
+| Punto | Imprescindible | Muy recomendable |
+|---|---|---|
+| Perfil editable | ✔ | |
+| QR de respaldo | ✔ | |
+| iPhone y Android sin apps | ✔ | |
+| Guardar contacto | ✔ | |
+| Leads | | ✔ |
+| Métricas | | ✔ |
+| Diseño personalizado | | ✔ |
+| Gestión de equipo | | Si son varios |
+| Transparencia en costos | ✔ | |
+
+[[cta|Cumple los doce puntos.|Tarjeta HolaTap: perfil editable, NFC y QR probados en iPhone y Android, guardar contacto, leads, métricas, diseño aprobado por ti y panel de equipo. Sin mensualidad.]]
+
+?? ¿Qué debo revisar antes de comprar una tarjeta NFC?
+Que el perfil sea editable, que incluya QR, que funcione en iPhone y Android sin apps, que tenga botón de guardar contacto y, si vendes, que ofrezca leads y métricas.
+
+?? ¿Las tarjetas NFC baratas funcionan?
+Muchas funcionan técnicamente, pero suelen guardar datos fijos en el chip, sin perfil editable, métricas ni soporte.
+
+?? ¿Qué material es mejor?
+PVC para diseño a color y uso diario; metal para un posicionamiento premium. Ambos funcionan igual.
+
+?? ¿HolaTap cobra mensualidad?
+No. El perfil digital y la plataforma web vienen incluidos con tu tarjeta.
+
+@@@ tarjeta-nfc-sin-mensualidad
+title: ¿Mensualidad o pago único? Los modelos de negocio de las tarjetas digitales, explicados
+seo: Tarjetas NFC: ¿mensualidad o pago único? | HolaTap
+desc: Comparamos los modelos de cobro de tarjetas digitales NFC: suscripción mensual, pago único y freemium. Ventajas, riesgos y preguntas que debes hacer antes de comprar.
+cat: guias
+product: pvc
+img: wallet money cards
+alt: Cartera con billetes y tarjetas
+dek: Dos tarjetas pueden verse idénticas y costar muy distinto a lo largo de tres años. La diferencia está en el modelo de cobro. Te explicamos cada uno sin satanizar ninguno.
+tldr: Hay tres modelos comunes: suscripción, pago único y freemium. | La suscripción puede incluir funciones avanzadas, pero suma un costo recurrente. | El pago único es más predecible; pregunta qué incluye y qué pasa a largo plazo. | Pregunta siempre: qué incluye, qué pasa si dejo de pagar y qué pasa con mis datos.
+---
+Cuando comparas tarjetas digitales, no basta con ver el precio de la tarjeta. Hay que preguntar **cuánto cuesta tenerla funcionando** durante años. Ahí aparecen modelos de negocio muy distintos.
+
+## Los tres modelos más comunes
+
+### 1. Suscripción
+
+Pagas la tarjeta (o te la dan) y una cuota mensual o anual por el perfil y la plataforma.
+
+- **A favor:** suele incluir actualizaciones, funciones avanzadas e integraciones.
+- **En contra:** costo recurrente que se acumula; si dejas de pagar, tu tarjeta puede dejar de abrir tu perfil o perder funciones.
+
+### 2. Pago único
+
+Pagas una vez y el perfil y la plataforma vienen incluidos.
+
+- **A favor:** costo predecible, sin sorpresas mensuales.
+- **En contra:** conviene preguntar qué funciones incluye y cómo evoluciona el servicio.
+
+### 3. Freemium
+
+Perfil básico gratis y funciones avanzadas de pago.
+
+- **A favor:** puedes empezar sin pagar.
+- **En contra:** las funciones de venta (leads, métricas, equipos) suelen estar en el plan de pago, y el perfil gratuito puede mostrar la marca del proveedor.
+
+## Cuánto cuesta en tres años
+
+Haz este ejercicio con cualquier proveedor:
+
+> **Costo total a 3 años = costo de la tarjeta + (cuota mensual × 36)**
+
+| Modelo | Año 1 | Año 2 | Año 3 | Total |
+|---|---|---|---|---|
+| Suscripción | Tarjeta + 12 cuotas | 12 cuotas | 12 cuotas | Tarjeta + 36 cuotas |
+| Pago único | Tarjeta | — | — | Tarjeta |
+| Freemium (plan pro) | Tarjeta + 12 cuotas | 12 cuotas | 12 cuotas | Tarjeta + 36 cuotas |
+
+Para un equipo de 20 personas, la diferencia se multiplica por 20.
+
+> No preguntes solo "¿cuánto cuesta la tarjeta?". Pregunta "¿cuánto me cuesta tenerla funcionando tres años?".
+
+## Las cinco preguntas que debes hacer
+
+1. **¿Qué incluye exactamente el precio?** Perfil, plataforma, leads, métricas, equipo.
+2. **¿Hay costos recurrentes?** ¿De cuánto y por qué?
+3. **¿Qué pasa si dejo de pagar?** ¿La tarjeta deja de funcionar?
+4. **¿Qué pasa con mis datos y mis leads?** ¿Puedo consultarlos o exportarlos?
+5. **¿Cuánto cuesta un reemplazo** si pierdo la tarjeta?
+
+## Nuestro modelo
+
+En HolaTap pagas tu tarjeta **una sola vez** y tu perfil digital y la plataforma web vienen incluidos: perfil editable, guardar contacto, formulario de leads, métricas de visitas, taps y clics. Para equipos, preparamos una cotización por volumen. Creemos que es la forma más clara para la mayoría de los profesionales y empresas. Lo explicamos en nuestras [preguntas frecuentes](/preguntas-frecuentes.html).
+
+[[cta]]
+
+## ¿Entonces la suscripción es mala?
+
+No necesariamente. Si una plataforma ofrece integraciones complejas con tu CRM, automatizaciones avanzadas o servicios que justifiquen el costo, puede tener sentido. Lo importante es que lo sepas desde el principio y lo compares con lo que realmente vas a usar. Usa nuestro [checklist de 12 puntos](@como-elegir-tarjeta-nfc) para comparar.
+
+?? ¿Las tarjetas NFC tienen costo mensual?
+Depende del proveedor. Algunas cobran suscripción por el perfil y la plataforma; otras, como HolaTap, funcionan con pago único.
+
+?? ¿Qué pasa si dejo de pagar la suscripción?
+Depende del proveedor; en algunos casos la tarjeta deja de abrir tu perfil o pierde funciones. Pregunta antes de comprar.
+
+?? ¿Cómo comparo precios entre proveedores?
+Calcula el costo total a tres años: tarjeta más cuotas recurrentes, multiplicado por el número de personas.
+
+?? ¿HolaTap incluye la plataforma?
+Sí. El perfil digital y la plataforma web vienen incluidos con tu tarjeta, sin mensualidad.
+
+@@@ apps-tarjetas-digitales-vs-nfc
+title: Apps de tarjetas digitales vs. tarjeta física NFC: ¿cuál conviene?
+seo: Apps de tarjetas digitales vs tarjeta NFC física | HolaTap
+desc: Comparamos las apps de tarjetas de presentación digitales con las tarjetas físicas NFC: cómo se comparten, fricción, impacto, métricas y cuándo conviene cada una.
+cat: guias
+product: pvc
+img: smartphone apps screen
+alt: Pantalla de celular con aplicaciones
+dek: Si tu tarjeta puede vivir en tu celular, ¿para qué un objeto físico? Es una buena pregunta. La respuesta tiene que ver con fricción, con gestos y con cómo recordamos a las personas.
+tldr: Las apps de tarjetas digitales permiten compartir tu perfil desde el celular por QR, enlace o, a veces, NFC. | Requieren sacar el celular, abrir la app y mostrar el código; a veces exigen que el otro también tenga la app. | La tarjeta física NFC es más rápida, no depende de tu batería y conserva el ritual de entregar algo. | Lo ideal: tarjeta física y la opción de compartir tu enlace o QR desde el celular.
+---
+Hay decenas de apps que convierten tu celular en tarjeta de presentación. Funcionan y son prácticas. Entonces, ¿por qué tantas personas siguen prefiriendo una tarjeta física? Vamos a compararlas.
+
+## Cómo funcionan las apps
+
+Generalmente:
+
+1. Descargas la app y creas tu perfil.
+2. Para compartir, abres la app y muestras un QR, o envías un enlace.
+3. La otra persona escanea o abre el enlace.
+
+Algunas apps exigen que **ambos** tengan la app para intercambiar contactos; otras abren el perfil en el navegador.
+
+## Comparativa
+
+| | App en el celular | Tarjeta física NFC + QR |
+|---|---|---|
+| Pasos para compartir | Desbloquear, abrir app, mostrar QR | Sacar tarjeta y acercar |
+| Depende de tu batería | Sí | No |
+| Depende de tu señal | A veces | No (el otro necesita señal para abrir el perfil) |
+| El otro necesita app | A veces | No |
+| Gesto social | Mostrar tu pantalla | Entregar algo, como siempre |
+| Impacto | Bajo: es tu celular | Alto: el toque sorprende |
+| Diseño de marca en físico | No | Sí |
+| Compartir a distancia | Sí, por enlace | Sí, con el QR o tu enlace |
+
+## Donde gana la app
+
+- **Compartir a distancia**: por WhatsApp, correo o videollamada.
+- **No cargar nada extra.**
+- **Costo inicial** bajo o nulo.
+
+## Donde gana la tarjeta física
+
+### Velocidad
+
+Sacar una tarjeta y acercarla es más rápido que desbloquear el celular, buscar la app y abrir el código. En una expo con fila, se nota.
+
+### Independencia
+
+Tu batería al 3% al final de un evento no es problema: la tarjeta no la necesita.
+
+### El gesto
+
+Entregar algo físico sigue siendo un ritual con peso. Mostrar tu pantalla se siente menos personal. Lo exploramos en [la primera impresión en negocios](@primera-impresion-negocios).
+
+### Marca
+
+Una tarjeta con tu diseño, en PVC a color o metal grabado, comunica tu marca de una forma que una pantalla no puede.
+
+> El celular es tuyo y se queda contigo. La tarjeta es lo que el otro toca y recuerda.
+
+## Lo mejor de ambos
+
+No tienes que elegir. Con HolaTap:
+
+- Usas tu **tarjeta física** en persona.
+- Compartes **tu enlace o tu QR** por WhatsApp, correo, firma o redes cuando estás a distancia.
+- Todo apunta al **mismo perfil** y todo se suma a tus métricas.
+
+[[cta]]
+
+?? ¿Es mejor una app o una tarjeta NFC?
+Para presentarte en persona, la tarjeta física es más rápida y memorable. Para compartir a distancia, un enlace o QR desde el celular. Lo ideal es tener ambos apuntando al mismo perfil.
+
+?? ¿La otra persona necesita la app?
+Con una tarjeta NFC o un QR que abra un perfil web, no.
+
+?? ¿Puedo compartir mi perfil HolaTap sin la tarjeta?
+Sí. Puedes compartir tu enlace o tu código QR por mensaje, correo o redes.
+
+?? ¿Qué pasa si se me acaba la batería?
+La tarjeta física sigue funcionando: no depende de tu celular.
+
+@@@ como-usar-tarjeta-nfc
+title: Cómo usar tu tarjeta NFC: guía para el primer día (y para que impresione)
+seo: Cómo usar una tarjeta NFC: guía paso a paso | HolaTap
+desc: Guía práctica para usar tu tarjeta de presentación NFC: configurar tu perfil, dónde acercarla en iPhone y Android, qué decir al entregarla, qué hacer si no responde y cómo dar seguimiento.
+cat: guias
+product: pvc
+img: hand giving card phone
+alt: Mano acercando una tarjeta a un celular
+dek: Ya tienes tu tarjeta. Ahora viene lo importante: usarla con soltura. Esta guía te prepara para que el primer toque salga perfecto y el segundo, el tercero y el centésimo también.
+tldr: Antes de usarla, revisa tu perfil: foto, enlaces, guardar contacto y formulario. | En iPhone, acércala a la parte superior trasera; en Android, generalmente al centro. | Frase infalible: "Acércala a tu celular; si no reacciona, escanea el código". | Después, revisa tu plataforma y da seguimiento en menos de 24 horas.
+---
+Una tarjeta NFC es fácil de usar, pero un par de detalles hacen la diferencia entre un "¿y qué hago?" y un "¡wow, qué práctico!". Aquí va todo lo que necesitas saber.
+
+## Antes de usarla: revisa tu perfil
+
+Tu tarjeta es la puerta; tu perfil es lo que ven. Revisa:
+
+1. **Foto profesional** y reciente.
+2. **Nombre, puesto y empresa** correctos.
+3. **Botón de guardar contacto** visible arriba.
+4. **WhatsApp, teléfono y correo** funcionando.
+5. **Enlaces** que abren donde deben.
+6. **Formulario** activo para recibir leads.
+
+Pruébalo tú: acerca la tarjeta a tu celular y recorre tu perfil como si fueras un cliente. Más ideas en [perfil digital: los 10 elementos que convierten](@perfil-digital-que-incluir).
+
+## Dónde acercarla
+
+| Teléfono | Zona de la antena | Notas |
+|---|---|---|
+| iPhone XS o posterior | Parte superior trasera, cerca de la cámara | Lectura automática con pantalla encendida |
+| iPhone 7, 8, X | Parte superior trasera | Usa el lector de NFC del Centro de control o el QR |
+| Android | Generalmente al centro de la parte trasera | NFC debe estar activado |
+| Sin NFC | — | Usa el QR |
+
+Detalles en [NFC en iPhone](@nfc-en-iphone) y [cómo activar NFC en Android](@como-activar-nfc-android).
+
+## Qué decir al entregarla
+
+Una frase basta:
+
+> **"Te comparto mi contacto. Acerca tu celular aquí; si no reacciona, escanea el código."**
+
+Variantes según el contexto:
+
+- Formal: *"¿Me permite compartirle mis datos? Solo acerque su teléfono."*
+- Casual: *"Pásame tu cel, te dejo mi contacto en un segundo."*
+- En un evento: *"Aquí está mi catálogo y mi WhatsApp, acerca tu celular."*
+
+## El gesto
+
+1. Sujeta la tarjeta por una esquina.
+2. Acércala plana a la zona de la antena del otro teléfono.
+3. Mantenla quieta un segundo.
+4. Cuando se abra el perfil, sugiere: *"Dale en guardar contacto."*
+
+> El momento más poderoso no es cuando se abre el perfil, sino cuando la otra persona toca "Guardar contacto". Pídelo con naturalidad.
+
+## Si no responde
+
+- **iPhone**: muévela a la parte superior; revisa que la cámara no esté abierta.
+- **Android**: pide que active el NFC desde los ajustes rápidos o desliza la tarjeta lentamente.
+- **Cualquier caso**: el QR. No insistas más de dos intentos; escanear es igual de rápido.
+
+Lista completa en [mi tarjeta NFC no se lee: 10 soluciones](@no-funciona-tarjeta-nfc).
+
+[[cta]]
+
+## Después del encuentro
+
+1. **Anota** algo de la conversación.
+2. **Revisa tu plataforma**: visitas, taps, clics y leads.
+3. **Da seguimiento** en menos de 24 horas. Plantillas en [la regla de las 24 horas](@seguimiento-despues-evento).
+
+## Cuidados básicos
+
+- No la dobles con fuerza.
+- No la perfores.
+- No la dejes al sol en el tablero del auto.
+- Guárdala separada de otras tarjetas NFC si quieres usarla sin sacarla de la funda.
+
+?? ¿Dónde se acerca la tarjeta NFC al celular?
+En iPhone, en la parte superior trasera. En Android, generalmente al centro de la parte trasera.
+
+?? ¿Qué hago si el celular no lee la tarjeta?
+Cambia la posición, revisa que el NFC esté activo en Android o usa el código QR.
+
+?? ¿La otra persona necesita instalar algo?
+No. El perfil se abre en el navegador de su celular.
+
+?? ¿Cómo sé si alguien abrió mi perfil?
+En tu plataforma HolaTap ves visitas, taps y clics, y los datos de quienes te dejan su información en el formulario.
+
+@@@ no-funciona-tarjeta-nfc
+title: Mi tarjeta NFC no se lee: 10 soluciones rápidas
+seo: Mi tarjeta NFC no funciona: 10 soluciones | HolaTap
+desc: Qué hacer si tu tarjeta NFC no se lee: posición de la antena, NFC desactivado, cámara abierta, fundas, otras tarjetas, modo avión, enlace roto y cuándo la tarjeta está dañada.
+cat: guias
+product: pvc
+img: confused person phone
+alt: Persona mirando su celular con expresión de duda
+dek: Acercas la tarjeta y no pasa nada. Antes de pensar que está rota, revisa esta lista. En la gran mayoría de los casos, el problema se resuelve en segundos.
+tldr: La causa más común es la posición: en iPhone va arriba, en Android generalmente al centro. | En Android, revisa que el NFC esté activado. | En iPhone, la cámara abierta, Wallet o el modo avión desactivan la lectura automática. | Si nada funciona, usa el QR y contacta a tu proveedor.
+---
+Las tarjetas NFC son muy confiables, pero dependen de que dos antenas se encuentren a pocos centímetros. Si algo se interpone o el teléfono no está listo, no habrá lectura. Revisa estas soluciones en orden.
+
+## 1. Cambia la posición
+
+Es la causa número uno.
+
+- **iPhone**: acerca la tarjeta a la **parte superior trasera**, cerca de la cámara.
+- **Android**: prueba **al centro de la parte trasera**; si no, desliza lentamente de arriba abajo.
+
+Ver [a qué distancia funciona el NFC](@distancia-lectura-nfc).
+
+## 2. Mantenla quieta
+
+Si la mueves rápido, el intercambio no se completa. Mantenla plana y quieta un segundo.
+
+## 3. Activa el NFC (Android)
+
+En Android el NFC tiene un interruptor. Desliza desde arriba y toca el ícono **NFC**. Rutas por marca en [cómo activar NFC en Android](@como-activar-nfc-android).
+
+## 4. Enciende la pantalla
+
+Los teléfonos solo buscan etiquetas NFC con la pantalla encendida, y muchos Android solo con el teléfono desbloqueado.
+
+## 5. Cierra la cámara y Wallet (iPhone)
+
+En iPhone, la lectura automática se pausa cuando:
+
+- La **cámara** está abierta.
+- **Apple Pay / Wallet** está en uso.
+- El teléfono está en **modo avión**.
+- El iPhone se reinició y **no se ha desbloqueado**.
+
+Detalles en [NFC en iPhone](@nfc-en-iphone).
+
+## 6. Revisa el modelo
+
+Los iPhone 7, 8 y X necesitan el lector NFC del Centro de control. Los iPhone 6 o anteriores no leen etiquetas. Algunos Android de entrada no tienen NFC. Para todos ellos: **QR**. Ver [¿mi celular tiene NFC?](@mi-celular-tiene-nfc).
+
+## 7. Quita la funda o la cartera
+
+Fundas con placas metálicas, soportes magnéticos o carteras gruesas pueden bloquear la señal.
+
+## 8. Separa otras tarjetas NFC
+
+Si guardas tu tarjeta junto a tarjetas bancarias o credenciales en la misma funda, el teléfono puede detectar varias a la vez y confundirse. Sácala para usarla.
+
+## 9. Revisa que el enlace funcione
+
+Si la tarjeta se lee pero aparece un error, el problema puede estar en el destino: perfil desactivado o sin internet en el teléfono. Prueba con el QR: si el QR tampoco abre tu perfil, el problema es la conexión o el perfil, no la tarjeta.
+
+## 10. ¿Está dañada?
+
+Si probaste todo en varios teléfonos y no responde, la antena interna pudo romperse por un doblez fuerte, una perforación o calor extremo. En ese caso, contacta a tu proveedor para un reemplazo.
+
+> Regla de oro en una reunión: dos intentos de NFC y luego QR. Nadie recuerda si fue toque o escaneo; recuerdan que fue rápido.
+
+[[cta|Tarjetas probadas antes de llegar a ti.|Cada tarjeta HolaTap se prueba en iPhone y Android antes del envío y lleva QR de respaldo. Si tienes cualquier problema, te ayudamos.]]
+
+## Tabla de diagnóstico rápido
+
+| Síntoma | Causa probable | Solución |
+|---|---|---|
+| No pasa nada en iPhone | Posición o cámara abierta | Arriba, cerrar cámara |
+| No pasa nada en Android | NFC apagado o posición | Activar NFC, deslizar |
+| Funciona a veces | Movimiento o funda | Quieta, sin funda |
+| Se lee pero da error | Sin internet o perfil inactivo | Revisar conexión, probar QR |
+| No funciona en ningún teléfono | Antena dañada | Reemplazo |
+
+?? ¿Por qué mi celular no lee la tarjeta NFC?
+Lo más común es la posición, el NFC desactivado en Android o que en iPhone esté abierta la cámara o Wallet.
+
+?? ¿Cómo sé si mi tarjeta NFC está dañada?
+Si no funciona en varios teléfonos con NFC activo, en la posición correcta y sin interferencias, la antena podría estar dañada.
+
+?? ¿El QR funciona si el NFC falla?
+Sí. El QR abre exactamente el mismo perfil.
+
+?? ¿Se puede arreglar una tarjeta NFC rota?
+Normalmente no; si la antena se rompió, se reemplaza la tarjeta.
+
+@@@ programar-tarjeta-nfc
+title: ¿Puedo programar una tarjeta NFC yo mismo? DIY vs. profesional
+seo: Cómo programar una tarjeta NFC: DIY vs profesional
+desc: Cómo programar una tarjeta o sticker NFC con tu celular (NFC Tools, iPhone y Android), qué puedes grabar, cómo bloquearla y por qué una tarjeta profesional con perfil editable es otra cosa.
+cat: guias
+product: pvc
+img: diy electronics workbench
+alt: Mesa de trabajo con herramientas y componentes electrónicos
+dek: Con un sticker NFC barato y una app gratuita puedes grabar un enlace en minutos. Es un gran experimento. Pero entre eso y una tarjeta de presentación profesional hay una distancia que conviene conocer.
+tldr: Puedes grabar un enlace en una etiqueta NFC con apps como NFC Tools en iPhone o Android. | El proceso: comprar etiquetas compatibles, elegir un registro (URL), escribir y, opcionalmente, bloquear. | Para uso personal o automatizaciones, el DIY es perfecto. | Para presentarte profesionalmente, faltan diseño, QR, perfil, guardar contacto, leads y métricas.
+---
+Si eres curioso, programar tu propia etiqueta NFC es un excelente proyecto de fin de semana. Vamos a explicarte cómo hacerlo y, con honestidad, cuándo vale la pena y cuándo no.
+
+## Lo que necesitas
+
+1. **Etiquetas NFC compatibles**: stickers o tarjetas en blanco con chips NTAG213, 215 o 216. Ver [NTAG213, NTAG215 y NTAG216](@ntag213-ntag215-ntag216).
+2. **Un celular con NFC** que pueda escribir: Android con NFC o iPhone 7 o posterior con iOS 13+.
+3. **Una app de escritura**: NFC Tools es una de las más populares en ambos sistemas.
+
+## Paso a paso
+
+1. Abre la app y ve a **Escribir**.
+2. Elige **Agregar registro** y selecciona **URL / URI**.
+3. Escribe el enlace, por ejemplo tu sitio o tu LinkedIn.
+4. Toca **Escribir** y acerca la etiqueta al teléfono.
+5. Prueba: acerca la etiqueta con la app cerrada y verifica que abre el enlace.
+6. **Opcional: bloquea la etiqueta** para que nadie más pueda reescribirla. Cuidado: el bloqueo permanente es irreversible.
+
+Explicamos el formato de los datos en [NDEF explicado](@ndef-explicado).
+
+## Usos ideales del DIY
+
+- **Automatizaciones** en casa con la app Atajos o Tasker.
+- **Wifi** para visitas.
+- **Etiquetas de objetos** personales.
+- **Prototipos** antes de un proyecto mayor.
+
+Ideas en [15 usos del NFC en la vida diaria](@usos-nfc-vida-diaria).
+
+## Donde el DIY se queda corto para presentarte
+
+| | Sticker programado por ti | Tarjeta profesional HolaTap |
+|---|---|---|
+| Diseño | Etiqueta genérica | Tu logo y colores en PVC o metal |
+| QR de respaldo | No, salvo que lo agregues | Incluido |
+| Qué abre | Un enlace que tú escribes | Un perfil completo diseñado para convertir |
+| Guardar contacto | No | Botón con vCard completa |
+| Cambiar datos | Reescribir la etiqueta | Editar en la plataforma |
+| Leads | No | Formulario y bandeja |
+| Métricas | No | Visitas, taps y clics |
+| Pruebas de compatibilidad | Las tuyas | En iPhone y Android antes del envío |
+| Equipo | No aplica | Panel de gestión |
+
+> Programar una etiqueta es como hacer tu propia tarjeta en la impresora de casa. Funciona, pero no es lo que entregas a un cliente importante.
+
+## ¿Y si programo una tarjeta en blanco con el enlace a mi sitio?
+
+Puedes, y es mejor que nada. Pero pierdes el botón de guardar contacto, los leads y las métricas, y si cambias de sitio, tendrás que reprogramarla. Si tu objetivo es vender más, un sistema completo hace la diferencia. Ver [cómo elegir una tarjeta NFC](@como-elegir-tarjeta-nfc).
+
+[[cta]]
+
+?? ¿Puedo programar una tarjeta NFC con mi celular?
+Sí, con un Android con NFC o un iPhone 7 o posterior con iOS 13+ y una app como NFC Tools.
+
+?? ¿Qué puedo grabar en una etiqueta NFC?
+Enlaces, texto, datos de contacto, configuraciones de wifi y otros registros NDEF.
+
+?? ¿Puedo reprogramar una tarjeta HolaTap?
+No es necesario: tu tarjeta abre tu perfil y tú lo editas desde la plataforma. El chip está protegido para que nadie más lo cambie.
+
+?? ¿Qué pasa si bloqueo una etiqueta?
+Nadie podrá reescribirla, ni siquiera tú. Es irreversible.
+
+@@@ stickers-nfc-vs-tarjetas
+title: Stickers NFC vs. tarjetas NFC: diferencias y cuándo usar cada uno
+seo: Stickers NFC vs tarjetas NFC: cuál usar | HolaTap
+desc: Diferencias entre stickers NFC, tarjetas, llaveros y placas NFC: tamaño de antena, lectura, durabilidad, superficies metálicas y casos de uso en negocios y en casa.
+cat: guias
+product: google
+img: small stickers sheet
+alt: Hoja con pequeñas etiquetas adhesivas
+dek: El chip puede ser el mismo; el formato cambia todo. Un sticker en la espalda de tu celular, una tarjeta en tu cartera o una placa en el mostrador resuelven problemas distintos.
+tldr: Stickers, tarjetas, llaveros y placas pueden usar los mismos chips; cambia la antena y el formato. | Antenas más grandes, como las de una tarjeta, suelen leerse con más facilidad. | Los stickers comunes no funcionan sobre metal; existen versiones "on-metal". | Para presentarte, tarjeta; para mostrador, placa o tarjeta de reseñas; para automatizar, sticker.
+---
+Cuando alguien dice "NFC", puede referirse a muchos formatos. Todos comparten la tecnología, pero no todos sirven para lo mismo.
+
+## Los formatos más comunes
+
+| Formato | Tamaño de antena | Ventaja | Limitación | Uso ideal |
+|---|---|---|---|---|
+| Sticker pequeño | Pequeña | Discreto, barato | Lectura más precisa; no funciona sobre metal | Automatizaciones, objetos |
+| Sticker on-metal | Pequeña con ferrita | Funciona sobre metal | Más grueso y caro | Equipos, maquinaria |
+| Tarjeta CR80 | Grande | Lectura fácil, cabe en cartera, superficie para diseño | Hay que llevarla | Presentación personal |
+| Llavero | Pequeña-media | Siempre contigo | Poco espacio para diseño | Accesos, perfil personal |
+| Placa o display | Grande | Visible, estable | Fijo en un lugar | Mostradores, mesas, recepción |
+| Pulsera | Pequeña | Manos libres | Uso específico | Eventos, gimnasios |
+
+## Por qué importa el tamaño de la antena
+
+El NFC funciona por acoplamiento entre la antena del teléfono y la de la etiqueta. **Una antena más grande capta mejor el campo**, así que las tarjetas tamaño crédito suelen leerse con más facilidad que los stickers diminutos. Ver [a qué distancia funciona el NFC](@distancia-lectura-nfc).
+
+## El problema del metal
+
+Un sticker NFC común pegado sobre metal prácticamente deja de funcionar. Para superficies metálicas existen stickers **on-metal** con una capa de ferrita. Y las tarjetas metálicas usan construcciones especiales. Ver [por qué el metal interfiere con el NFC](@nfc-en-metal).
+
+## ¿Cuál usar?
+
+### Para presentarte
+
+**Tarjeta.** Tiene espacio para tu diseño, se lee fácilmente, cabe en la cartera y conserva el gesto de entregar algo. Un sticker en la espalda de tu celular puede funcionar, pero pierdes la marca y el ritual. Ver [qué es una tarjeta NFC](@que-es-una-tarjeta-nfc).
+
+### Para tu mostrador o mesa
+
+**Tarjeta de mostrador o placa** con NFC y QR, visible y estable, con una indicación clara: "Toca para calificarnos". Ideal para reseñas de Google.
+
+[[cta]]
+
+### Para automatizar tu casa u oficina
+
+**Stickers.** Baratos y discretos. Ver [¿puedo programar una tarjeta NFC yo mismo?](@programar-tarjeta-nfc).
+
+### Para eventos
+
+**Gafetes o pulseras** con NFC para identificación o interacción.
+
+> El chip es el motor; el formato es el vehículo. Elige el vehículo según el camino.
+
+?? ¿Un sticker NFC funciona igual que una tarjeta?
+Puede usar el mismo chip, pero su antena más pequeña requiere una lectura más precisa. Las tarjetas suelen leerse con más facilidad.
+
+?? ¿Puedo pegar un sticker NFC en mi celular para compartir mi contacto?
+Puedes, aunque pierdes la experiencia de entregar una tarjeta con tu diseño. Además, algunas fundas o piezas metálicas pueden interferir.
+
+?? ¿Los stickers NFC funcionan sobre metal?
+Los comunes no. Necesitas stickers on-metal con capa de ferrita.
+
+?? ¿Qué formato es mejor para reseñas de Google?
+Una tarjeta o placa de mostrador visible, con NFC y QR y una indicación clara.

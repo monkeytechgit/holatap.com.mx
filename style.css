@@ -421,6 +421,7 @@ h1 .kicker {
 .nav a {
   position: relative;
   padding: 6px 0;
+  white-space: nowrap;
   transition: color 0.3s;
 }
 .nav a::after {
@@ -3081,6 +3082,19 @@ dialog.quote::backdrop {
   }
   .brand {
     width: 132px;
+  }
+}
+@media (min-width: 961px) and (max-width: 1060px) {
+  .nav {
+    gap: 12px;
+    font-size: 13.5px;
+  }
+  .brand {
+    width: 116px;
+  }
+  .bar .btn {
+    padding-left: 16px;
+    padding-right: 16px;
   }
 }
 @media (max-width: 960px) {

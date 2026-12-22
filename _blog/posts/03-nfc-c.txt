@@ -1,0 +1,481 @@
+@@@ historia-del-nfc
+title: Breve historia del NFC: de Sony y Philips a tu tarjeta de presentación
+seo: Historia del NFC: de 2002 a hoy | HolaTap
+desc: La historia del NFC: sus raíces en el RFID, el acuerdo de Sony y Philips, el NFC Forum, el primer celular con NFC, la llegada a Android y iPhone y el salto a las tarjetas de presentación.
+cat: nfc
+product: pvc
+img: vintage mobile phone
+alt: Teléfono celular antiguo sobre una superficie de madera
+dek: El NFC no apareció de la nada. Es el resultado de décadas de radiofrecuencia, una alianza entre gigantes de la electrónica y una espera larga hasta que el iPhone se sumó. Esta es su historia.
+tldr: El NFC nace de la tecnología RFID, desarrollada durante la segunda mitad del siglo XX. | Sony y Philips sentaron las bases del estándar a inicios de los 2000, y en 2004 se fundó el NFC Forum con Nokia. | Android adoptó NFC en 2010; Apple, para pagos en 2014 y para leer etiquetas en 2017. | Desde 2018 los iPhone leen etiquetas automáticamente, lo que hizo masivas las tarjetas de presentación NFC.
+---
+Las tecnologías que parecen nuevas suelen tener historias largas. El NFC que hoy abre tu perfil con un toque es heredero de experimentos con radiofrecuencia de hace más de medio siglo y de una carrera de veinte años por llegar a todos los bolsillos.
+
+## Las raíces: RFID
+
+Antes del NFC existió el **RFID**, la identificación por radiofrecuencia. Sus antecedentes se remontan a sistemas de identificación por radio de mediados del siglo XX, y durante las décadas de 1970 y 1980 se desarrollaron y patentaron etiquetas que respondían a un lector usando su energía. A partir de ahí, el RFID se extendió a peajes, control de ganado, logística y accesos. Explicamos cómo se relacionan ambas tecnologías en [NFC vs. RFID](@nfc-vs-rfid).
+
+## 2002–2004: nace el estándar
+
+A principios de los 2000, **Sony y Philips** trabajaban por separado en tarjetas sin contacto: Sony con FeliCa, muy usada en Japón, y Philips con MIFARE, popular en Europa. En lugar de competir, acordaron desarrollar un estándar común de comunicación de campo cercano compatible con ambas.
+
+El resultado se formalizó como norma internacional, **ISO/IEC 18092**, y en **2004** Nokia, Philips y Sony fundaron el **NFC Forum**, la asociación que define hasta hoy cómo deben entenderse los dispositivos NFC. Su trabajo incluye el formato **NDEF**, el "idioma" común de las etiquetas, que explicamos en [NDEF explicado](@ndef-explicado).
+
+## 2006: el primer teléfono con NFC
+
+En 2006 llegó el **Nokia 6131 NFC**, considerado el primer celular comercial con NFC integrado. Se usó en pilotos de pago y transporte, pero el mundo aún no estaba listo: pocos comercios tenían terminales y no existía un ecosistema de apps.
+
+## 2010–2011: Android abre la puerta
+
+El gran impulso llegó con **Android 2.3 Gingerbread** y el **Nexus S** en 2010, que trajeron soporte NFC nativo. En 2011 Google lanzó su billetera de pagos, y fabricantes como Samsung empezaron a incluir NFC en sus equipos de gama alta. Durante esos años aparecieron los primeros stickers NFC para automatizar tareas y compartir enlaces.
+
+## 2014–2018: Apple se suma (por etapas)
+
+Apple fue cauteloso:
+
+- **2014**: el iPhone 6 incluye NFC, pero solo para **Apple Pay**.
+- **2017**: con iOS 11 y el iPhone 7 en adelante, las apps pueden **leer etiquetas NFC** (Core NFC).
+- **2018**: el iPhone XS y XR leen etiquetas **en segundo plano**, sin abrir ninguna app.
+- **2019**: iOS 13 permite **escribir** etiquetas.
+
+Ese paso de 2018 fue decisivo. Por primera vez, casi cualquier persona con un smartphone reciente podía tocar una etiqueta y abrir un enlace sin instrucciones. Detalles por modelo en [NFC en iPhone](@nfc-en-iphone).
+
+> Durante años, la pregunta "¿funciona con iPhone?" frenó al NFC. Cuando Apple activó la lectura automática, la tecnología pasó de nicho a cotidiana.
+
+## 2020 en adelante: el impulso sin contacto
+
+La pandemia aceleró la adopción de todo lo que evitara contacto físico: pagos sin contacto, menús digitales, check-in en hoteles. Al mismo tiempo, se volvió normal escanear un QR en un restaurante. Ese cambio de hábitos preparó el terreno para que las **tarjetas de presentación digitales** dejaran de ser una curiosidad.
+
+## Hoy: el NFC en tu tarjeta de presentación
+
+La combinación era inevitable: un chip barato, compatible con prácticamente todos los celulares, que no necesita batería, más un perfil en la nube que se actualiza al instante y una plataforma que mide cada interacción. Eso es una tarjeta de presentación NFC moderna. Si quieres ver cómo se compara con la tradición de papel, lee [de las tarjetas de visita del siglo XVII al NFC](@historia-tarjetas-de-presentacion).
+
+[[cta|Veinte años de tecnología, en tu cartera.|Una tarjeta HolaTap pone el estándar NFC al servicio de algo muy concreto: que te recuerden y te escriban.]]
+
+## Lo que viene
+
+El NFC sigue evolucionando: llaves digitales de autos y casas en el celular, credenciales de identidad en las billeteras digitales, carga inalámbrica de pequeños dispositivos por NFC. Lo exploramos en [el futuro de las tarjetas de presentación](@futuro-tarjetas-presentacion).
+
+?? ¿Quién inventó el NFC?
+Sony y Philips desarrollaron las bases del estándar a inicios de los 2000, a partir de sus tecnologías FeliCa y MIFARE. En 2004 fundaron el NFC Forum junto con Nokia.
+
+?? ¿Cuál fue el primer celular con NFC?
+El Nokia 6131 NFC, lanzado en 2006, es considerado el primer teléfono comercial con NFC integrado.
+
+?? ¿Desde cuándo el iPhone tiene NFC?
+Desde el iPhone 6 (2014) para pagos. La lectura de etiquetas llegó en 2017 con el iPhone 7 y iOS 11, y la lectura automática en 2018 con el iPhone XS y XR.
+
+?? ¿El NFC es una tecnología nueva?
+No. Lleva más de veinte años como estándar. Lo nuevo es que hoy está en casi todos los smartphones.
+
+@@@ distancia-lectura-nfc
+title: ¿A qué distancia funciona el NFC? Alcance real y por qué es una ventaja
+seo: Distancia del NFC: alcance real en centímetros | HolaTap
+desc: Cuál es el alcance real del NFC, por qué funciona a pocos centímetros, qué factores lo reducen (fundas, metal, posición) y cómo acercar tu tarjeta para que se lea a la primera.
+cat: nfc
+product: pvc
+img: hand holding phone close up
+alt: Primer plano de una mano acercando un celular a un objeto
+dek: El NFC funciona a pocos centímetros, no a metros. Para algunos es una limitación; para quien diseña tarjetas de presentación es la mejor característica. Te explicamos por qué y cómo aprovecharla.
+tldr: En la práctica, el NFC de un celular lee tarjetas a menos de 4 centímetros, a menudo a 1–2 cm. | El alcance depende del tamaño de las antenas, la posición, la funda y los metales cercanos. | El corto alcance hace que el intercambio sea intencional y difícil de interceptar. | La clave para leer a la primera: tarjeta plana, quieta y en la zona de la antena del teléfono.
+---
+Una de las primeras sorpresas al usar una tarjeta NFC es que hay que acercarla **mucho**. No basta con mostrarla desde lejos. Eso no es un defecto de tu tarjeta: es cómo está diseñado el NFC.
+
+## El alcance real del NFC
+
+La especificación del NFC contempla distancias de hasta unos 10 centímetros en condiciones ideales, pero en la vida real, con un celular y una tarjeta, el rango útil suele ser:
+
+- **0 a 2 cm**: lectura confiable e inmediata.
+- **2 a 4 cm**: lectura posible, dependiendo del teléfono y la tarjeta.
+- **Más de 4 cm**: rara vez funciona.
+
+La razón es física: el NFC funciona por **acoplamiento magnético entre dos bobinas**. La intensidad de ese campo cae muy rápido con la distancia, así que a pocos centímetros ya no hay energía suficiente para encender el chip de la tarjeta. Lo explicamos en [qué es un chip NFC](@que-es-un-chip-nfc).
+
+## Qué factores afectan la distancia
+
+| Factor | Efecto |
+|---|---|
+| Tamaño de la antena de la tarjeta | Antenas grandes (tarjeta completa) leen mejor que stickers pequeños |
+| Ubicación de la antena del celular | Arriba en iPhone; variable en Android |
+| Fundas gruesas o con metal | Reducen o bloquean la lectura |
+| Superficies metálicas cerca | Desvían el campo magnético |
+| Movimiento | Si mueves la tarjeta muy rápido, el intercambio no se completa |
+| Otras tarjetas NFC juntas | Pueden "competir" y confundir al lector |
+
+> Regla práctica: plana, quieta y en el lugar correcto. Con eso, el 95% de los problemas desaparecen.
+
+## Por qué el corto alcance es una ventaja
+
+### Intención
+
+Nadie abre tu perfil por accidente. Para que suceda, hay que acercar la tarjeta al teléfono a propósito. En un contexto profesional, ese gesto es el equivalente digital de entregar una tarjeta en la mano.
+
+### Seguridad
+
+Si el NFC funcionara a metros, cualquiera podría leer tarjetas en un vagón o en una fila. A centímetros, eso es prácticamente imposible sin que te des cuenta. Más en [¿es seguro el NFC?](@nfc-es-seguro).
+
+### Precisión
+
+En un mostrador con varias tarjetas o en una expo llena de gente, el NFC lee solo la tarjeta que está pegada al teléfono, no la del vecino.
+
+## Cómo acercar tu tarjeta para que se lea a la primera
+
+1. **Pantalla encendida.** En iPhone no se necesita desbloquear para ver la notificación; en Android, a veces sí.
+2. **Ubica la antena.** iPhone: parte superior trasera. Android: generalmente al centro de la espalda.
+3. **Tarjeta plana contra el teléfono**, casi tocando.
+4. **Quieta un segundo.**
+5. **Si no responde**, desliza lentamente de arriba hacia abajo o usa el QR.
+
+Si aun así falla, revisa [mi tarjeta NFC no se lee: 10 soluciones](@no-funciona-tarjeta-nfc).
+
+[[cta|Antena de tamaño completo, lectura confiable.|Las tarjetas HolaTap integran una antena que aprovecha el formato de tarjeta para leerse fácil en iPhone y Android.]]
+
+## ¿Se puede aumentar el alcance?
+
+Para tarjetas y celulares, no de forma práctica: el alcance lo definen las antenas y el estándar. Las aplicaciones que necesitan leer a metros usan otras tecnologías, como RFID UHF, que los celulares no pueden leer. En este caso, el NFC hace exactamente lo que debe: un intercambio breve, cercano e intencional.
+
+?? ¿Cuál es la distancia máxima del NFC?
+En condiciones ideales, hasta unos 10 cm. Con celulares y tarjetas, el rango práctico es de menos de 4 cm.
+
+?? ¿La funda del celular reduce el alcance?
+Las fundas comunes no afectan. Las muy gruesas o con placas metálicas pueden reducir o bloquear la lectura.
+
+?? ¿Por qué mi tarjeta solo funciona en una parte del celular?
+Porque la antena NFC del teléfono ocupa una zona específica. En iPhone está arriba; en Android suele estar al centro.
+
+?? ¿El NFC atraviesa la ropa o la cartera?
+Puede atravesar materiales delgados no metálicos, pero el alcance tan corto hace que en la práctica haya que acercar la tarjeta directamente.
+
+@@@ ndef-explicado
+title: NDEF explicado: el formato que hace que cualquier celular entienda una tarjeta NFC
+seo: ¿Qué es NDEF? El formato de datos del NFC explicado
+desc: Qué es NDEF (NFC Data Exchange Format), qué tipos de registros existen (URL, texto, vCard, wifi), cómo se guarda un enlace en una tarjeta NFC y por qué importa para la compatibilidad.
+cat: nfc
+product: pvc
+img: code on screen
+alt: Pantalla con líneas de código
+dek: Si el chip NFC es el sobre, NDEF es el idioma en que está escrita la carta. Gracias a él, un iPhone en México y un Android en Japón leen la misma tarjeta sin apps. Así funciona.
+tldr: NDEF (NFC Data Exchange Format) es el formato estándar del NFC Forum para guardar datos en etiquetas. | Un mensaje NDEF contiene uno o varios registros: URL, texto, contacto, wifi, entre otros. | Las URL se guardan comprimidas: el prefijo "https://" ocupa un solo byte. | Gracias a NDEF, cualquier celular compatible sabe qué hacer con la etiqueta sin apps.
+---
+Cuando acercas una tarjeta NFC a un teléfono y se abre una página web, parece simple. Pero para que eso funcione en millones de teléfonos de marcas distintas, todos tienen que hablar el mismo idioma. Ese idioma se llama **NDEF**.
+
+## Qué es NDEF
+
+NDEF significa **NFC Data Exchange Format**, formato de intercambio de datos NFC. Lo definió el NFC Forum, la organización que estandariza el NFC (puedes leer su origen en [breve historia del NFC](@historia-del-nfc)).
+
+NDEF establece cómo organizar la información dentro de una etiqueta para que el teléfono sepa:
+
+- **Qué tipo de dato** es (un enlace, un texto, un contacto…).
+- **Cuánto mide**.
+- **Qué hacer** con él.
+
+## Mensajes y registros
+
+La información NDEF se organiza en **mensajes**, y cada mensaje contiene uno o más **registros** (*records*). Cada registro tiene un encabezado con su tipo y longitud, y luego el contenido.
+
+Los tipos más comunes son:
+
+| Tipo de registro | Qué hace el celular | Uso típico |
+|---|---|---|
+| URI (enlace) | Abre la dirección en el navegador o la app correspondiente | Tarjetas de presentación, reseñas, menús |
+| Texto | Muestra el texto (a menudo requiere app) | Instrucciones, etiquetas de inventario |
+| vCard (MIME) | Ofrece guardar un contacto | Tarjetas de contacto sin perfil web |
+| Wifi | Ofrece conectarse a la red (soporte variable) | Hoteles, oficinas |
+| Smart Poster | Combina enlace y título | Pósters y publicidad |
+| Registro de aplicación (Android) | Abre una app específica | Integraciones con apps |
+
+## Cómo se guarda un enlace
+
+El registro URI tiene un truco elegante para ahorrar espacio: los prefijos más comunes se reemplazan por **un solo byte**. Por ejemplo:
+
+- 0x01 = "http://www."
+- 0x02 = "https://www."
+- 0x03 = "http://"
+- 0x04 = "https://"
+
+Así, en lugar de gastar 8 bytes en "https://", se usa uno. Por eso un chip de 144 bytes, como el NTAG213, alcanza de sobra para una dirección de perfil. Comparamos chips en [NTAG213, NTAG215 y NTAG216](@ntag213-ntag215-ntag216).
+
+> Un mensaje NDEF con un enlace a tu perfil ocupa típicamente menos de 50 bytes. El resto de la memoria del chip queda libre.
+
+## ¿Por qué las tarjetas profesionales usan URL y no vCard?
+
+Se podría grabar tu contacto directamente en el chip como vCard. Pero tiene limitaciones:
+
+1. **No se puede actualizar** sin reprogramar la tarjeta.
+2. **El espacio es reducido**: sin foto y con pocos campos.
+3. **La experiencia varía** entre iPhone y Android.
+4. **No hay métricas** de quién o cuántos la usaron.
+
+Con un registro URI, el teléfono abre tu **perfil web**, donde hay un botón para descargar tu vCard completa, siempre actualizada. Lo detallamos en [vCard: por qué "Guardar contacto" vale más que un número](@guardar-contacto-vcard).
+
+## NDEF y compatibilidad
+
+Para que una tarjeta funcione en iPhone sin apps, debe contener un **mensaje NDEF válido** con un registro URI. Si la etiqueta está vacía, mal formateada o usa un formato propietario, el iPhone no mostrará nada. Es una de las razones por las que conviene que un proveedor serio programe y **pruebe** cada tarjeta.
+
+[[cta|Programada, verificada y lista para tocar.|Cada tarjeta HolaTap lleva un mensaje NDEF con tu enlace único, probado en iPhone y Android, más un QR que abre lo mismo.]]
+
+## ¿Puedo ver el NDEF de una tarjeta?
+
+Sí. Apps como **NFC Tools** o **NXP TagInfo** muestran el contenido NDEF de una etiqueta: tipo de registro, enlace, tamaño y si está bloqueada. Es una buena forma de entender qué hay dentro de cualquier tarjeta NFC que recibas.
+
+?? ¿Qué significa NDEF?
+NFC Data Exchange Format: el formato estándar para guardar y leer datos en etiquetas NFC.
+
+?? ¿Una etiqueta NFC puede tener varios registros?
+Sí. Un mensaje NDEF puede contener varios registros, aunque el celular normalmente actúa sobre el primero.
+
+?? ¿Por qué mi iPhone no lee una etiqueta NFC nueva?
+Muchas etiquetas vienen vacías o sin formato NDEF. El iPhone solo reacciona automáticamente si encuentra un mensaje NDEF con un enlace válido.
+
+?? ¿NDEF es lo mismo que NFC?
+No. NFC es la tecnología de comunicación; NDEF es el formato de los datos que viajan por ella.
+
+@@@ nfc-en-metal
+title: ¿Por qué el metal interfiere con el NFC y cómo funcionan las tarjetas metálicas?
+seo: NFC en tarjetas de metal: cómo funcionan | HolaTap
+desc: Por qué el metal bloquea las señales NFC, cómo se fabrican las tarjetas metálicas con NFC, qué esperar de su lectura y cómo usarlas para que se lean a la primera.
+cat: nfc
+product: metal
+img: black metal card luxury
+alt: Tarjeta metálica negra sobre una superficie oscura
+dek: El metal y el NFC no se llevan bien, y aun así existen tarjetas metálicas que se leen con un toque. Te explicamos la física detrás del problema y cómo se resuelve.
+tldr: El metal absorbe y refleja el campo magnético del NFC, lo que impide que la antena de una etiqueta normal funcione. | Las tarjetas metálicas NFC usan construcciones especiales para dar a la antena una zona por donde el campo pueda llegar. | Se leen igual que las de PVC, aunque conviene acercarlas con un poco más de precisión. | El código QR grabado es un respaldo infalible.
+---
+Las tarjetas metálicas tienen algo especial: el peso, el frío del metal en la mano, el brillo del grabado. Pero si sabes un poco de física, te preguntarás cómo puede funcionar el NFC dentro de un material que, en teoría, lo bloquea.
+
+## Por qué el metal interfiere con el NFC
+
+El NFC funciona mediante un **campo magnético alternante** entre la antena del celular y la antena de la tarjeta. Cuando ese campo encuentra una superficie metálica, ocurren dos cosas:
+
+1. **Se inducen corrientes parásitas** (corrientes de Foucault) en el metal, que generan un campo opuesto y debilitan el original.
+2. **El campo se refleja o se absorbe**, en lugar de atravesar el material.
+
+Resultado: una etiqueta NFC común pegada sobre metal, o encerrada en él, prácticamente deja de funcionar. Por eso existen stickers NFC especiales "on-metal" con una capa de ferrita que aísla la antena.
+
+## Cómo se construye una tarjeta NFC metálica
+
+Los fabricantes resuelven el problema con distintas técnicas, según el diseño:
+
+- **Ventana o zona no metálica**: una parte de la tarjeta, a veces disimulada en el diseño, deja pasar el campo hacia la antena.
+- **Construcción híbrida**: una lámina de metal unida a capas de otro material donde se aloja el inlay NFC, con aislamiento magnético.
+- **Ferrita**: una capa que guía el campo magnético y separa la antena del metal.
+
+Cada fabricante tiene su propia ingeniería, pero el objetivo es el mismo: **que la antena reciba suficiente campo del celular** para encender el chip.
+
+> Una tarjeta metálica NFC bien diseñada se lee con un toque, igual que una de PVC. La diferencia está en la fabricación, no en cómo la usas.
+
+## ¿Se lee igual que una de PVC?
+
+En la práctica, sí, con dos matices:
+
+1. **La zona de lectura puede ser más precisa.** Conviene acercar la tarjeta plana, por la cara indicada, a la zona de la antena del celular.
+2. **La distancia útil puede ser algo menor.** Acercarla casi tocando el teléfono resuelve cualquier diferencia.
+
+Y como cada tarjeta HolaTap incluye un **código QR**, siempre hay un plan B. Si quieres comparar a fondo los dos materiales, revisa [tarjeta NFC de PVC o de metal](@tarjeta-pvc-vs-metal).
+
+[[cta|Metal que se siente. NFC que funciona.|La tarjeta metálica HolaTap combina negro mate y grabado con un chip NFC probado en iPhone y Android, más QR de respaldo.]]
+
+## Cómo usar tu tarjeta metálica para que impresione
+
+- **Acércala por la cara correcta**, plana, a la parte superior trasera del iPhone o al centro del Android.
+- **Mantenla quieta un segundo.** El gesto lento, además, deja que la otra persona aprecie la tarjeta.
+- **No la guardes junto a otras tarjetas NFC** en la misma funda si quieres usarla sin sacarla.
+- **Ofrece el QR** a quien tenga un teléfono sin NFC.
+
+## ¿Por qué elegir metal si es más complejo?
+
+Porque la primera impresión cuenta. Una tarjeta metálica comunica solidez, cuidado por el detalle y que no escatimas en tu imagen. Es la que la gente guarda en lugar de tirar. Para directivos, consultores, despachos o agentes de alto valor, ese efecto vale cada peso. Hablamos de la psicología detrás en [la primera impresión en negocios](@primera-impresion-negocios).
+
+?? ¿El NFC funciona en tarjetas de metal?
+Sí, si la tarjeta está diseñada para ello, con una construcción que permite que el campo del celular llegue a la antena.
+
+?? ¿Por qué un sticker NFC no funciona pegado en metal?
+Porque el metal genera corrientes que anulan el campo magnético. Para superficies metálicas existen stickers "on-metal" con una capa de ferrita.
+
+?? ¿La tarjeta metálica se puede dañar en el escáner del aeropuerto?
+No. Los escáneres de equipaje no afectan al chip NFC.
+
+?? ¿La tarjeta metálica pesa mucho?
+Pesa más que una de PVC, y esa es parte de su encanto, pero sigue cabiendo cómodamente en cualquier cartera o tarjetero.
+
+@@@ usos-nfc-vida-diaria
+title: 15 usos del NFC en la vida diaria (y en tu negocio) que quizá no conocías
+seo: 15 usos del NFC en la vida diaria y en negocios | HolaTap
+desc: Ideas prácticas para usar NFC en casa, en el auto, en la oficina y en tu negocio: pagos, automatizaciones, tarjetas de presentación, reseñas de Google, menús, wifi y más.
+cat: nfc
+product: pvc
+img: smart home phone
+alt: Persona usando su celular en una casa moderna
+dek: Pagar sin contacto es solo el principio. Con un celular y unas cuantas etiquetas, el NFC puede ahorrarte tiempo en casa, en el auto y, sobre todo, en tu negocio.
+tldr: El NFC sirve para mucho más que pagar: automatizaciones, accesos, transporte y emparejar dispositivos. | En negocios, sus usos más rentables son tarjetas de presentación, reseñas de Google, menús y catálogos. | En iPhone, la app Atajos permite crear automatizaciones que se activan con una etiqueta NFC. | Combinar NFC con código QR asegura que nadie se quede fuera.
+---
+Tienes NFC en el bolsillo desde hace años, pero probablemente lo usas solo para pagar. Aquí van quince usos, de lo cotidiano a lo comercial, para sacarle provecho.
+
+## En tu vida diaria
+
+### 1. Pagar sin contacto
+
+El más conocido. Tu tarjeta bancaria o tu celular se comunican con la terminal en un segundo, con datos tokenizados. Si te inquieta la seguridad, lee [¿es seguro el NFC?](@nfc-es-seguro).
+
+### 2. Transporte público
+
+En muchas ciudades del mundo, las tarjetas de transporte usan tecnologías de la misma familia, y cada vez más sistemas aceptan pago directo con tarjeta bancaria o celular.
+
+### 3. Abrir puertas
+
+Credenciales de oficina, llaves de hotel y, cada vez más, cerraduras inteligentes y llaves digitales de autos que viven en el celular.
+
+### 4. Emparejar audífonos y bocinas
+
+Muchos accesorios Bluetooth tienen una zona NFC: acercas el celular y se emparejan sin buscar en listas. Lo explicamos en [NFC vs. Bluetooth](@nfc-vs-bluetooth).
+
+### 5. Automatizar tu rutina
+
+En iPhone, la app **Atajos** permite crear automatizaciones personales que se activan al tocar una etiqueta NFC. En Android, apps como NFC Tools o Tasker hacen lo mismo. Ideas:
+
+- Etiqueta en el buró: activa el modo descanso y pone la alarma.
+- Etiqueta en el auto: abre tu app de mapas y tu playlist.
+- Etiqueta en el escritorio: activa el modo concentración.
+
+### 6. Compartir el wifi de casa
+
+Una etiqueta con los datos de tu red permite a tus visitas conectarse sin dictar contraseñas (el soporte varía por teléfono, así que un QR al lado es buena idea).
+
+### 7. Encontrar tus cosas
+
+Etiquetas en llaves, maletas o mochilas que abren un perfil con tus datos de contacto por si alguien las encuentra.
+
+## En tu negocio
+
+### 8. Tarjeta de presentación digital
+
+El uso estrella. Acercas tu tarjeta al celular de un prospecto y se abre tu perfil con un botón para guardarte en su agenda. Todo lo que necesitas saber está en [qué es una tarjeta NFC](@que-es-una-tarjeta-nfc).
+
+[[cta]]
+
+### 9. Reseñas de Google
+
+Una tarjeta en caja o en la mesa que lleva directo a calificar tu negocio. Es una de las formas más simples de conseguir reseñas en el momento justo. Lo explicamos en [cómo pedir reseñas en Google sin incomodar](@como-pedir-resenas-google).
+
+### 10. Menú digital
+
+Restaurantes y cafeterías colocan tarjetas o placas NFC con QR en las mesas para abrir el menú, que se actualiza sin reimprimir. Más ideas en [NFC en restaurantes](@nfc-restaurantes).
+
+### 11. Catálogo o portafolio
+
+Tiendas, despachos y creativos llevan a sus clientes a su catálogo o portafolio con un toque.
+
+### 12. Captura de leads en eventos
+
+En ferias y expos, una tarjeta NFC con perfil y formulario sustituye a cientos de tarjetas de papel y convierte visitas en contactos medibles. Guía completa en [cómo capturar leads en ferias y expos](@captura-de-leads-en-ferias).
+
+### 13. Gafetes inteligentes
+
+Credenciales de eventos que, además de identificar, abren el perfil profesional del asistente.
+
+### 14. Información de producto
+
+Etiquetas en empaques que muestran instrucciones, garantía, origen o videos de uso.
+
+### 15. Fidelización
+
+Programas de lealtad o encuestas de satisfacción que se abren con un toque al final de la compra.
+
+> Patrón común en todos los usos de negocio: el NFC elimina pasos entre el interés del cliente y la acción. Menos pasos, más conversiones.
+
+## El consejo que aplica a todos
+
+Combina siempre **NFC + QR**. El NFC da la experiencia más rápida; el QR asegura compatibilidad con cualquier teléfono. Es la fórmula que usamos en cada tarjeta HolaTap.
+
+?? ¿Para qué sirve el NFC del celular además de pagar?
+Para leer tarjetas y etiquetas, abrir puertas, emparejar accesorios, automatizar tareas y usar transporte público, entre otros.
+
+?? ¿Puedo crear automatizaciones con NFC en iPhone?
+Sí. La app Atajos permite crear automatizaciones personales que se activan al tocar una etiqueta NFC.
+
+?? ¿Cuál es el uso de NFC más rentable para un negocio?
+Para profesionales y vendedores, la tarjeta de presentación NFC. Para negocios con atención al público, la tarjeta de reseñas de Google.
+
+?? ¿Necesito etiquetas especiales para automatizaciones?
+Cualquier etiqueta NFC compatible, como las NTAG213, funciona para automatizaciones básicas.
+
+@@@ marketing-de-proximidad
+title: Marketing de proximidad: NFC, QR y beacons, ¿cuál funciona de verdad?
+seo: Marketing de proximidad: NFC vs QR vs beacons | HolaTap
+desc: Qué es el marketing de proximidad, cómo funcionan NFC, códigos QR y beacons Bluetooth, sus ventajas y fracasos, y cómo aplicarlo en tu negocio sin invadir a tus clientes.
+cat: negocios
+product: google
+img: retail store customer phone
+alt: Cliente usando su celular dentro de una tienda
+dek: Durante años nos prometieron tiendas que te enviarían ofertas al pasar frente a ellas. Lo que funcionó al final fue mucho más simple: que el cliente decida cuándo interactuar.
+tldr: El marketing de proximidad conecta a un cliente con contenido digital cuando está físicamente cerca de tu negocio o producto. | Los beacons Bluetooth prometían notificaciones automáticas, pero dependían de apps y permisos, y muchos usuarios los percibían como invasivos. | NFC y QR ganaron porque el cliente inicia la interacción. | Los usos más rentables hoy: reseñas, menús, catálogos, tarjetas de presentación y captura de leads.
+---
+"Imagina que pasas frente a una tienda y tu celular te avisa de una promoción." Esa fue la promesa del marketing de proximidad a principios de la década pasada. Sonaba futurista. En la práctica, la mayoría de esas campañas no despegaron. Lo que sí funcionó fue algo más humilde y, sobre todo, más respetuoso.
+
+## Qué es el marketing de proximidad
+
+Es cualquier estrategia que conecta a una persona con contenido digital **en el momento en que está cerca** de tu negocio, tu producto o tu equipo de ventas. El objetivo es aprovechar el contexto: alguien que está en tu restaurante, frente a tu aparador o hablando contigo en una expo está mucho más dispuesto a interactuar que alguien que ve un anuncio en su casa.
+
+## Las tres tecnologías principales
+
+| | Beacons Bluetooth | Código QR | NFC |
+|---|---|---|---|
+| Quién inicia | El negocio (notificación) | El cliente (escanea) | El cliente (toca) |
+| Requiere app | Casi siempre | No | No |
+| Alcance | Metros | Lo que alcance la cámara | Centímetros |
+| Fricción | Alta (permisos, Bluetooth, app) | Media (abrir cámara, enfocar) | Mínima (acercar) |
+| Percepción | A menudo invasiva | Neutral | Sorprendente |
+
+### Beacons: la promesa que se quedó corta
+
+Los beacons son pequeños emisores Bluetooth que anuncian su presencia. Para que un celular reaccionara, necesitaba tener **Bluetooth activo, una app específica instalada y permisos de ubicación**. Demasiadas condiciones. Además, las notificaciones no solicitadas se sentían como spam. Hoy se usan sobre todo en analítica interna y navegación en espacios grandes.
+
+### QR: el regreso inesperado
+
+El código QR existía desde los noventa, pero se volvió masivo cuando las cámaras de los celulares empezaron a leerlo sin apps y cuando la pandemia popularizó los menús digitales. Es universal y barato.
+
+### NFC: la experiencia más fluida
+
+Un toque y listo. Sin abrir la cámara, sin enfocar. Desde que los iPhone leen etiquetas automáticamente, el NFC dejó de tener la barrera de compatibilidad. Si quieres compararlo con más detalle, lee [código QR vs. NFC](@qr-vs-nfc).
+
+> La lección de una década de marketing de proximidad: gana la tecnología que deja que el cliente decida, no la que lo persigue.
+
+## Aplicaciones que sí generan resultados
+
+### Reseñas en el punto de venta
+
+Una tarjeta NFC con QR en caja o en la mesa lleva al cliente a calificar tu negocio mientras la experiencia está fresca. Es probablemente el uso con retorno más claro para negocios locales. Más en [por qué las reseñas de Google deciden tus ventas](@resenas-google-importancia).
+
+[[cta]]
+
+### Tarjetas de presentación inteligentes
+
+Tu equipo de ventas convierte cada saludo en un contacto guardado y en un dato medible. Lo vemos en [tarjetas NFC para equipos de ventas](@tarjeta-nfc-para-vendedores).
+
+### Menús y catálogos
+
+Contenido siempre actualizado, sin reimprimir, accesible con un toque o escaneo.
+
+### Captura de leads en eventos
+
+En vez de una pecera llena de tarjetas, un formulario que llega a tu plataforma. Guía en [cómo capturar leads en ferias](@captura-de-leads-en-ferias).
+
+## Buenas prácticas
+
+1. **Di claramente qué pasa al tocar**: "Toca para calificarnos", "Toca para ver el menú".
+2. **Combina NFC y QR** para cubrir todos los teléfonos.
+3. **Ubica la etiqueta donde termina la experiencia**: en la cuenta, en la entrega, al final de la reunión.
+4. **Mide**: si no sabes cuántas personas interactuaron, no sabes si funciona.
+5. **No pidas demasiado**: un solo objetivo por etiqueta.
+
+?? ¿Qué es el marketing de proximidad?
+Estrategias que conectan a una persona con contenido digital cuando está físicamente cerca de un negocio, producto o vendedor, usando tecnologías como NFC, QR o Bluetooth.
+
+?? ¿Los beacons siguen funcionando?
+Existen, pero su uso para enviar promociones se redujo porque requerían apps y permisos. Hoy se usan más en analítica y navegación interior.
+
+?? ¿Qué es mejor para un negocio pequeño, NFC o QR?
+Ambos juntos. El NFC da la mejor experiencia y el QR asegura compatibilidad total.
+
+?? ¿El marketing de proximidad respeta la privacidad?
+Con NFC y QR, sí, porque el cliente decide cuándo interactuar. Lo invasivo es enviar notificaciones no solicitadas.

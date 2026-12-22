@@ -1,0 +1,632 @@
+@@@ que-es-una-tarjeta-nfc
+title: ¿Qué es una tarjeta NFC? Guía completa para entenderla y elegir la tuya
+seo: ¿Qué es una tarjeta NFC? Guía completa 2027 | HolaTap
+desc: Qué es una tarjeta NFC, cómo funciona sin batería, qué guarda el chip, para qué sirve en negocios y cómo elegir una tarjeta de presentación NFC que sí valga la pena.
+cat: nfc
+product: pvc
+img: contactless card smartphone
+alt: Persona acercando una tarjeta a la parte trasera de un celular
+dek: Parece una tarjeta normal, pero dentro lleva una antena y un chip que hablan con cualquier celular moderno. Te explicamos qué es, qué puede hacer y qué no, y cómo sacarle provecho en tu negocio.
+tldr: Una tarjeta NFC es una tarjeta física con un chip y una antena que transmiten datos al acercarla a un celular. | No tiene batería: el teléfono le da la energía en el instante del toque. | En una tarjeta de presentación, el chip guarda un enlace a tu perfil digital, que puedes actualizar sin reimprimir. | Una buena tarjeta NFC incluye código QR de respaldo y una plataforma para medir resultados.
+---
+Si alguna vez pagaste acercando tu tarjeta bancaria a la terminal, ya usaste NFC. La misma tecnología que hace posible el pago sin contacto se usa hoy para algo mucho más cotidiano: **compartir tus datos de contacto con un toque**. Eso es, en esencia, una tarjeta NFC de presentación.
+
+Pero detrás de esa simplicidad hay más de lo que parece. En esta guía vamos a desarmar una tarjeta NFC pieza por pieza, para que sepas exactamente qué estás comprando, qué preguntas hacer y cómo distinguir una tarjeta que te ayuda a vender de un plástico bonito que no sirve para mucho.
+
+## Qué es una tarjeta NFC, en una frase
+
+Una tarjeta NFC es una tarjeta física, generalmente de PVC, metal o madera, que lleva dentro un **chip y una antena** capaces de transmitir información a un celular cuando se acercan a pocos centímetros. NFC son las siglas de *Near Field Communication*, comunicación de campo cercano.
+
+La palabra clave es *cercano*. El NFC no funciona a metros de distancia, como el Bluetooth o el wifi. Funciona a uno, dos o tres centímetros. Esa limitación, que parece un defecto, es justamente lo que lo vuelve práctico y seguro: el intercambio solo ocurre cuando tú decides acercar la tarjeta.
+
+Si quieres entender la tecnología de fondo con más detalle, tenemos una guía dedicada a [qué es NFC y cómo funciona](@que-es-nfc).
+
+## Cómo funciona por dentro: antena, chip y energía prestada
+
+Una tarjeta NFC tiene tres elementos que no ves:
+
+1. **Una antena de cobre o aluminio** en forma de espiral, que recorre el contorno interior de la tarjeta.
+2. **Un chip diminuto**, del tamaño de un grano de arroz o menor, conectado a la antena. Ahí se guarda la información.
+3. **Las capas de material** que protegen todo lo anterior: PVC impreso, metal o madera.
+
+Lo sorprendente es que **no hay batería**. Cuando acercas la tarjeta a un celular con NFC activo, el teléfono genera un pequeño campo electromagnético a 13.56 MHz. La antena de la tarjeta capta ese campo, que es suficiente para encender el chip durante una fracción de segundo. El chip responde enviando su contenido y el celular lo interpreta.
+
+Por eso una tarjeta NFC no se descarga, no se carga y no necesita mantenimiento. Mientras la antena y el chip estén íntegros, seguirá funcionando. Explicamos este proceso a fondo en [qué es un chip NFC y cómo funciona sin batería](@que-es-un-chip-nfc).
+
+> Dato útil: el chip de una tarjeta de presentación NFC no guarda tu teléfono, tu correo ni tu foto. Guarda un enlace. Toda tu información vive en tu perfil digital, y por eso puedes cambiarla sin tocar la tarjeta.
+
+## Qué información guarda el chip
+
+Los chips más comunes en tarjetas de presentación pertenecen a la familia NTAG de NXP, con capacidades que van de 144 a 888 bytes de memoria útil. Para ponerlo en perspectiva: 144 bytes alcanzan para una dirección web de longitud normal, pero no para una foto ni para un documento.
+
+Por eso las tarjetas profesionales no intentan meter todos tus datos en el chip. Guardan **una URL única** que apunta a tu perfil en línea. Ese enfoque tiene tres ventajas enormes:
+
+- **Puedes actualizar tu información** cuando cambias de teléfono, de puesto o de empresa, y la tarjeta física sigue sirviendo.
+- **Tu perfil puede ser tan completo como quieras**: foto, botones de WhatsApp y correo, redes, catálogo, ubicación, agenda.
+- **Cada visita se puede medir**: cuántas veces abrieron tu perfil, cuántas fue con un toque y en qué enlaces hicieron clic.
+
+Si te interesa la parte técnica de los chips, revisa nuestra comparativa de [NTAG213, NTAG215 y NTAG216](@ntag213-ntag215-ntag216).
+
+## Para qué sirve una tarjeta NFC en un negocio
+
+El uso más popular es la **tarjeta de presentación digital**, pero no es el único. Estas son las aplicaciones que más vemos en México:
+
+### Tarjeta de presentación digital
+
+Acercas tu tarjeta al celular de un prospecto y se abre tu perfil con un botón para guardarte en su agenda. Se acabó deletrear correos, buscar una pluma o ver cómo tu tarjeta de papel termina olvidada en una bolsa. Es la aplicación que hace a HolaTap lo que es.
+
+### Reseñas de Google
+
+Una tarjeta en el mostrador o en la mesa que lleva al cliente directo a la pantalla para calificar tu negocio. Reduce la fricción de buscar tu ficha y aprovecha el momento en que la experiencia sigue fresca. Lo explicamos en [por qué las reseñas de Google deciden tus ventas](@resenas-google-importancia).
+
+### Menús, catálogos y portafolios
+
+Restaurantes, tiendas y despachos usan tarjetas o placas NFC para abrir su menú, su catálogo o su portafolio sin imprimir folletos que se vuelven obsoletos.
+
+### Control de acceso y credenciales
+
+Muchas credenciales de oficina y llaves de hotel usan tecnologías de la misma familia. En estos casos suele intervenir un lector dedicado y protocolos de seguridad adicionales.
+
+[[cta]]
+
+## Tarjeta NFC vs. tarjeta con código QR
+
+Es la pregunta más frecuente, y la respuesta corta es: **no tienes que elegir**. Una buena tarjeta NFC lleva también un código QR impreso que abre exactamente el mismo perfil.
+
+| Característica | NFC | Código QR |
+|---|---|---|
+| Cómo se usa | Acercar la tarjeta al celular | Abrir la cámara y apuntar |
+| Velocidad | Inmediata, casi sin pasos | Requiere enfocar y tocar el enlace |
+| Compatibilidad | iPhone XS en adelante y la mayoría de Android | Prácticamente cualquier smartphone con cámara |
+| Experiencia | Sorprende y se recuerda | Conocida y universal |
+| Ideal para | Entregas en persona | Respaldo, impresos, pantallas |
+
+El NFC gana en experiencia y velocidad; el QR gana en compatibilidad universal. Juntos cubren al 100% de los celulares con internet. Ampliamos esta comparación en [código QR vs. NFC](@qr-vs-nfc).
+
+## Compatibilidad: ¿funciona con todos los celulares?
+
+Casi todos los smartphones vendidos en los últimos años leen NFC:
+
+- **iPhone**: desde el iPhone XS y XR, el iPhone lee etiquetas NFC en segundo plano, sin abrir ninguna app. Solo hay que acercar la tarjeta a la parte superior trasera. Detalles en [NFC en iPhone](@nfc-en-iphone).
+- **Android**: la gran mayoría de los equipos de gama media y alta incluyen NFC. En algunos hay que activarlo desde los ajustes rápidos. Te explicamos cómo en [cómo activar NFC en Android](@como-activar-nfc-android).
+- **Teléfonos sin NFC**: para ellos existe el código QR.
+
+## Qué hace que una tarjeta NFC sea buena (y no solo bonita)
+
+No todas las tarjetas NFC son iguales. Antes de comprar, revisa estos puntos:
+
+1. **Perfil editable**: si la tarjeta guarda tus datos directamente y no un enlace a un perfil, tendrás que reprogramarla cada vez que algo cambie.
+2. **Código QR de respaldo**: sin QR, pierdes a quien tenga un teléfono sin NFC.
+3. **Botón de guardar contacto**: que tu información llegue completa a la agenda del otro, con nombre, puesto, teléfono y correo.
+4. **Métricas**: saber cuántas personas abrieron tu perfil y en qué hicieron clic convierte la tarjeta en una herramienta de ventas.
+5. **Captura de leads**: un formulario en tu perfil para que el prospecto te deje sus datos.
+6. **Diseño profesional y materiales duraderos**: la tarjeta sigue siendo tu primera impresión física.
+7. **Pruebas reales**: que el proveedor pruebe cada tarjeta en iPhone y Android antes de enviarla.
+
+Tenemos una lista más completa en [cómo elegir una tarjeta NFC: checklist de 12 puntos](@como-elegir-tarjeta-nfc).
+
+## Mitos comunes sobre las tarjetas NFC
+
+**"Me pueden robar datos si alguien acerca su teléfono."** La tarjeta solo contiene un enlace público, el mismo que tú compartes a propósito. No hay datos bancarios ni contraseñas. Lo explicamos en [¿es seguro el NFC?](@nfc-es-seguro).
+
+**"Se descarga o se gasta."** No tiene batería. Los chips NTAG están diseñados para conservar sus datos durante años y soportar miles de lecturas.
+
+**"La otra persona necesita una app."** No. En iPhone y Android modernos el perfil se abre en el navegador.
+
+**"Es una moda pasajera."** El NFC lleva más de veinte años en desarrollo y es el estándar detrás de los pagos sin contacto en todo el mundo. Lo que cambió es que ahora está en todos los bolsillos.
+
+## Cuánto dura una tarjeta NFC
+
+La vida útil depende más del material que del chip. Una tarjeta de PVC bien fabricada resiste el uso diario durante años; una metálica, todavía más. Lo que puede dañarla es doblarla con fuerza, perforarla o exponerla a calor extremo, porque eso puede romper la antena interna. Si quieres comparar materiales, revisa [tarjeta NFC de PVC o de metal](@tarjeta-pvc-vs-metal).
+
+## La conclusión: una tarjeta, todo un sistema
+
+Una tarjeta NFC no es solo un plástico con chip. Bien implementada, es tu **perfil digital, tu canal de contacto y tu fuente de datos** en un objeto que cabe en la cartera. Te ahorra reimpresiones, te hace memorable y, sobre todo, convierte un saludo en una conversación que puedes medir y retomar.
+
+En HolaTap diseñamos tu tarjeta con tu marca, programamos el chip y el QR, probamos cada pieza en iPhone y Android y te entregamos tu perfil listo, con la plataforma web incluida para ver visitas, taps, clics y leads. [Cotiza la tuya aquí](#cotizar).
+
+[[cta:metal|¿Buscas algo más premium?|La tarjeta metálica HolaTap tiene el mismo chip, el mismo perfil y la misma plataforma, con el peso y el grabado que hacen que nadie la quiera tirar.]]
+
+?? ¿Qué es una tarjeta NFC en palabras simples?
+Es una tarjeta con un chip y una antena que, al acercarla a un celular, le envía información, normalmente un enlace a tu perfil digital. No usa batería y no requiere apps.
+
+?? ¿Qué diferencia hay entre una tarjeta NFC y una tarjeta de presentación normal?
+La de papel solo muestra lo que tiene impreso y se queda con la otra persona. La NFC abre un perfil completo y actualizable, permite guardarte en la agenda con un toque y te dice cuántas personas te visitaron.
+
+?? ¿Necesito internet para usar una tarjeta NFC?
+La tarjeta no, pero el celular que la lee necesita conexión para abrir tu perfil en línea, igual que para abrir cualquier página web.
+
+?? ¿Se puede reprogramar una tarjeta NFC?
+Técnicamente muchas sí, aunque en una tarjeta profesional no hace falta: como guarda un enlace a tu perfil, cambias tu información desde la plataforma y la tarjeta sigue igual.
+
+?? ¿Funciona si mi tarjeta es de metal?
+Sí, si está diseñada para ello. El metal bloquea las ondas, así que las tarjetas metálicas NFC usan una construcción especial para que el chip se lea correctamente. Lo explicamos en nuestra guía sobre NFC en tarjetas de metal.
+
+@@@ que-es-nfc
+title: ¿Qué es NFC? La tecnología que ya traes en el bolsillo, explicada sin tecnicismos
+seo: ¿Qué es NFC y cómo funciona? Explicación clara | HolaTap
+desc: Qué es NFC (Near Field Communication), cómo funciona, para qué sirve en tu celular, sus modos de operación, su alcance y por qué está cambiando las tarjetas de presentación.
+cat: nfc
+product: pvc
+img: phone contactless payment terminal
+alt: Celular acercándose a una terminal de pago sin contacto
+dek: NFC es la tecnología detrás de los pagos sin contacto, las credenciales de acceso y las tarjetas de presentación digitales. Esta es la explicación que nos hubiera gustado leer la primera vez.
+tldr: NFC significa Near Field Communication: comunicación inalámbrica a muy corta distancia, de unos pocos centímetros. | Opera a 13.56 MHz y puede funcionar sin batería en uno de los dos dispositivos. | Tiene tres modos: lectura y escritura de etiquetas, emulación de tarjeta (pagos) y comunicación entre dos dispositivos. | Está en la mayoría de los smartphones actuales, iPhone y Android incluidos.
+---
+NFC es una de esas tecnologías que usas todos los días sin pensar en ella. Está en tu celular, en tu tarjeta bancaria, quizá en la credencial de tu oficina o en la tarjeta del transporte público de tu ciudad. Y, cada vez más, en las tarjetas de presentación de los profesionales que quieren destacar.
+
+Vamos a explicarla desde cero, sin fórmulas, pero sin quedarnos en la superficie.
+
+## Qué significa NFC
+
+NFC son las siglas en inglés de **Near Field Communication**, que en español se traduce como *comunicación de campo cercano*. Es un estándar de comunicación inalámbrica que permite a dos dispositivos intercambiar datos cuando están muy cerca, típicamente a menos de 4 centímetros.
+
+NFC nació a principios de la década de 2000 como evolución de la identificación por radiofrecuencia, conocida como RFID. Sony y Philips (cuya división de semiconductores se convertiría después en NXP) desarrollaron la base del estándar, y en 2004 se fundó el **NFC Forum**, la organización que hasta hoy define cómo deben entenderse los dispositivos NFC entre sí. Si te interesa ese recorrido, lo contamos en [breve historia del NFC](@historia-del-nfc).
+
+## Cómo funciona NFC
+
+NFC funciona por **inducción electromagnética**. Suena complicado, pero la idea es sencilla:
+
+1. Un dispositivo activo, como tu celular, genera un campo electromagnético alternante en la frecuencia de 13.56 MHz.
+2. Un dispositivo pasivo, como una etiqueta o una tarjeta NFC, tiene una antena en forma de bobina. Cuando entra en ese campo, se induce en ella una pequeña corriente eléctrica.
+3. Esa corriente alimenta el chip, que responde modulando el campo para enviar sus datos de vuelta.
+4. El celular interpreta la respuesta y ejecuta una acción: abrir un enlace, mostrar un contacto, completar un pago.
+
+Todo esto sucede en una fracción de segundo. Y lo más interesante es que **la etiqueta no necesita batería**: obtiene su energía del campo que genera el teléfono. Profundizamos en eso en [qué es un chip NFC](@que-es-un-chip-nfc).
+
+> NFC transmite a velocidades de 106, 212 o 424 kbit/s. Es poco comparado con el wifi, pero más que suficiente para enviar un enlace, un contacto o la autorización de un pago en un instante.
+
+## Los tres modos de NFC
+
+El NFC Forum define tres formas de operación. Entenderlas ayuda a ver por qué la misma tecnología sirve para cosas tan distintas.
+
+### 1. Modo lectura y escritura
+
+El celular lee o escribe información en una etiqueta pasiva. Es el modo de las **tarjetas de presentación NFC**, los stickers inteligentes, las etiquetas de productos y los pósters interactivos. El teléfono lee el contenido de la etiqueta, por ejemplo una URL, y lo abre.
+
+### 2. Modo emulación de tarjeta
+
+El celular se comporta como si fuera una tarjeta sin contacto. Es lo que pasa cuando pagas con Apple Pay, Google Wallet o la billetera de tu banco: la terminal "cree" que le acercaste una tarjeta bancaria. Este modo usa elementos seguros y tokenización para proteger los datos.
+
+### 3. Modo entre pares (peer-to-peer)
+
+Dos dispositivos activos intercambian información. Algunos Android lo usaron durante años para compartir archivos o contactos (Android Beam), aunque esa función se retiró en versiones recientes. Hoy se usa sobre todo para emparejar accesorios.
+
+## Para qué sirve NFC en la vida diaria
+
+Los usos más comunes son:
+
+- **Pagos sin contacto** con tarjeta o con el celular.
+- **Transporte público** en muchas ciudades del mundo.
+- **Control de acceso** en oficinas, hoteles y gimnasios.
+- **Tarjetas de presentación digitales** que abren tu perfil con un toque.
+- **Reseñas y menús** en restaurantes y comercios.
+- **Emparejar audífonos o bocinas** sin buscar el dispositivo en la lista de Bluetooth.
+- **Automatizaciones**: un sticker en el buró que activa el modo noche, uno en el auto que abre tu app de mapas.
+
+Hicimos una lista con [15 usos del NFC en la vida diaria](@usos-nfc-vida-diaria) por si quieres ideas.
+
+## NFC frente a otras tecnologías inalámbricas
+
+| Tecnología | Alcance típico | Necesita emparejar | Uso ideal |
+|---|---|---|---|
+| NFC | Hasta 4 cm | No | Intercambios intencionales e instantáneos |
+| Bluetooth | Hasta 10 m o más | Sí, normalmente | Audio, accesorios, datos continuos |
+| Wifi | Decenas de metros | Sí, con contraseña | Internet y archivos grandes |
+| RFID UHF | Varios metros | No | Inventarios y logística |
+| Código QR | Lo que alcance la cámara | No | Compartir enlaces impresos |
+
+El corto alcance del NFC no es un defecto: es una característica de diseño. Como hay que acercar los dispositivos a propósito, el intercambio es intencional, rápido y difícil de interceptar. Lo comparamos con detalle en [NFC vs. Bluetooth](@nfc-vs-bluetooth) y [NFC vs. RFID](@nfc-vs-rfid).
+
+## ¿Mi celular tiene NFC?
+
+Muy probablemente sí. Todos los iPhone desde el modelo 7 tienen NFC, y desde el **iPhone XS y XR** leen etiquetas en segundo plano, sin abrir ninguna app. En Android, la mayoría de los equipos de gama media y alta lo incluyen. Para salir de dudas, sigue nuestra guía [¿mi celular tiene NFC? 5 formas de saberlo](@mi-celular-tiene-nfc).
+
+[[cta|Comprueba el NFC con tu propia tarjeta.|Una tarjeta HolaTap abre tu perfil digital con un toque en iPhone y Android, y trae un QR de respaldo para cualquier otro teléfono.]]
+
+## ¿Es seguro el NFC?
+
+Es una de las tecnologías inalámbricas más seguras para el uso cotidiano, precisamente por su corto alcance. Para leer una etiqueta hay que estar prácticamente pegado a ella. En los pagos, además, se usan tokens y criptografía que hacen inútil cualquier dato interceptado.
+
+En el caso de una tarjeta de presentación, el chip solo guarda un enlace público a tu perfil, el mismo que compartes a propósito. Separamos mitos de riesgos reales en [¿es seguro el NFC?](@nfc-es-seguro).
+
+## Por qué NFC está transformando las tarjetas de presentación
+
+Durante siglos, presentarse implicó entregar un trozo de papel. NFC cambia la ecuación de tres formas:
+
+1. **El contacto llega completo**: con un toque, tu nombre, teléfono, correo y empresa pueden quedar guardados en la agenda de la otra persona.
+2. **La información siempre está vigente**: como la tarjeta abre un perfil en línea, lo actualizas cuando quieras.
+3. **Cada encuentro deja un dato**: sabes cuántas veces se abrió tu perfil y qué le interesó a tu prospecto.
+
+Por eso, para muchos profesionales, la tarjeta NFC dejó de ser una curiosidad para convertirse en su herramienta de ventas más usada. Si quieres ver cómo se traduce en una tarjeta concreta, revisa [qué es una tarjeta NFC](@que-es-una-tarjeta-nfc).
+
+?? ¿Qué significa NFC en un celular?
+Que el teléfono tiene una antena y un controlador capaces de comunicarse con tarjetas, etiquetas y terminales NFC a pocos centímetros. Se usa para pagar, leer etiquetas y emparejar accesorios.
+
+?? ¿El NFC gasta batería?
+Muy poca. El celular solo genera el campo de lectura cuando la pantalla está encendida y desbloqueada, y el consumo es mínimo comparado con la pantalla o el GPS.
+
+?? ¿A qué distancia funciona el NFC?
+En la práctica, a menos de 4 centímetros. Por eso hay que acercar la tarjeta casi hasta tocar el teléfono.
+
+?? ¿Necesito una app para usar NFC?
+Para leer etiquetas con enlaces, no. iPhone XS y posteriores y la mayoría de los Android abren el enlace directamente desde una notificación.
+
+?? ¿NFC y RFID son lo mismo?
+NFC es un subconjunto de la tecnología RFID que opera en alta frecuencia (13.56 MHz), con alcance muy corto y la capacidad de que un celular actúe como lector y como tarjeta.
+
+@@@ que-es-un-chip-nfc
+title: ¿Qué es un chip NFC y cómo funciona sin batería?
+seo: ¿Qué es un chip NFC? Cómo funciona sin batería | HolaTap
+desc: Qué es un chip NFC, de qué está hecho, cómo obtiene energía del celular, cuánta memoria tiene, cuánto dura y qué tipos existen. Explicado para personas, no para ingenieros.
+cat: nfc
+product: pvc
+img: microchip macro electronics
+alt: Primer plano de un microchip sobre una placa electrónica
+dek: Mide menos que una lenteja, no tiene batería y puede funcionar durante años. El chip NFC es la pieza que hace posible que una tarjeta abra tu perfil con un toque. Así funciona.
+tldr: Un chip NFC es un circuito integrado diminuto conectado a una antena de bobina. | Se alimenta del campo electromagnético del celular: no necesita batería ni carga. | Su memoria es pequeña, de 144 a 888 bytes en los chips NTAG más comunes, suficiente para un enlace. | Los fabricantes especifican retención de datos de alrededor de 10 años y decenas de miles de ciclos de escritura.
+---
+Cuando la gente toca por primera vez una tarjeta NFC con su celular y ve abrirse un perfil, la pregunta casi siempre es la misma: *¿y de dónde saca la energía?* La respuesta está en un componente tan pequeño que es difícil de ver a simple vista: el chip NFC.
+
+## Qué es un chip NFC
+
+Un chip NFC es un **circuito integrado** diseñado para comunicarse por campo cercano a 13.56 MHz. En una tarjeta o etiqueta, el chip va conectado a una **antena en forma de espiral**, hecha de cobre, aluminio o tinta conductora. Juntos forman lo que en la industria se llama un *inlay* o incrustación.
+
+El chip por sí solo no hace nada. Necesita la antena para recibir energía y para comunicarse. Por eso, cuando una tarjeta NFC deja de funcionar, casi nunca es culpa del chip: lo más común es que la antena se haya roto por un doblez fuerte o una perforación.
+
+## Cómo funciona sin batería
+
+Aquí está la parte que parece magia y en realidad es física de bachillerato:
+
+1. Tu celular tiene su propia antena NFC, que al activarse genera un **campo magnético que oscila** 13.56 millones de veces por segundo.
+2. Cuando acercas la tarjeta, ese campo atraviesa la bobina de la tarjeta e **induce una corriente eléctrica** en ella. Es el mismo principio de los cargadores inalámbricos.
+3. Esa corriente, aunque mínima, basta para **encender el chip** durante el tiempo que dure el contacto.
+4. El chip responde **modulando la carga** de su antena. El celular detecta esas variaciones y las traduce en datos.
+5. Al alejar la tarjeta, el chip se apaga. No guarda energía ni la necesita.
+
+> Por eso decimos que una tarjeta NFC "no se descarga": nunca tuvo carga. Cada lectura es alimentada por el teléfono que la toca.
+
+## Qué guarda un chip NFC y cuánta memoria tiene
+
+Los chips más usados en tarjetas de presentación y etiquetas son los **NTAG** de NXP. Sus capacidades de memoria útil son:
+
+| Chip | Memoria útil | Qué cabe, en la práctica |
+|---|---|---|
+| NTAG213 | 144 bytes | Una URL de longitud normal |
+| NTAG215 | 504 bytes | Una URL larga o un contacto básico |
+| NTAG216 | 888 bytes | Un contacto más completo o varios registros |
+
+Ninguno alcanza para una foto, un video o un PDF. Por eso las tarjetas profesionales guardan **un enlace a tu perfil digital** y dejan que todo lo demás viva en internet. Así puedes cambiar tus datos sin reprogramar nada. Comparamos los tres chips en [NTAG213, NTAG215 y NTAG216](@ntag213-ntag215-ntag216).
+
+El formato en que se guarda la información se llama **NDEF**, y es lo que permite que cualquier celular entienda el contenido sin apps. Lo explicamos en [NDEF explicado](@ndef-explicado).
+
+## Cuánto dura un chip NFC
+
+Según las hojas de datos de NXP para la familia NTAG21x, estos chips ofrecen:
+
+- **Retención de datos de 10 años**: la información se conserva sin energía durante al menos ese tiempo.
+- **100,000 ciclos de escritura**: puedes regrabarlo muchísimas veces.
+- **Lecturas prácticamente ilimitadas**: leer no desgasta la memoria como escribir.
+
+En una tarjeta de presentación, que se escribe una vez y se lee miles, el límite real lo pone el **material de la tarjeta**, no el chip. Un PVC bien laminado o una tarjeta metálica bien construida protegen la antena durante años de uso diario.
+
+## Tipos de chips NFC
+
+El NFC Forum define varios tipos de etiquetas según el estándar en que se basan:
+
+- **Tipo 2** (ISO/IEC 14443-A): aquí viven los NTAG213/215/216. Son baratos, compatibles con todos los celulares y perfectos para enlaces.
+- **Tipo 4** (ISO/IEC 14443-A/B): chips más sofisticados, como los NTAG 424 DNA o los DESFire, con criptografía para autenticación y control de acceso.
+- **Tipo 5** (ISO/IEC 15693): mayor alcance relativo, usados en bibliotecas, logística y sensores médicos.
+- **MIFARE Classic**: muy popular en transporte y accesos durante años, aunque su cifrado original fue vulnerado en 2008 y hoy se considera inseguro para aplicaciones sensibles.
+
+Para una tarjeta de presentación, un chip Tipo 2 es la opción lógica: máxima compatibilidad y nada de datos sensibles que proteger. Si te preocupa la copia, lee [¿pueden clonar mi tarjeta NFC?](@pueden-clonar-tarjeta-nfc).
+
+[[cta|Un chip probado en iPhone y Android, en tu tarjeta.|Programamos el chip NFC y el QR de cada tarjeta HolaTap y los probamos antes de enviarla. Tú solo la acercas.]]
+
+## Qué puede dañar un chip NFC
+
+Los chips son resistentes, pero hay enemigos claros:
+
+- **Doblar la tarjeta con fuerza**, que puede cortar la antena.
+- **Perforarla**, por ejemplo para ponerle una argolla, sin saber por dónde pasa la bobina.
+- **Calor extremo**, como dejarla sobre el tablero del auto a pleno sol durante horas.
+- **Campos magnéticos o eléctricos muy intensos**, poco comunes en la vida diaria.
+
+Lo que *no* la daña: el agua de una lluvia, los imanes de una funda o los escáneres de aeropuerto. Si tu tarjeta deja de leerse, revisa primero nuestra guía [mi tarjeta NFC no se lee: 10 soluciones](@no-funciona-tarjeta-nfc).
+
+## El chip es la parte pequeña; el sistema es lo que importa
+
+Un chip NFC cuesta poco. Lo valioso es lo que hay alrededor: un diseño que represente tu marca, un perfil digital que convierta y una plataforma que te diga qué está pasando. Esa es la diferencia entre comprar un sticker programable y tener una herramienta de ventas.
+
+En HolaTap usamos chips compatibles con iPhone y Android, los programamos con tu enlace único, agregamos un QR de respaldo y te entregamos la [plataforma web](/plataforma.html) para editar tu perfil y medir cada toque.
+
+?? ¿Un chip NFC tiene GPS o puede rastrearme?
+No. Un chip NFC pasivo no tiene batería, ni GPS, ni conexión a internet. Solo responde cuando un lector está a pocos centímetros.
+
+?? ¿Se puede borrar un chip NFC con un imán?
+No en condiciones normales. Los imanes de bolsos, fundas o refrigeradores no borran la memoria de un chip NFC.
+
+?? ¿Cuánta información cabe en un chip NFC?
+Los NTAG más comunes guardan entre 144 y 888 bytes útiles. Es suficiente para un enlace o un contacto básico, no para fotos ni documentos.
+
+?? ¿Un chip NFC se puede bloquear para que nadie lo reescriba?
+Sí. Los chips NTAG permiten bloquear la memoria de forma permanente o protegerla con contraseña, lo que evita que alguien cambie el enlace.
+
+@@@ ntag213-ntag215-ntag216
+title: NTAG213, NTAG215 y NTAG216: diferencias y cuál conviene para una tarjeta de presentación
+seo: NTAG213 vs NTAG215 vs NTAG216: diferencias reales | HolaTap
+desc: Comparativa clara de los chips NTAG213, NTAG215 y NTAG216: memoria, compatibilidad, seguridad y cuál elegir para una tarjeta de presentación NFC, stickers o reseñas.
+cat: nfc
+product: pvc
+img: nfc tag sticker
+alt: Etiquetas adhesivas con chip NFC sobre una mesa
+dek: Si estás comparando tarjetas NFC, tarde o temprano verás estos tres nombres. La diferencia principal es la memoria, pero no siempre más es mejor. Te ayudamos a elegir con criterio.
+tldr: Los tres chips son de NXP, usan el mismo estándar y funcionan con cualquier celular NFC. | La diferencia es la memoria útil: 144, 504 y 888 bytes. | Para una tarjeta que guarda un enlace a tu perfil, NTAG213 es suficiente; NTAG215 y 216 dan holgura para enlaces largos o contactos. | Más importante que el chip es que la tarjeta guarde un enlace editable y tenga QR de respaldo.
+---
+Cuando empiezas a investigar tarjetas NFC, aparecen siglas que parecen importantes: NTAG213, NTAG215, NTAG216. Algunos vendedores las usan como argumento de venta ("¡con chip NTAG216!") sin explicar si eso cambia algo para ti. Vamos a aclararlo.
+
+## Qué son los chips NTAG
+
+NTAG es una familia de chips NFC fabricados por **NXP Semiconductors**, la empresa que nació de la división de semiconductores de Philips, uno de los creadores del NFC. Los NTAG21x cumplen con el estándar **NFC Forum Tipo 2** y con **ISO/IEC 14443-A**, lo que significa que cualquier celular con NFC puede leerlos sin apps.
+
+Son, por mucho, los chips más usados en tarjetas de presentación, stickers, etiquetas de producto y pósters inteligentes. Si quieres entender qué hace un chip antes de comparar modelos, empieza por [qué es un chip NFC](@que-es-un-chip-nfc).
+
+## La diferencia principal: memoria
+
+Los tres comparten arquitectura. Lo que cambia es cuántos datos puedes guardar:
+
+| | NTAG213 | NTAG215 | NTAG216 |
+|---|---|---|---|
+| Memoria total | 180 bytes | 540 bytes | 924 bytes |
+| Memoria útil para datos | 144 bytes | 504 bytes | 888 bytes |
+| URL que cabe (aprox.) | Hasta ~130 caracteres | Varios cientos de caracteres | Más de 800 caracteres |
+| Contacto vCard | No práctico | Básico | Más completo |
+| Compatibilidad | Universal | Universal | Universal |
+| Uso típico | Enlaces, tarjetas, reseñas | Enlaces largos, figuras de juegos | Contactos, varios registros |
+
+Un detalle técnico que ayuda: cuando guardas una URL en formato NDEF, el prefijo "https://" se comprime en un solo byte. Así que en 144 bytes cabe sin problema una dirección como *holatap.com.mx/tunombre* y mucho más.
+
+## Lo que tienen en común
+
+Los tres chips comparten características que suelen omitirse en las comparativas:
+
+- **Lectura en iPhone y Android** sin apps, al ser NFC Forum Tipo 2.
+- **Contador NFC de 24 bits** integrado, que puede incrementarse con cada lectura.
+- **Firma de originalidad** basada en criptografía de curva elíptica, que permite verificar que el chip es auténtico de NXP.
+- **Protección con contraseña de 32 bits** para evitar que alguien reescriba el contenido.
+- **Bloqueo permanente** de la memoria, opcional.
+- **Retención de datos de 10 años** y **100,000 ciclos de escritura**, según NXP.
+
+En otras palabras: en durabilidad, compatibilidad y seguridad básica, son prácticamente iguales.
+
+## Entonces, ¿cuál conviene para una tarjeta de presentación?
+
+Depende de **qué guarda la tarjeta**:
+
+### Si guarda un enlace a tu perfil digital
+
+Es el enfoque moderno y el que usamos en HolaTap. El chip solo contiene una URL corta y todo lo demás vive en tu perfil en línea. Aquí **NTAG213 cumple de sobra** y NTAG215 o 216 no aportan nada visible para quien toca la tarjeta. Lo que sí importa es:
+
+- Que el perfil sea **editable** sin reprogramar.
+- Que el chip esté **protegido contra reescritura**.
+- Que exista un **QR de respaldo**.
+
+### Si guarda tu contacto directamente (vCard en el chip)
+
+Algunas tarjetas económicas graban tu vCard en el chip para que el teléfono muestre el contacto sin internet. Aquí sí necesitas **NTAG215 o NTAG216**. Pero tiene desventajas serias:
+
+- Si cambias de teléfono o puesto, **tienes que reprogramar la tarjeta**.
+- No puedes incluir foto, redes, catálogo ni botones de WhatsApp de forma práctica.
+- **No hay métricas**: nunca sabrás si alguien la usó.
+- El comportamiento varía entre iPhone y Android con vCards en etiquetas.
+
+Por eso preferimos el enfoque de enlace + perfil + botón de guardar contacto, que entrega la vCard completa desde la web. Te explicamos por qué en [vCard: qué es y por qué "Guardar contacto" vale más que un número](@guardar-contacto-vcard).
+
+[[cta|Te preocupa el chip; a nosotros, que te funcione.|Cada tarjeta HolaTap guarda un enlace protegido a tu perfil editable, lleva QR de respaldo y se prueba en iPhone y Android antes de salir.]]
+
+## ¿Y los chips más avanzados?
+
+Existen chips como el **NTAG 424 DNA**, que genera un mensaje cifrado distinto en cada lectura (tecnología SUN, con AES-128). Sirven para autenticar productos de lujo, boletos o documentos, porque hacen prácticamente imposible clonar la etiqueta.
+
+Para una tarjeta de presentación, cuyo objetivo es *compartir* un enlace público, esa protección es innecesaria. Pero es bueno saber que existe si alguna vez necesitas autenticidad. Profundizamos en [¿pueden clonar mi tarjeta de presentación NFC?](@pueden-clonar-tarjeta-nfc).
+
+## Cómo saber qué chip tiene tu tarjeta
+
+Si tienes un Android, puedes instalar una app gratuita de lectura NFC (como NFC Tools o NXP TagInfo) y acercar la tarjeta. La app te mostrará el tipo de chip, la memoria y el contenido. En iPhone también existen apps de lectura, aunque con información más limitada.
+
+## Lo que de verdad deberías comparar
+
+Elegir una tarjeta por el modelo de chip es como elegir un auto por la marca de los tornillos. Lo importante está en otro lado:
+
+1. **¿El perfil es editable?**
+2. **¿Incluye QR?**
+3. **¿Puedo ver métricas y recibir leads?**
+4. **¿El diseño y el material representan bien mi marca?**
+5. **¿Prueban cada tarjeta antes de enviarla?**
+
+Si quieres la lista completa, usa nuestro [checklist para elegir una tarjeta NFC](@como-elegir-tarjeta-nfc).
+
+?? ¿NTAG216 es mejor que NTAG213?
+Tiene más memoria, pero para una tarjeta que guarda un enlace a tu perfil no hay diferencia perceptible. Solo importa si quieres guardar mucha información directamente en el chip.
+
+?? ¿Los tres chips funcionan con iPhone?
+Sí. Los tres cumplen con NFC Forum Tipo 2 y los leen los iPhone con lectura NFC, de forma automática desde el iPhone XS.
+
+?? ¿Qué chip usan las figuras de videojuegos?
+Muchas figuras coleccionables con NFC usan NTAG215, por eso es un chip muy conocido entre gamers.
+
+?? ¿Puedo cambiar el contenido de un NTAG213?
+Sí, si no está bloqueado. En tarjetas profesionales se protege para que nadie más pueda reescribirlo.
+
+@@@ nfc-vs-rfid
+title: NFC vs. RFID: en qué se parecen, en qué no y por qué te importa
+seo: NFC vs RFID: diferencias explicadas | HolaTap
+desc: NFC y RFID comparten origen pero no son lo mismo. Diferencias de frecuencia, alcance, seguridad y usos, y por qué NFC es el estándar para tarjetas de presentación digitales.
+cat: nfc
+product: pvc
+img: warehouse inventory scanning
+alt: Trabajador escaneando inventario en un almacén
+dek: Todo NFC es RFID, pero no todo RFID es NFC. Esta diferencia explica por qué tu celular puede leer una tarjeta de presentación pero no la etiqueta antirrobo de una tienda.
+tldr: RFID es la familia amplia de tecnologías de identificación por radiofrecuencia. | NFC es un subconjunto de RFID de alta frecuencia (13.56 MHz) y alcance muy corto. | La gran diferencia práctica: los celulares pueden leer NFC, pero no la mayoría de las etiquetas RFID de largo alcance. | Para compartir información con personas, NFC es la opción correcta.
+---
+En conversaciones sobre tarjetas inteligentes, inventarios o pagos, *NFC* y *RFID* se usan como si fueran sinónimos. No lo son, y la diferencia tiene consecuencias prácticas, sobre todo si estás pensando en usar alguna de las dos en tu negocio.
+
+## Qué es RFID
+
+RFID significa **Radio Frequency Identification**, identificación por radiofrecuencia. Es una familia de tecnologías que permite identificar objetos a distancia mediante etiquetas con un chip y una antena, sin contacto visual.
+
+Las etiquetas RFID existen desde hace décadas y se usan en cosas tan distintas como:
+
+- Control de inventario en almacenes y tiendas.
+- Etiquetas antirrobo en ropa.
+- Casetas de peaje con tag en el parabrisas.
+- Identificación de mascotas y ganado.
+- Credenciales de acceso.
+
+RFID opera en **tres bandas principales**:
+
+| Banda | Frecuencia | Alcance típico | Ejemplos |
+|---|---|---|---|
+| Baja frecuencia (LF) | 125–134 kHz | Pocos centímetros | Microchips de mascotas, llaves de auto antiguas |
+| Alta frecuencia (HF) | 13.56 MHz | Centímetros a ~1 m | NFC, credenciales, bibliotecas |
+| Ultra alta frecuencia (UHF) | 860–960 MHz | Varios metros | Inventarios, peajes, logística |
+
+## Qué es NFC
+
+NFC es una **especialización de RFID de alta frecuencia**. Usa los mismos 13.56 MHz, pero añade reglas para que los dispositivos se comuniquen a muy corta distancia y, sobre todo, para que **un mismo aparato pueda ser lector y también tarjeta**.
+
+Esa es la innovación clave: tu celular puede leer una etiqueta NFC, puede hacerse pasar por una tarjeta para pagar y puede hablar con otro dispositivo. Una etiqueta RFID tradicional solo responde; un lector RFID tradicional solo lee. Explicamos los modos en [¿qué es NFC?](@que-es-nfc).
+
+## Diferencias que importan
+
+### Alcance
+
+RFID UHF puede leer etiquetas a varios metros, incluso cientos de ellas a la vez. NFC está diseñado para **menos de 4 centímetros**. Para inventarios, el largo alcance es una ventaja. Para compartir tu contacto o pagar, el corto alcance es lo que da seguridad e intención.
+
+### Compatibilidad con celulares
+
+Este es el punto decisivo: **los smartphones leen NFC, pero no RFID UHF ni LF**. Si alguien te ofrece una "tarjeta RFID" para compartir tu contacto, pregunta si es NFC. Si no lo es, ningún celular podrá leerla.
+
+### Estándares
+
+NFC está regulado por el NFC Forum y normas como ISO/IEC 18092 e ISO/IEC 14443, que garantizan que cualquier etiqueta NFC Forum funcione con cualquier celular certificado. RFID tiene muchos estándares distintos según banda y aplicación.
+
+### Velocidad y volumen
+
+RFID UHF puede leer cientos de etiquetas por segundo. NFC lee **una a la vez**, de forma deliberada.
+
+> Piensa en RFID UHF como un altavoz en un estadio y en NFC como un susurro al oído. Los dos transmiten, pero uno está hecho para alcanzar a muchos y el otro para que solo escuche quien está cerca.
+
+## ¿Cuál conviene para tu negocio?
+
+| Necesitas… | Usa |
+|---|---|
+| Compartir tu contacto con un toque | NFC |
+| Llevar clientes a tus reseñas de Google | NFC + QR |
+| Abrir un menú o catálogo desde el celular | NFC + QR |
+| Controlar inventario de cientos de productos | RFID UHF |
+| Cobrar peaje o controlar accesos vehiculares | RFID UHF |
+| Credenciales de acceso a oficina | RFID HF o NFC, según el sistema |
+
+Para todo lo que involucra a una **persona con su celular**, NFC es la respuesta. Y si quieres cubrir también los teléfonos sin NFC, el complemento ideal es el código QR. Lo vemos en [código QR vs. NFC](@qr-vs-nfc).
+
+[[cta|NFC hecho para personas, no para almacenes.|Las tarjetas HolaTap usan chips NFC que cualquier iPhone o Android moderno lee al instante, con QR de respaldo para el resto.]]
+
+## ¿Me pueden leer una tarjeta NFC desde lejos, como con RFID?
+
+Es una preocupación frecuente, alimentada por noticias sobre "robos por RFID". La física pone límites claros: con equipo especializado y antenas grandes, en laboratorio, se han logrado lecturas de etiquetas HF a distancias mayores que las normales, pero en condiciones muy controladas. En la vida real, leer una tarjeta NFC exige estar prácticamente pegado a ella.
+
+Además, en una tarjeta de presentación no hay nada que robar: el chip solo guarda un enlace público. Lo explicamos con más detalle en [¿es seguro el NFC?](@nfc-es-seguro).
+
+?? ¿Mi celular puede leer etiquetas RFID?
+Solo las de alta frecuencia compatibles con NFC. Las RFID de baja frecuencia (125 kHz) y las UHF de inventario no se pueden leer con un smartphone.
+
+?? ¿Una tarjeta RFID sirve como tarjeta de presentación digital?
+Solo si es NFC. Las tarjetas RFID de 125 kHz o UHF no las lee ningún celular.
+
+?? ¿El tag del peaje es NFC?
+No. Los tags de peaje usan RFID UHF, diseñado para leerse a varios metros desde una antena en la caseta.
+
+?? ¿NFC es más seguro que RFID?
+Por su alcance mínimo y por las capas de seguridad de los pagos, NFC es muy difícil de interceptar en la vida real. La seguridad depende también del chip y de la aplicación.
+
+@@@ nfc-vs-bluetooth
+title: NFC vs. Bluetooth: por qué para compartir tu contacto gana el toque
+seo: NFC vs Bluetooth: diferencias y cuándo usar cada uno | HolaTap
+desc: NFC y Bluetooth son inalámbricos, pero resuelven problemas distintos. Diferencias de alcance, velocidad, energía y seguridad, y por qué NFC es ideal para tarjetas de presentación.
+cat: nfc
+product: pvc
+img: wireless earbuds phone
+alt: Audífonos inalámbricos junto a un teléfono sobre una mesa
+dek: Bluetooth es ideal para tus audífonos. NFC es ideal para un apretón de manos digital. Entender por qué te ayuda a elegir la herramienta correcta para presentarte.
+tldr: Bluetooth conecta dispositivos a metros de distancia y de forma continua. | NFC intercambia datos al instante a centímetros, sin emparejar. | Para compartir un contacto en persona, NFC es más rápido, más intencional y no requiere que la otra persona configure nada. | Los dos se complementan: muchos accesorios usan NFC para emparejar por Bluetooth.
+---
+Si alguna vez intentaste compartir un contacto por Bluetooth en una reunión, conoces la escena: los dos celulares buscando dispositivos, nombres raros en la lista, solicitudes de emparejamiento y, al final, alguien dice "mejor dámelo por WhatsApp". Bluetooth no está hecho para eso. NFC sí.
+
+## Dos tecnologías, dos propósitos
+
+Ambas son inalámbricas, ambas vienen en tu celular y ambas transmiten datos. Pero se diseñaron para resolver problemas muy distintos.
+
+**Bluetooth** nació para reemplazar cables: conectar audífonos, teclados, bocinas o relojes de forma continua, a varios metros de distancia.
+
+**NFC** nació para intercambios breves e intencionales: pagar, identificarse, leer una etiqueta. Acercas, sucede, se termina.
+
+## Comparativa directa
+
+| | NFC | Bluetooth |
+|---|---|---|
+| Alcance | Hasta ~4 cm | 10 m o más |
+| Emparejamiento | No necesita | Normalmente sí |
+| Tiempo para iniciar | Instantáneo | Segundos, a veces más |
+| Velocidad de datos | Hasta 424 kbit/s | Varios Mbit/s |
+| Conexión | Momentánea | Continua |
+| Energía en la etiqueta | Ninguna (pasiva) | Requiere batería |
+| Ideal para | Pagos, accesos, tarjetas, etiquetas | Audio, accesorios, wearables |
+
+## Por qué NFC gana para compartir tu contacto
+
+### 1. Cero configuración
+
+Con NFC, la otra persona no tiene que hacer nada más que tener su celular desbloqueado. No hay que activar visibilidad, buscar dispositivos ni aceptar solicitudes. En un iPhone XS o posterior, aparece una notificación y listo.
+
+### 2. Funciona aunque tu tarjeta no tenga batería
+
+Una tarjeta NFC es pasiva: el teléfono que la lee le da energía. Un dispositivo Bluetooth necesita su propia batería, lo que lo vuelve más caro, más grueso y con fecha de caducidad.
+
+### 3. Es intencional
+
+Nadie recibe tu perfil por accidente. Hay que acercar la tarjeta a propósito. Eso lo hace natural en un contexto profesional: es el equivalente digital de entregar una tarjeta en la mano.
+
+### 4. Es más privado
+
+Bluetooth anuncia la presencia de un dispositivo a todos los que estén cerca. NFC no anuncia nada: solo responde cuando algo está a centímetros.
+
+> Bluetooth es una conversación abierta en una sala. NFC es entregar algo en la mano. Para presentarte, quieres lo segundo.
+
+## ¿Y los "beacons" Bluetooth para marketing?
+
+Hace unos años se popularizaron los beacons, pequeños emisores Bluetooth que enviaban notificaciones a los celulares cercanos en tiendas y museos. La idea era atractiva, pero en la práctica requerían apps instaladas, permisos y Bluetooth activo, y muchos usuarios los percibieron como invasivos. Hoy su uso es mucho más acotado.
+
+NFC y QR resolvieron el mismo problema de forma más simple: **el cliente decide cuándo interactuar**. Lo exploramos en [marketing de proximidad: NFC, QR y beacons](@marketing-de-proximidad).
+
+[[cta|Comparte tu contacto sin emparejar nada.|Con HolaTap, acercas la tarjeta y tu perfil se abre al instante. Un botón y quedas guardado en su agenda.]]
+
+## Cuando trabajan juntos
+
+NFC y Bluetooth no compiten; muchas veces colaboran. Un ejemplo común: algunos audífonos y bocinas tienen una zona NFC. Acercas el celular, el NFC intercambia la información de emparejamiento y la conexión de audio continúa por Bluetooth. Lo mejor de ambos mundos: el inicio instantáneo de uno y la transmisión continua del otro.
+
+## Conclusión
+
+Para escuchar música, Bluetooth. Para pagar, identificarte o compartir tu contacto en persona, NFC. Si tu objetivo es que un prospecto te tenga en su agenda en dos segundos, sin fricción y sin explicaciones, la respuesta es una tarjeta NFC con QR de respaldo. Si quieres entender toda la tecnología, revisa [qué es NFC](@que-es-nfc) o ve directo a [qué es una tarjeta NFC](@que-es-una-tarjeta-nfc).
+
+?? ¿Puedo compartir mi contacto por NFC entre dos celulares?
+Algunos Android lo permitían con Android Beam, una función que Google retiró. Hoy, la forma más práctica es usar una tarjeta NFC que abra tu perfil.
+
+?? ¿NFC consume más batería que Bluetooth?
+En el celular, ambos consumen poco. La gran diferencia es que una tarjeta NFC no necesita batería propia, mientras que cualquier dispositivo Bluetooth sí.
+
+?? ¿Necesito tener el Bluetooth activado para usar una tarjeta NFC?
+No. Solo se necesita que el NFC del teléfono esté activo, algo automático en iPhone XS y posteriores.
+
+?? ¿Qué es más seguro, NFC o Bluetooth?
+Para intercambios breves, NFC, por su alcance mínimo y porque no anuncia su presencia. Bluetooth es seguro si se configura bien, pero expone más superficie.

@@ -1,0 +1,543 @@
++++ nfc-tiendas-retail
+## Ejemplos por tipo de tienda
+
+| Tipo de comercio | Uso de NFC más útil | Qué abre la etiqueta |
+|---|---|---|
+| Vinos y licores | Etiqueta junto a cada botella destacada | Notas de cata, maridaje, origen |
+| Cosméticos | Placa en el exhibidor | Tutorial de aplicación, ingredientes |
+| Electrónica | Ficha junto al producto | Especificaciones y comparativa |
+| Ropa y calzado | Etiqueta en probador o colgador | Guía de tallas, otros colores |
+| Artesanía y diseño | Tarjeta junto a la pieza | Historia del artesano, video del proceso |
+| Ferretería y materiales | Placa en el pasillo | Instrucciones de instalación, cálculo de cantidades |
+
+## Cómo medir si funciona
+
+Lo que no se mide se vuelve decoración. Antes de colocar etiquetas, define qué esperas:
+
+1. **Reseñas por mes** antes y después de la tarjeta en caja.
+2. **Visitas a fichas de producto** por etiqueta: ¿qué productos despiertan más curiosidad?
+3. **Mensajes de WhatsApp** que llegan desde la tienda.
+4. **Ventas del producto** con etiqueta vs. sin etiqueta durante un mes.
+
+Con esos números sabrás dónde vale la pena poner más etiquetas y dónde no.
+
+## El papel de tu equipo de piso
+
+Una etiqueta no sustituye a un buen vendedor; lo complementa. El vendedor puede usarla como apoyo: *"Acerca tu celular aquí y ves el video de cómo se instala mientras te traigo tu talla."* Así la tecnología libera tiempo para lo que solo una persona puede hacer: escuchar y recomendar.
+
+> En una tienda física, el NFC no compite con la experiencia: la extiende hasta el celular del cliente, que es donde terminará decidiendo muchas veces.
+
+## Errores comunes en retail
+
+- **Etiquetas sin indicación**: nadie sabe que puede tocarlas.
+- **Contenido que no carga** con datos móviles por ser demasiado pesado.
+- **Enlaces que llevan a la página de inicio** en lugar de al producto específico.
+- **Olvidar actualizar** precios o disponibilidad en la página destino.
+
++++ regalos-corporativos-nfc
+## Por qué fallan los regalos corporativos tradicionales
+
+Seamos honestos sobre los regalos más comunes:
+
+| Regalo | Qué suele pasar |
+|---|---|
+| Plumas con logo | Se pierden o se quedan en un cajón |
+| Libretas | Se usan unas páginas y se olvidan |
+| Termos y tazas | Útiles, pero la persona ya tiene varios |
+| Memorias USB | Cada vez menos necesarias |
+| Canastas navideñas | Se agradecen, se consumen y se olvidan |
+
+No son malos regalos, pero rara vez se asocian con tu marca después de unas semanas. Y muchos generan residuos que nadie pidió.
+
+## Lo que hace diferente a un regalo que se usa frente a clientes
+
+Una tarjeta NFC personalizada tiene una particularidad que ningún termo tiene: **la persona la usa frente a sus propios clientes y contactos**. Cada vez que la saca, recuerda quién se la regaló. Y si el diseño incluye un detalle discreto de tu marca o una nota de origen, tu empresa queda asociada a un gesto de modernidad y cuidado.
+
+## Cómo personalizarla
+
+- **Nombre y puesto** grabados del destinatario.
+- **Perfil configurado** con sus datos antes de entregarla.
+- **Una nota** escrita a mano explicando por qué la eliges para esa persona.
+- **Instrucciones breves**: cómo usarla y cómo editar su perfil.
+
+## Presupuesto y planeación
+
+Si planeas regalos para fin de año, considera los tiempos: necesitas recopilar los datos de cada destinatario, aprobar el diseño y producir. Empieza con algunas semanas de anticipación para no correr. Para grupos de 10 o más, pide una cotización por volumen.
+
+> Un regalo memorable no es el más caro, sino el que la persona usa todos los días y la hace ver bien.
+
++++ nfc-salones-belleza
+## Un recorrido típico del cliente, con NFC
+
+1. **Antes de llegar**: encuentra el salón en Google Maps y lee las reseñas.
+2. **Al agendar**: escribe por WhatsApp desde el perfil del estilista que le recomendaron.
+3. **En el servicio**: el estilista le muestra trabajos similares en su Instagram.
+4. **Al terminar**: se ve en el espejo, sonríe y deja su reseña con un toque.
+5. **Al salir**: guarda el contacto del estilista para su próxima cita.
+6. **Semanas después**: recibe un mensaje recordándole su retoque.
+
+Cada paso tiene menos fricción gracias a una tarjeta o placa NFC bien ubicada.
+
+## Ideas por tipo de negocio
+
+| Negocio | Idea práctica |
+|---|---|
+| Barbería | Tarjeta de cada barbero con su Instagram de cortes y WhatsApp |
+| Estudio de uñas | Placa en cada mesa que abre el catálogo de diseños |
+| Spa | Tarjeta metálica para el gerente y tarjeta de reseñas en recepción |
+| Salón con varias sillas | Una tarjeta de reseñas en caja y perfiles individuales por estilista |
+| Maquillaje a domicilio | Tarjeta personal que abre portafolio y agenda |
+
+## Fidelización: el negocio está en la segunda visita
+
+En belleza, el cliente que regresa vale mucho más que el que llega una vez. Por eso es tan importante que, al salir, tenga **guardado el contacto** de su estilista con nombre y foto. Cuando quiera su retoque, no buscará "salón cerca de mí": buscará a su estilista en su agenda.
+
+> En belleza, la reseña atrae al cliente nuevo y el contacto guardado trae de vuelta al cliente fiel. Una tarjeta NFC ayuda con las dos.
+
+## Cuidado con la presión
+
+Pide reseñas de forma natural. Si un cliente no quedó contento, lo que necesita es atención, no una tarjeta frente a la cara. Escúchalo y resuelve; la reseña, si llega, será consecuencia.
+
++++ stickers-nfc-vs-tarjetas
+## Durabilidad de cada formato
+
+| Formato | Resistencia típica | Riesgos principales |
+|---|---|---|
+| Sticker de papel | Baja | Humedad, roce, despegarse |
+| Sticker PET/vinil | Media | Roce prolongado, calor |
+| Tarjeta PVC | Alta | Doblarla con fuerza, perforarla |
+| Tarjeta metálica | Muy alta | Prácticamente ninguno en uso normal |
+| Placa de acrílico o madera | Alta | Golpes fuertes |
+| Pulsera de silicón | Alta | Uso muy intensivo |
+
+## Cómo elegir el formato para tu negocio
+
+Hazte tres preguntas:
+
+1. **¿Quién va a interactuar y dónde?** Si es una persona que te conoce en un evento, tarjeta. Si es un cliente en tu mostrador, placa o tarjeta de mostrador.
+2. **¿Se va a mover o se queda fija?** Lo que se mueve necesita durabilidad; lo fijo necesita visibilidad.
+3. **¿Sobre qué superficie va?** Si hay metal cerca, necesitas formatos on-metal.
+
+## Un error frecuente: pegar stickers en todos lados
+
+Es tentador comprar un paquete de stickers baratos y pegarlos en mesas, puertas y mostradores. El problema: sin una indicación clara, nadie sabe que puede tocarlos; sin un diseño cuidado, se ven improvisados; y sin QR, pierdes a quien no tiene NFC. Un solo punto bien diseñado funciona mejor que diez stickers sueltos.
+
+> Más etiquetas no significa más interacciones. Un punto visible, claro y bien diseñado convierte más que muchos stickers escondidos.
+
+## ¿Y los llaveros?
+
+Los llaveros NFC son prácticos para accesos y para quien quiere llevar su perfil siempre encima sin cartera. Pero tienen poco espacio para diseño y no se perciben como una tarjeta de presentación. Para presentarte profesionalmente, la tarjeta sigue siendo el formato más natural.
+
++++ nfc-clinicas-consultorios
+## Un flujo completo para tu consultorio
+
+| Momento | Herramienta | Resultado |
+|---|---|---|
+| El paciente te busca | Perfil de Google con reseñas | Confianza antes de llamar |
+| Agenda su cita | WhatsApp desde tu perfil | Menos llamadas a recepción |
+| Llega a consulta | Placa NFC con indicaciones | Menos preguntas repetidas |
+| Termina la consulta | Tarjeta de reseñas en recepción | Más opiniones reales |
+| Necesita volver | Tu contacto guardado en su agenda | Te encuentra fácilmente |
+| Te refiere | Comparte tu perfil por WhatsApp | Nuevos pacientes |
+
+## Referencias entre colegas
+
+Una parte importante de los pacientes de un especialista llega por referencia de otros médicos. En congresos, sesiones clínicas y hospitales, intercambiar contacto con colegas es frecuente. Una tarjeta NFC con tu especialidad, cédula, ubicación y forma de contacto hace que el colega te tenga guardado cuando necesite referir a un paciente.
+
+## Qué no poner en tu perfil
+
+- **Promesas de resultados** ("cura garantizada"): además de poco ético, puede incumplir la regulación de publicidad en salud.
+- **Fotos de pacientes** sin consentimiento explícito.
+- **Precios desactualizados**: si los publicas, mantenlos al día.
+- **Datos personales** de tu equipo sin su autorización.
+
+> La confianza en salud se construye con claridad: quién eres, qué atiendes, dónde y cómo contactarte. Todo lo demás es secundario.
+
+## ¿Y para clínicas veterinarias?
+
+Aplican las mismas ideas: reseñas en recepción, perfiles de cada veterinario y placas con indicaciones postoperatorias o de vacunación. Además, una etiqueta NFC en el collar con los datos de contacto del dueño puede ayudar si la mascota se extravía.
+
++++ apps-tarjetas-digitales-vs-nfc
+## Escenarios reales
+
+### En una expo con fila
+
+Con app: desbloquear, buscar la app, abrir el QR, esperar a que el otro abra su cámara y enfoque. Con tarjeta: sacarla y acercarla. Multiplica esa diferencia por cincuenta visitantes y entiendes por qué los equipos de ventas prefieren la tarjeta.
+
+### En una comida de negocios
+
+Sacar el celular en la mesa puede sentirse fuera de lugar. Entregar una tarjeta es un gesto aceptado en cualquier contexto formal.
+
+### En una videollamada
+
+Aquí gana el celular: compartes tu enlace o tu QR en pantalla. Por eso conviene tener ambos.
+
+### Al final de un evento largo
+
+Tu batería está casi en cero. La app no sirve. La tarjeta sí.
+
+## Preguntas para evaluar una app de tarjetas
+
+1. ¿El otro necesita instalar la app?
+2. ¿Funciona sin la app abierta?
+3. ¿Qué pasa con mi perfil si dejo de pagar?
+4. ¿Ofrece métricas y captura de leads?
+5. ¿Puedo tener también una tarjeta física?
+
+> La mejor herramienta es la que funciona en el peor momento: celular sin batería, sin señal, con fila. La tarjeta física no tiene esos problemas.
+
+## ¿Y las tarjetas digitales para equipos?
+
+Para empresas, la gestión centralizada importa más que la app individual: diseño uniforme, actualización de datos, reasignación cuando alguien se va y leads de todos en un panel. Ver [tarjetas NFC para equipos de ventas](@tarjeta-nfc-para-vendedores).
+
++++ tarjeta-presentacion-freelancers
+## Ideas por tipo de independiente
+
+| Perfil | Qué destacar en tu perfil | Material sugerido |
+|---|---|---|
+| Diseñador gráfico | Behance o portafolio con 6 proyectos | PVC con diseño propio |
+| Fotógrafo | Galería y paquetes | PVC con una foto tuya en el reverso |
+| Desarrollador | GitHub, casos y stack | PVC minimalista |
+| Consultor | Casos de éxito y agenda de llamada | Metal |
+| Coach o terapeuta | Enfoque, testimonios y agenda | PVC cálido |
+| Arquitecto o interiorista | Proyectos con fotos y ubicación del estudio | Metal o PVC |
+
+## El precio de no tener seguimiento
+
+Como independiente, no tienes un equipo comercial que retome los contactos. Si conoces a diez personas en un evento y no das seguimiento, nadie más lo hará. Por eso importa tanto que la persona te guarde en su agenda en el momento y que tú tengas registro de quién te dejó sus datos. Revisa tus leads después de cada evento y escribe en menos de 24 horas.
+
+## Tu tarjeta como argumento de precio
+
+Muchos freelancers compiten por precio porque no logran diferenciarse. Una presentación cuidada, con una tarjeta bien diseñada y un perfil que muestra resultados, te posiciona como profesional, no como "alguien que hace cosas baratas". Eso te permite cobrar lo que vale tu trabajo.
+
+> La forma en que te presentas le dice al cliente cuánto puede esperar pagarte. Preséntate como el profesional que cobras ser.
+
+## Cambia tu perfil cuando cambie tu oferta
+
+¿Lanzas un nuevo servicio? ¿Tienes un proyecto nuevo del que estás orgulloso? Actualiza tu perfil y destácalo arriba. Al siguiente toque, tu cliente potencial verá lo más reciente. Con papel, tendrías que reimprimir.
+
++++ eventos-sustentables
+## Checklist para organizadores
+
+- [ ] Agenda y programa digitales.
+- [ ] Registro previo para imprimir solo los gafetes necesarios.
+- [ ] Porta gafetes reutilizables con estación de devolución.
+- [ ] Señalización sin fechas, reutilizable.
+- [ ] Agua en dispensadores.
+- [ ] Vajilla reutilizable o compostable con compostaje real.
+- [ ] Porciones calculadas con asistencia confirmada.
+- [ ] Estaciones de separación de residuos con personal.
+- [ ] Transporte compartido o sede accesible.
+- [ ] Recomendación a expositores de usar catálogos digitales y tarjetas NFC.
+- [ ] Medición de residuos al final.
+
+## Para expositores: el stand de bajo residuo
+
+Si tu empresa expone, puedes hacer mucho aunque el organizador no lo haga:
+
+1. **Un catálogo digital** accesible con NFC y QR en lugar de folletos.
+2. **Tarjetas NFC** para todo el equipo del stand.
+3. **Display modular** reutilizable en varias ferias.
+4. **Promocionales útiles** y en menor cantidad, o ninguno.
+5. **Captura de leads digital** en lugar de hojas de registro.
+
+Además de reducir residuos, todo esto te da algo valioso: datos de cuántas personas interactuaron con tu stand.
+
+> Un stand que no reparte papel y aun así captura más contactos es la mejor demostración de que lo sustentable puede ser más rentable.
+
+## Cómo comunicarlo a los asistentes
+
+Un pequeño letrero en tu stand como "Aquí no repartimos folletos: acerca tu celular y llévate el catálogo" comunica tu compromiso y, al mismo tiempo, invita a la interacción.
+
++++ programar-tarjeta-nfc
+## Riesgos del DIY que conviene conocer
+
+- **Dejar la etiqueta sin proteger**: cualquiera con una app podría reescribirla y cambiar tu enlace por otro.
+- **Bloquearla por error**: si la bloqueas permanentemente con un dato equivocado, no hay vuelta atrás.
+- **Etiquetas incompatibles**: algunas etiquetas baratas usan chips que ciertos teléfonos no leen bien.
+- **Enlaces que cambian**: si grabas el enlace a tu sitio y cambias de dominio, la etiqueta queda inútil.
+
+## Un truco útil: graba un enlace que tú controles
+
+Si vas a programar etiquetas por tu cuenta, graba un enlace que puedas redirigir después, por ejemplo una dirección de tu propio dominio. Así, si cambias el destino, no necesitas reescribir las etiquetas. Es el mismo principio que usan las tarjetas profesionales: el chip guarda un enlace estable y lo que cambia es el contenido detrás.
+
+## Cuánto tiempo te lleva
+
+| Tarea | DIY | Con un proveedor profesional |
+|---|---|---|
+| Diseñar la tarjeta | Horas (o contratar diseño) | Propuesta incluida |
+| Conseguir tarjetas en blanco | Pedido aparte | Incluido |
+| Programar el chip | Minutos por tarjeta | Incluido |
+| Agregar QR | Diseñarlo e imprimirlo | Incluido |
+| Construir el perfil | Crear tu propia página | Incluido y editable |
+| Probar en iPhone y Android | Conseguir ambos teléfonos | Incluido |
+| Métricas y leads | Configurar herramientas aparte | Incluido |
+
+> El DIY es ideal para aprender y automatizar tu casa. Para presentarte frente a clientes, tu tiempo vale más en vender que en programar.
+
++++ nfc-hoteles
+## Ideas por tipo de hospedaje
+
+| Tipo | Uso más útil |
+|---|---|
+| Hotel urbano de negocios | Reseñas en check-out y tarjetas NFC para ventas corporativas |
+| Hotel boutique | Guía digital de la ciudad en la habitación y reseñas |
+| Hotel de playa o resort | Información de actividades, restaurantes y horarios |
+| Hostal | Wifi, reglas de la casa y recomendaciones locales |
+| Renta vacacional | Manual de la casa: check-in, electrodomésticos, wifi, contacto |
+
+## Rentas vacacionales: un caso especial
+
+Si administras departamentos o casas de renta vacacional, una placa NFC con QR en la entrada puede abrir el **manual de la casa**: cómo funciona el aire acondicionado, la contraseña del wifi, recomendaciones del barrio y tu WhatsApp para emergencias. Menos mensajes repetidos y huéspedes más contentos, que se traduce en mejores reseñas en las plataformas.
+
+## El equipo de recepción, clave
+
+La tecnología solo funciona si el equipo la usa. Capacita a recepción en:
+
+- Ofrecer la tarjeta de reseñas a todos los huéspedes, de forma natural.
+- Responder dudas sobre cómo usarla (dónde acercar el celular).
+- No presionar ni condicionar nada a la reseña.
+
+> En hotelería, cada reseña es una recomendación a miles de viajeros que todavía no te conocen. Facilitarla es una de las inversiones más rentables.
+
+## Mide temporada por temporada
+
+Compara reseñas por mes, calificación promedio y menciones frecuentes en los textos. Las reseñas también son una fuente gratuita de retroalimentación para mejorar la operación.
+
++++ esg-pymes
+## Un plan de 90 días para empezar
+
+| Mes | Acción | Entregable |
+|---|---|---|
+| 1 | Diagnóstico: medir papel, energía y residuos actuales | Hoja con línea base |
+| 1 | Elegir 3 indicadores ambientales, 2 sociales y 2 de gobierno | Lista de indicadores |
+| 2 | Implementar cambios rápidos: facturación digital, tarjetas NFC, separación de residuos | Cambios en operación |
+| 2 | Redactar código de ética y aviso de privacidad | Documentos aprobados |
+| 3 | Medir de nuevo y comparar | Primer reporte de avance |
+| 3 | Comunicar a clientes clave con datos reales | Una página o presentación |
+
+## Cómo responder un cuestionario ESG de un cliente
+
+1. **No inventes**: si no tienes algo, dilo y explica tu plan.
+2. **Adjunta evidencia**: fotos, documentos, números.
+3. **Sé específico**: "redujimos X% las impresiones" vale más que "somos responsables".
+4. **Muestra tendencia**: lo que importa es que mejoras con el tiempo.
+
+> A los grandes clientes no les sorprende que una pyme no sea perfecta. Les preocupa que no sepa en qué punto está ni hacia dónde va.
+
+## Errores comunes
+
+- Comprar certificaciones o sellos sin sustento.
+- Comunicar metas sin medir el punto de partida.
+- Tratar ESG como un proyecto de marketing y no de operación.
+- Hacer todo a la vez y no sostener nada.
+
++++ branding-personal
+## Ejercicio: audita tu marca personal en 20 minutos
+
+1. **Busca tu nombre en Google** en una ventana privada. Anota los primeros cinco resultados.
+2. **Abre tu LinkedIn como lo vería un extraño.** ¿Tu titular dice qué resuelves?
+3. **Revisa tu foto** en todas tus plataformas. ¿Es la misma? ¿Es reciente?
+4. **Saca tu tarjeta de presentación.** ¿Está al día? ¿Está a la altura de tu perfil digital?
+5. **Pide a tres personas** que describan en una frase a qué te dedicas. ¿Coincide con lo que quieres transmitir?
+
+Lo que encuentres te dirá dónde trabajar primero.
+
+## Marca personal dentro de una empresa
+
+No solo los independientes necesitan marca personal. Un vendedor, un gerente o un director también la tienen, y una marca personal sólida dentro de una empresa:
+
+- Genera confianza en los clientes.
+- Abre puertas internas y externas.
+- Te acompaña si cambias de empresa.
+
+Las empresas inteligentes impulsan la marca personal de su equipo comercial, porque los clientes compran a personas, no a logotipos. Una tarjeta con el diseño de la empresa y el perfil de cada persona logra ese equilibrio.
+
+> La gente no recuerda empresas, recuerda personas. Tu marca personal es el rostro de tu empresa frente al cliente.
+
+## Constancia sobre intensidad
+
+Publicar diez veces en una semana y desaparecer seis meses no construye marca. Una publicación útil cada semana, durante un año, sí. Lo mismo con tu presencia en eventos: mejor estar en los mismos espacios con regularidad que aparecer en todos una sola vez.
+
++++ apple-wallet-tarjeta-presentacion
+## Cómo tener tu QR siempre a la mano
+
+Aunque no uses un pase de Wallet, puedes tener tu QR listo en segundos:
+
+1. **Guarda la imagen de tu QR** en un álbum de favoritos de tu galería.
+2. **Agrega tu enlace** a la pantalla de inicio como acceso directo desde el navegador.
+3. **Crea una respuesta rápida** en WhatsApp Business con tu enlace.
+4. **Pon tu enlace en tu firma de correo** y en tu biografía de redes.
+
+Con eso cubres cualquier situación en la que no tengas tu tarjeta física.
+
+## ¿Qué pasa con la privacidad en las billeteras?
+
+Los pases de Wallet viven en tu dispositivo y muestran solo la información que contienen. Un pase de tarjeta de presentación debería mostrar únicamente datos que quieras compartir. Revisa siempre qué información incluye un servicio antes de generar el pase.
+
+## La billetera como tendencia
+
+Que boletos, llaves y credenciales vivan en el celular está cambiando hábitos: la gente se acostumbra a identificarse y a compartir información con un gesto. Eso favorece a las tarjetas NFC: el gesto de acercar algo al celular ya es familiar para casi todos.
+
+> No es "Wallet o tarjeta física". Es tarjeta física para el encuentro y celular para todo lo demás, con un solo perfil detrás.
+
++++ onboarding-empleados-tarjetas
+## Checklist de alta y baja comercial
+
+### Alta
+
+- [ ] Datos del nuevo integrante en la hoja del equipo.
+- [ ] Foto profesional según lineamientos.
+- [ ] Perfil configurado con la estructura de la empresa.
+- [ ] Tarjeta asignada (nueva o reasignada).
+- [ ] Capacitación de 30 minutos en uso y seguimiento.
+- [ ] Acceso a su bandeja de leads.
+
+### Baja
+
+- [ ] Recuperar la tarjeta física, si aplica.
+- [ ] Actualizar o redirigir el perfil.
+- [ ] Revisar y reasignar sus leads abiertos.
+- [ ] Informar a clientes clave quién será su nuevo contacto.
+
+## El impacto en el cliente
+
+Piensa en tu cliente: tenía la tarjeta de su ejecutivo, le escribe y nadie contesta. La impresión es de desorden. Con un perfil que se redirige al nuevo responsable, el cliente siempre encuentra a alguien. Esa continuidad es parte de la experiencia de servicio.
+
+> La rotación es inevitable; perder clientes por ella no lo es. La continuidad empieza por que tu cliente siempre encuentre a alguien al otro lado.
+
+## Qué tan rápido se recupera la inversión
+
+En equipos con rotación frecuente, el ahorro en reimpresiones y en tarjetas desechadas se acumula rápido. Pero el mayor beneficio es el que no aparece en la factura de la imprenta: los clientes que no se pierden en la transición. Hicimos las cuentas en [cuánto cuesta realmente imprimir tarjetas vs. NFC](@roi-tarjetas-nfc).
+
++++ como-elegir-tarjeta-nfc
+## Señales de alerta al comparar proveedores
+
+- **"Grabamos tus datos en el chip"** sin perfil editable: cada cambio será un problema.
+- **Sin QR** en el diseño.
+- **Precio muy bajo con mensualidad escondida** en la letra chica.
+- **Sin propuesta de diseño** antes de producir.
+- **Sin forma de contactar soporte.**
+- **Promesas exageradas**: "100% ecológica", "funciona con todos los celulares sin excepción", "aumenta tus ventas 500%".
+
+## Preguntas para hacerle al proveedor
+
+1. ¿Qué guarda el chip exactamente?
+2. ¿Puedo editar mi perfil yo mismo? ¿Desde dónde?
+3. ¿Incluye QR?
+4. ¿Prueban cada tarjeta en iPhone y Android?
+5. ¿Qué métricas veré?
+6. ¿Dónde llegan los leads del formulario?
+7. ¿Hay costos recurrentes?
+8. ¿Qué pasa si pierdo la tarjeta?
+9. ¿Cómo funciona para equipos?
+10. ¿Cuánto tarda la entrega?
+
+Si un proveedor responde estas diez preguntas con claridad, probablemente es serio.
+
+> La tarjeta más cara es la que tienes que reemplazar o la que no te ayuda a vender. El precio inicial es solo una parte de la decisión.
+
+## Prueba antes de decidir
+
+Si conoces a alguien que ya usa una tarjeta NFC, pídele que te la acerque al celular. Observa: ¿qué tan rápido abre?, ¿el perfil es claro?, ¿puedes guardar el contacto fácilmente? Esa experiencia de diez segundos es exactamente la que vivirán tus clientes.
+
++++ responder-resenas-negativas
+## Responde también las positivas
+
+Las reseñas positivas merecen respuesta, aunque sea breve. Agradece por nombre y menciona algo específico:
+
+> "¡Gracias, Laura! Nos alegra que el pastel de elote te haya encantado. Te esperamos pronto."
+
+Responder las positivas muestra que lees todo, no solo las quejas, y anima a otros clientes a dejar su opinión.
+
+## Convierte las críticas en mejoras
+
+Lleva un registro sencillo de las críticas que recibes:
+
+| Tema | Veces este mes | Acción tomada |
+|---|---|---|
+| Tiempo de espera | 4 | Más personal en hora pico |
+| Estacionamiento | 2 | Convenio con estacionamiento cercano |
+| Precio | 1 | Revisar menú del día |
+
+Cuando un tema se repite, deja de ser una queja aislada y se vuelve una oportunidad de mejora. Y cuando lo resuelves, puedes mencionarlo en respuestas futuras.
+
+> Una crítica bien respondida y un problema resuelto valen más que cien reseñas perfectas: demuestran que tu negocio escucha.
+
+## Quién debe responder
+
+Idealmente, alguien con criterio y autoridad: el dueño, el gerente o una persona capacitada. Define un tono común para todas las respuestas y un tiempo máximo de respuesta, por ejemplo 48 horas.
+
++++ economia-circular-tarjetas
+## Del modelo lineal al circular: un ejemplo con números
+
+Imagina un equipo comercial de 20 personas durante tres años:
+
+| | Modelo lineal (papel) | Modelo circular (NFC reasignable) |
+|---|---|---|
+| Tarjetas iniciales | 20 lotes impresos | 20 tarjetas NFC |
+| Cambios de datos | Reimpresión cada vez | Edición del perfil |
+| Rotación (ej. 6 personas en 3 años) | 6 lotes nuevos + lotes desechados | Reasignación de tarjetas |
+| Material al final | Cajas de tarjetas desechadas | Las mismas tarjetas, en uso |
+
+*Ejemplo ilustrativo; los números de tu empresa pueden variar.*
+
+## Más allá de las tarjetas: piensa en sistemas
+
+La economía circular no se trata solo de materiales, sino de **diseñar sistemas** donde el desperdicio no tenga lugar. Para ventas, eso significa:
+
+- Contenido que vive en línea y se actualiza.
+- Soportes físicos duraderos que dan acceso a ese contenido.
+- Procesos de reasignación cuando alguien deja de usar algo.
+- Medición para saber qué se usa y qué no.
+
+> Un objeto que dura y se reasigna es mejor que uno que se recicla. Uno que no se necesita fabricar es mejor todavía.
+
+## Cómo empezar mañana
+
+1. Haz un inventario del material de ventas que tienes guardado.
+2. Identifica qué caduca con más frecuencia (precios, datos, fechas).
+3. Separa ese contenido del soporte físico: llévalo a un perfil o catálogo digital.
+4. Elige soportes duraderos para lo que siga siendo físico.
+
++++ namedrop-vs-tarjeta-nfc
+## Lo que esta tendencia nos dice
+
+Que Apple haya creado NameDrop confirma algo que en la industria de tarjetas NFC sabemos desde hace años: **la gente quiere compartir contactos con un gesto, no dictando números**. El problema es que cada fabricante resuelve esto a su manera y solo dentro de su ecosistema.
+
+Una tarjeta NFC con QR es, en cierto sentido, la solución universal: funciona con cualquier celular, de cualquier marca, sin que ambos tengan el mismo sistema operativo.
+
+## Un escenario realista en una expo
+
+- Visitante 1, con iPhone reciente: podrías usar NameDrop, pero tendrías que desbloquear tu teléfono, pedirle que desbloquee el suyo y acercarlos. Con tu tarjeta, solo la acercas.
+- Visitante 2, con Android: NameDrop no existe. Tu tarjeta funciona igual.
+- Visitante 3, con un teléfono sin NFC: escanea el QR de tu tarjeta.
+
+Al final del día, con la tarjeta tienes métricas de los tres y los datos de quien llenó tu formulario. Con NameDrop, solo contactos sueltos en tu agenda, si te compartieron los suyos.
+
+> NameDrop resuelve el intercambio entre iPhones. Una tarjeta NFC resuelve el intercambio con todos tus clientes.
+
+## ¿Y la privacidad?
+
+NameDrop es muy cuidadoso con la privacidad: tú eliges qué compartir y el intercambio es mutuo y voluntario. Una tarjeta NFC también: el chip solo contiene un enlace a tu perfil, y tú decides qué información aparece ahí.
+
++++ tarjeta-nfc-sin-mensualidad
+## Qué preguntar si un proveedor cobra mensualidad
+
+No todas las suscripciones son iguales. Si consideras una, aclara:
+
+- **¿Puedo cancelar cuando quiera?** ¿Hay plazo forzoso?
+- **¿Mi tarjeta sigue funcionando** si cancelo, aunque sea con funciones básicas?
+- **¿Puedo exportar mis leads** y mis datos antes de cancelar?
+- **¿El precio puede subir?** ¿Con cuánto aviso?
+- **¿Cobran por persona** o por equipo?
+
+## El costo de cambiar de proveedor
+
+Uno de los riesgos menos visibles de cualquier modelo es el costo de cambiar. Si tu tarjeta abre un enlace que solo el proveedor controla y cancelas, todas las tarjetas que ya entregaste o que tus clientes vieron podrían dejar de llevar a tu información. Pregunta siempre qué pasa con tu enlace a largo plazo.
+
+> La pregunta más importante no es cuánto pagas hoy, sino qué pasa con tus tarjetas, tu perfil y tus leads dentro de tres años.
+
+## Para equipos, la diferencia se multiplica
+
+En un equipo de 20, 50 o 100 personas, una cuota mensual por persona se vuelve una línea importante en el presupuesto. Antes de decidir, calcula el costo total a tres años para todo el equipo y compáralo con lo que realmente vas a usar. Para volúmenes de 10 o más, en HolaTap preparamos una cotización especial sin mensualidades.

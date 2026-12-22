@@ -1,0 +1,738 @@
+@@@ tarjetas-de-presentacion-muertas
+title: ¿Están muertas las tarjetas de presentación? El debate que nadie termina de cerrar
+seo: ¿Están muertas las tarjetas de presentación? El debate
+desc: ¿Siguen sirviendo las tarjetas de presentación en la era de LinkedIn y WhatsApp? Analizamos los argumentos a favor y en contra y por qué la tarjeta no muere: evoluciona.
+cat: tarjetas
+product: metal
+img: networking event people talking
+alt: Personas conversando en un evento de networking
+dek: Cada año alguien declara la muerte de la tarjeta de presentación. Y cada año se siguen entregando millones. ¿Quién tiene razón? Spoiler: los dos, a medias.
+tldr: Los argumentos contra la tarjeta de papel son sólidos: se pierde, se desactualiza y no se mide. | Pero el gesto de entregar algo en mano sigue siendo poderoso y no lo reemplaza un "búscame en LinkedIn". | Lo que está muriendo es la tarjeta de papel como único medio, no la tarjeta como ritual. | La tarjeta NFC conserva el ritual y elimina los defectos del papel.
+---
+"Nadie usa tarjetas de presentación ya." Lo has escuchado en eventos, en podcasts de emprendimiento y en artículos de tendencias. Y, sin embargo, en cualquier expo en México siguen circulando cajas completas. Vale la pena poner el debate sobre la mesa con argumentos de los dos lados.
+
+## Los argumentos de quienes dicen que están muertas
+
+### "Todo el mundo está en LinkedIn"
+
+Es cierto que LinkedIn tiene su propio código QR y que muchos profesionales prefieren conectar ahí. Pero no todos tus clientes están en LinkedIn, ni lo revisan seguido, ni te van a encontrar si tu nombre es común.
+
+### "Mejor mándame tu WhatsApp"
+
+Funciona en lo informal. Pero intercambiar números en medio de una conversación implica sacar el celular, dictar, corregir errores y esperar a que el otro guarde el contacto con un nombre reconocible. Muchas veces quedas como "Juan Expo" en su agenda.
+
+### "Terminan en la basura"
+
+Circula mucho la cifra de que el 88% de las tarjetas se tiran en una semana. La analizamos en [¿de verdad el 88% de las tarjetas terminan en la basura?](@mito-88-por-ciento) y encontramos que su origen es difuso. Pero cualquiera que haya vaciado los bolsillos después de un evento sabe que la idea de fondo tiene algo de verdad.
+
+### "Se desactualizan"
+
+Un cambio de teléfono o de puesto convierte una caja entera en basura. Eso sí es un hecho.
+
+## Los argumentos de quienes las defienden
+
+### El gesto importa
+
+Entregar una tarjeta en mano es un ritual de cierre: dice "me interesa seguir en contacto". Ningún "búscame en Instagram" tiene ese peso. En culturas como la japonesa, el intercambio de tarjetas es parte esencial del protocolo, como explicamos en [etiqueta para entregar tarjetas](@etiqueta-intercambio-tarjetas).
+
+### Es un objeto de marca
+
+Una tarjeta bien diseñada comunica cuidado, estatus y profesionalismo en un segundo. Es tu marca en la mano de otra persona.
+
+### No depende de redes
+
+No necesitas que la otra persona tenga la misma app, la misma red social o recuerde tu nombre.
+
+> La tarjeta de papel tiene un problema de tecnología, no de concepto. El concepto, entregar algo que represente quién eres, sigue funcionando.
+
+## Nuestra postura (y sí, vendemos tarjetas)
+
+Tenemos interés en este debate, así que vamos a ser transparentes: creemos que **la tarjeta de papel como único medio sí está en declive**, y que **la tarjeta como ritual está más viva que nunca**, solo que cambió de forma.
+
+La tarjeta NFC resuelve exactamente los puntos débiles que señalan sus críticos:
+
+| Crítica a la tarjeta de papel | Respuesta de la tarjeta NFC |
+|---|---|
+| Se pierde o se tira | No se entrega: se acerca y regresa a tu bolsillo |
+| Se desactualiza | Abre un perfil que editas en línea |
+| No llega a la agenda | Un botón guarda el contacto completo |
+| No sabes si funcionó | La plataforma mide visitas, taps y clics |
+| Genera desperdicio | Una tarjeta sustituye cientos de impresas |
+
+Y conserva lo que sus defensores valoran: el gesto, el objeto de marca, la independencia de redes sociales.
+
+[[cta|La tarjeta no murió: evolucionó.|Una tarjeta HolaTap se entrega con el mismo gesto de siempre, pero tu contacto se queda guardado y tú sabes quién se interesó.]]
+
+## ¿Entonces debo dejar de imprimir?
+
+Depende de tu caso. Si te presentas pocas veces al año, quizá no te urja. Si vives de presentarte, en ventas, bienes raíces, consultoría o eventos, cada tarjeta de papel que se pierde es una oportunidad que se va. Hicimos una comparativa honesta en [tarjeta digital vs. impresa](@tarjeta-digital-vs-papel).
+
+?? ¿Todavía se usan las tarjetas de presentación?
+Sí, especialmente en ventas, eventos y negocios formales. Lo que cambia es el formato: cada vez más profesionales usan tarjetas NFC.
+
+?? ¿LinkedIn reemplaza a la tarjeta de presentación?
+Complementa, pero no reemplaza: no todos tus clientes están en LinkedIn y buscarte ahí requiere más pasos que acercar una tarjeta.
+
+?? ¿Es mal visto no tener tarjeta de presentación?
+En muchos contextos de negocio, no tener una forma rápida y profesional de compartir tu contacto sigue restando puntos.
+
+?? ¿Qué reemplaza a la tarjeta de papel?
+La tarjeta NFC con QR, que conserva el gesto de entregar algo en mano y suma un perfil digital actualizable y medible.
+
+@@@ etiqueta-intercambio-tarjetas
+title: Etiqueta para entregar tarjetas de presentación: México, Japón, Estados Unidos y más
+seo: Etiqueta para entregar tarjetas de presentación | HolaTap
+desc: Cómo entregar y recibir tarjetas de presentación según el país: México, Japón, China, Estados Unidos y Europa. Errores que evitar y cómo usar una tarjeta NFC con buenos modales.
+cat: tarjetas
+product: metal
+img: business card handshake
+alt: Dos personas intercambiando una tarjeta de presentación con ambas manos
+dek: Una tarjeta mal entregada puede arruinar una buena primera impresión. Estas son las reglas no escritas en distintos países y cómo adaptarlas cuando tu tarjeta tiene NFC.
+tldr: En México el intercambio es cordial y flexible, pero cuidar el momento y el gesto suma. | En Japón, el meishi se entrega y recibe con ambas manos, se lee con atención y se trata con respeto. | En Estados Unidos es más casual y suele intercambiarse al final o cuando hay interés concreto. | Con una tarjeta NFC, ofrece el toque, explica en una frase y deja que la otra persona vea la tarjeta.
+---
+La tarjeta de presentación no es solo un objeto: es un gesto. Y como todo gesto, tiene reglas que cambian según la cultura. Conocerlas te evita momentos incómodos y te hace ver como alguien que sabe moverse en cualquier mesa.
+
+## En México
+
+El intercambio de tarjetas en México es **cordial y relativamente flexible**:
+
+- Se suele intercambiar **al inicio** de una reunión formal o **al final** de una conversación casual cuando hay interés en seguir en contacto.
+- **Entrégala de frente**, con el texto orientado hacia la otra persona.
+- Al recibir una tarjeta, **dedícale unos segundos**: léela, comenta algo. Guardarla de inmediato sin mirarla se percibe como desinterés.
+- Usar el **título profesional** (Lic., Ing., Dr.) es común y apreciado en contextos formales.
+
+## En Japón
+
+El **meishi** es casi un ritual:
+
+1. Se entrega **con ambas manos**, sujetando la tarjeta por las esquinas superiores, con el texto hacia el receptor.
+2. Se acompaña de una **ligera reverencia** y la presentación verbal.
+3. Se recibe **también con ambas manos** y se lee con atención.
+4. Durante la reunión, se coloca **sobre la mesa**, frente a ti, en el orden en que están sentadas las personas.
+5. **Nunca** se escribe sobre ella, se dobla ni se guarda en el bolsillo trasero.
+6. La persona de mayor rango suele intercambiar primero.
+
+Si haces negocios con empresas japonesas, lleva tarjetas impresas además de tu NFC; respetar el ritual es parte de la relación.
+
+## En China
+
+Similar a Japón: se entrega y recibe con **ambas manos**, se lee con atención y se trata con respeto. Tener una cara de la tarjeta traducida al chino es un gesto muy valorado. El color dorado en la impresión suele asociarse con prosperidad.
+
+## En Estados Unidos y Canadá
+
+Más **casual**:
+
+- Se entrega a menudo **al final** de la conversación o cuando surge una razón concreta para seguir en contacto.
+- No hay un ritual estricto, pero repartir tarjetas a todo el mundo sin conversación previa se ve agresivo.
+- Escribir una nota en la tarjeta que recibes ("vimos el proyecto X") es aceptable y útil.
+
+## En Europa
+
+Varía por país, pero en general:
+
+- **Alemania**: formalidad, títulos académicos importantes y puntualidad. La tarjeta se intercambia al inicio.
+- **Reino Unido**: discreción; se entrega cuando hay interés claro.
+- **Francia y España**: cordialidad; tener una cara en el idioma local se agradece.
+
+> Regla universal: trata la tarjeta de la otra persona como la tratarías a ella. Mírala, léela, guárdala con cuidado.
+
+## Etiqueta con tarjetas NFC
+
+Las tarjetas NFC introducen un gesto nuevo. Algunas recomendaciones:
+
+1. **Ofrece, no impongas.** "¿Te comparto mi contacto? Acerca tu celular aquí." Si la persona prefiere el QR, perfecto.
+2. **Explica en una frase.** No hace falta una demostración tecnológica.
+3. **Deja que la vean.** Aunque la tarjeta regrese a tu bolsillo, permite que la otra persona la tome, la mire y la sienta, sobre todo si es metálica.
+4. **Pide el intercambio.** "¿Y cómo te encuentro a ti?" Tu formulario de perfil puede captar sus datos.
+5. **En culturas formales**, lleva unas pocas tarjetas impresas por respeto al ritual.
+
+[[cta|Una tarjeta que se entrega con orgullo.|La tarjeta metálica HolaTap se presta para el gesto: peso, textura y grabado que la otra persona va a querer mirar antes de tocar.]]
+
+## Errores universales
+
+- Entregar tarjetas **sucias, dobladas o desactualizadas** con datos tachados.
+- **Repartirlas sin conversación** previa, como volantes.
+- **No llevar** cuando sabes que habrá intercambio.
+- **Guardar la tarjeta ajena sin mirarla.**
+
+Con una tarjeta NFC, al menos dos de esos errores desaparecen: no se dobla ni se desactualiza. Para más sobre la primera impresión, lee [la primera impresión en negocios](@primera-impresion-negocios).
+
+?? ¿Cuándo se entrega una tarjeta de presentación?
+En México, al inicio de una reunión formal o al final de una conversación casual cuando hay interés en seguir en contacto.
+
+?? ¿Por qué en Japón se entrega con dos manos?
+Porque la tarjeta representa a la persona; entregarla y recibirla con ambas manos es una muestra de respeto.
+
+?? ¿Es correcto usar una tarjeta NFC en reuniones formales?
+Sí, cada vez es más común. En culturas muy protocolarias conviene complementar con tarjetas impresas.
+
+?? ¿Qué hago con la tarjeta que me entregan?
+Léela, comenta algo sobre ella y guárdala con cuidado. Luego registra el contacto lo antes posible.
+
+@@@ tarjeta-presentacion-abogados
+title: Tarjetas de presentación para abogados y despachos: confianza desde el primer contacto
+seo: Tarjetas de presentación para abogados y despachos | HolaTap
+desc: Cómo debe ser la tarjeta de presentación de un abogado o despacho: datos imprescindibles, cédula, diseño sobrio, perfil digital, agenda de citas y por qué la tarjeta NFC metálica funciona tan bien.
+cat: tarjetas
+product: metal
+img: lawyer office books
+alt: Oficina de abogado con libros de derecho en un librero
+dek: En el derecho, la confianza es el producto. Tu tarjeta es lo primero que el cliente toca de tu práctica. Te explicamos qué incluir, qué evitar y cómo convertirla en una puerta a tu despacho.
+tldr: La tarjeta de un abogado debe transmitir sobriedad, solidez y claridad sobre su especialidad. | Incluye nombre, especialidad, despacho, cédula profesional y una forma de contacto directa. | Un perfil digital permite mostrar áreas de práctica, ubicación y agenda de citas sin saturar la tarjeta. | La tarjeta metálica NFC comunica exactamente lo que un despacho quiere transmitir.
+---
+Un cliente que busca un abogado suele estar en un momento delicado: un conflicto, una negociación importante, una decisión patrimonial. Lo que busca, antes que nada, es **confianza**. Y la primera señal de confianza muchas veces es lo que le entregas en la mano.
+
+## Qué debe transmitir la tarjeta de un abogado
+
+- **Solidez**: que tu práctica es seria y estable.
+- **Claridad**: que entiendes en qué te especializas.
+- **Discreción**: nada estridente, nada recargado.
+- **Accesibilidad**: que es fácil contactarte cuando te necesiten.
+
+## Qué incluir en la tarjeta física
+
+| Elemento | Recomendación |
+|---|---|
+| Nombre completo | Con título (Lic., Mtro., Dr.) según tu práctica |
+| Especialidad | "Derecho corporativo", "Litigio civil", "Derecho familiar" |
+| Despacho | Logo y nombre |
+| Cédula profesional | Recomendable para generar confianza |
+| Contacto | Un teléfono o correo directo, o NFC + QR a tu perfil |
+
+Evita listar todas las áreas del derecho en la tarjeta. Si tu despacho tiene varias, muéstralas en el perfil digital. Más ideas en [qué poner en una tarjeta de presentación](@que-poner-en-tarjeta-de-presentacion).
+
+## Qué incluir en el perfil digital
+
+1. **Foto profesional** y semblanza breve.
+2. **Áreas de práctica** con una línea de explicación cada una.
+3. **Botón de guardar contacto** con todos tus datos.
+4. **WhatsApp y correo** para consultas iniciales.
+5. **Ubicación del despacho** con enlace a mapas.
+6. **Agenda o formulario** para solicitar una primera consulta.
+7. **Publicaciones o artículos**, si escribes.
+8. **Perfil de LinkedIn** y sitio del despacho.
+
+> El formulario de tu perfil hace algo que una tarjeta de papel nunca pudo: que el cliente potencial te deje sus datos el mismo día en que te conoció.
+
+## Por qué la tarjeta metálica funciona tan bien en despachos
+
+El metal negro mate con grabado comunica **peso, permanencia y cuidado**, exactamente los atributos que un cliente espera de su abogado. Es una tarjeta que no se tira y que suele generar comentarios. Comparamos materiales en [tarjeta NFC de PVC o de metal](@tarjeta-pvc-vs-metal).
+
+[[cta]]
+
+## Confidencialidad y privacidad
+
+Una duda frecuente entre abogados: ¿la tarjeta guarda información sensible? No. El chip solo contiene un enlace a tu perfil público, que tú controlas. La plataforma registra visitas, pero **no identifica** a quien abre tu perfil a menos que esa persona decida dejar sus datos en tu formulario. Lo explicamos en [¿es seguro el NFC?](@nfc-es-seguro).
+
+## Para despachos con varios abogados
+
+Un despacho se beneficia de:
+
+- **Imagen uniforme**: mismo diseño para todos, cada quien con sus datos.
+- **Actualizaciones centralizadas**: si cambia el domicilio o el conmutador, se actualiza en todos los perfiles.
+- **Rotación sin desperdicio**: si un asociado deja el despacho, la tarjeta se reasigna.
+
+Lo detallamos en [tarjetas NFC para equipos](/para-equipos.html).
+
+?? ¿Un abogado debe poner su cédula en la tarjeta?
+Es recomendable: genera confianza y permite al cliente verificar tu registro profesional.
+
+?? ¿Qué color de tarjeta es mejor para un abogado?
+Los tonos sobrios, como negro, azul marino, gris o blanco con detalles discretos, suelen transmitir mejor la seriedad del ejercicio.
+
+?? ¿Es profesional una tarjeta NFC para un despacho?
+Sí. Una tarjeta metálica NFC transmite solidez y modernidad, y facilita que el cliente te guarde y te contacte.
+
+?? ¿Puedo poner un formulario de consulta en mi perfil?
+Sí. Tu perfil HolaTap puede incluir un formulario para que el cliente potencial te deje sus datos y el motivo de su consulta.
+
+@@@ tarjeta-presentacion-medicos
+title: Tarjetas de presentación para médicos, dentistas y consultorios: cercanía y confianza
+seo: Tarjetas de presentación para médicos y dentistas | HolaTap
+desc: Qué debe llevar la tarjeta de presentación de un médico o dentista: especialidad, cédula, ubicación, citas y reseñas. Cómo una tarjeta NFC facilita agendar y conseguir reseñas en Google.
+cat: tarjetas
+product: pvc
+img: dentist clinic modern
+alt: Consultorio dental moderno y luminoso
+dek: Tus pacientes necesitan encontrarte, agendar y recomendarte. Una buena tarjeta hace las tres cosas. Te explicamos qué incluir y cómo convertirla en tu mejor herramienta de consultorio.
+tldr: La tarjeta de un profesional de la salud debe mostrar con claridad especialidad, cédula y forma de contacto. | En México, la publicidad de servicios de salud está regulada; mostrar tu cédula profesional es una buena práctica básica. | Un perfil digital permite agendar citas, ver ubicación y escribir por WhatsApp en un toque. | La tarjeta de reseñas de Google en recepción ayuda a que tus pacientes satisfechos te recomienden.
+---
+Un paciente que sale satisfecho de tu consultorio es tu mejor publicidad. El problema es que, al salir, tiene muchas cosas en la cabeza menos tu número de teléfono. Tu tarjeta debe resolver eso: que te encuentre, que agende fácil y que te recomiende.
+
+## Qué debe llevar la tarjeta de un profesional de la salud
+
+| Elemento | Por qué |
+|---|---|
+| Nombre con título (Dr., Dra.) | Identificación clara |
+| Especialidad | Ayuda a que te recomienden para lo correcto |
+| Cédula profesional (y de especialidad) | Confianza y buena práctica en publicidad de salud |
+| Institución o clínica | Contexto y respaldo |
+| Contacto para citas | Teléfono, WhatsApp o enlace de agenda |
+| Ubicación | Dirección o enlace a mapas |
+
+> En México, la publicidad de servicios de salud está regulada por la autoridad sanitaria. Mostrar tu cédula profesional es una práctica básica; si vas a hacer publicidad más amplia, revisa los lineamientos vigentes.
+
+## El perfil digital ideal para un consultorio
+
+1. **Foto profesional** con bata o en tu consultorio.
+2. **Especialidad y servicios** principales, en lenguaje que el paciente entienda.
+3. **Botón de WhatsApp** para citas, que es como la mayoría de los pacientes prefiere comunicarse.
+4. **Agenda o formulario** para solicitar cita.
+5. **Ubicación** con enlace a Google Maps y referencias de estacionamiento.
+6. **Horarios** de atención.
+7. **Aseguradoras** con las que trabajas, si aplica.
+8. **Enlace a tus reseñas** de Google.
+
+Con un toque, tu paciente te guarda en su agenda con todos esos datos. Te explicamos por qué importa en [vCard: por qué "Guardar contacto" vale más que un número](@guardar-contacto-vcard).
+
+[[cta]]
+
+## Las reseñas: el motor silencioso de un consultorio
+
+Antes de elegir médico o dentista, muchas personas revisan las reseñas en Google. Pero los pacientes satisfechos rara vez escriben una por iniciativa propia. Una **tarjeta de reseñas NFC en recepción** cambia eso: al terminar la consulta, el paciente acerca su celular y llega directo a calificarte.
+
+Importante: Google prohíbe ofrecer incentivos por reseñas y pedir solo reseñas positivas. La tarjeta solo facilita el acceso; el paciente decide qué escribir. Lo explicamos en [cómo pedir reseñas en Google sin incomodar](@como-pedir-resenas-google).
+
+[[cta:google]]
+
+## Higiene y practicidad
+
+Un detalle que los consultorios valoran: la tarjeta NFC **no se entrega**, se acerca y regresa. En recepción, una sola tarjeta de reseñas sirve para todos los pacientes y se puede limpiar fácilmente, a diferencia de pilas de tarjetas de papel que pasan de mano en mano.
+
+## Para clínicas con varios especialistas
+
+- Un diseño de clínica para todos, cada especialista con su perfil.
+- Una tarjeta de reseñas por sucursal.
+- Actualización centralizada de horarios y ubicación.
+
+Más ideas para el sector en [NFC en clínicas y consultorios](@nfc-clinicas-consultorios).
+
+?? ¿Qué datos debe tener la tarjeta de un médico?
+Nombre, especialidad, cédula profesional, institución o consultorio, ubicación y forma de contacto para citas.
+
+?? ¿Puedo agendar citas desde una tarjeta NFC?
+Sí. Tu perfil puede incluir un botón de WhatsApp o un formulario para que el paciente solicite su cita.
+
+?? ¿Está permitido pedir reseñas a mis pacientes?
+Sí, siempre que no ofrezcas incentivos ni pidas solo reseñas positivas, según las políticas de Google. Cuida también la confidencialidad del paciente al responderlas.
+
+?? ¿La tarjeta NFC es higiénica para un consultorio?
+Es práctica: no se entrega, se acerca al celular y se puede limpiar fácilmente.
+
+@@@ tarjeta-presentacion-inmobiliaria
+title: Tarjetas de presentación para agentes inmobiliarios: cómo convertir cada visita en un cliente
+seo: Tarjetas de presentación para agentes inmobiliarios | HolaTap
+desc: Guía para agentes inmobiliarios: qué incluir en tu tarjeta, cómo usar NFC en open houses y visitas, mostrar propiedades en tu perfil y capturar leads que de otro modo se pierden.
+cat: tarjetas
+product: pvc
+img: real estate agent house keys
+alt: Agente inmobiliario entregando llaves frente a una casa
+dek: En bienes raíces, el agente que da mejor seguimiento suele ganar la operación. Tu tarjeta puede ser el inicio de ese seguimiento o el lugar donde se pierde. Te explicamos cómo lograr lo primero.
+tldr: Un agente inmobiliario se presenta decenas de veces por semana: es el perfil ideal para una tarjeta NFC. | Tu perfil puede mostrar propiedades destacadas, WhatsApp, agenda y formulario de interés. | En open houses y visitas, el NFC captura contactos que en papel se pierden. | Las métricas te dicen qué propiedades y canales generan más interés.
+---
+Pocos profesionales entregan tantas tarjetas como un agente inmobiliario: en visitas, open houses, ferias, cafés, reuniones con desarrolladores y hasta en la fila del súper. Y pocos pierden tantas oportunidades por una tarjeta que termina en el fondo de una bolsa.
+
+## El problema de la tarjeta de papel en bienes raíces
+
+- El prospecto que visita una propiedad **ve varias en el mismo día** con varios agentes. Tu tarjeta compite con otras cinco.
+- La decisión de compra o renta **toma semanas o meses**; para entonces, tu tarjeta ya se perdió.
+- Cambias de inmobiliaria o de número y **tu cartera de contactos viejos ya no te encuentra**.
+- Nunca sabes **quién se interesó de verdad**.
+
+## Qué hace diferente una tarjeta NFC
+
+### Te guardan, no te archivan
+
+Con un toque, el prospecto te guarda en su agenda con foto, nombre, inmobiliaria, teléfono y WhatsApp. Cuando decida, te encontrará buscando tu nombre, no tu tarjeta.
+
+### Tu perfil es una vitrina
+
+Puedes incluir:
+
+- **Propiedades destacadas** con enlace a fichas o a tu portal.
+- **Zonas en las que te especializas.**
+- **Testimonios** de clientes.
+- **Botón de WhatsApp** para agendar visitas.
+- **Formulario**: "¿Buscas comprar, vender o rentar?"
+
+### Sigues a tu cliente aunque cambies
+
+Si cambias de inmobiliaria o de teléfono, actualizas tu perfil y todos los que te guardaron con un toque siguen llegando a tu información vigente a través de tu enlace.
+
+> En bienes raíces, el seguimiento es la venta. Una tarjeta que se guarda en la agenda es el primer paso del seguimiento.
+
+[[cta]]
+
+## Cómo usar NFC en un open house
+
+1. **Recibe a cada visitante** y ofrécele guardar tu contacto con un toque.
+2. **Pide que deje sus datos** en el formulario de tu perfil, en lugar de la clásica hoja de registro en papel.
+3. **Coloca una tarjeta o placa NFC** con QR en la entrada que abra la ficha de la propiedad.
+4. **Revisa tu plataforma** al final del día: visitas, clics y leads.
+5. **Da seguimiento en menos de 24 horas.** Explicamos por qué en [la regla de las 24 horas](@seguimiento-despues-evento).
+
+## Qué métricas te sirven
+
+- **Visitas al perfil por día**: ¿qué open house generó más interés?
+- **Clics por enlace**: ¿qué propiedad o qué canal prefieren?
+- **Leads con datos**: los que te dejaron nombre y teléfono.
+
+Con esos datos sabes dónde invertir tu tiempo. Más ideas en [9 formas de vender más con una tarjeta NFC](@vender-mas-tarjeta-nfc).
+
+## ¿PVC o metal para un agente?
+
+- **PVC a color**: si tu marca o la de tu inmobiliaria usa colores, y para el día a día.
+- **Metal**: si trabajas propiedades residenciales de alto valor o con inversionistas. La impresión de exclusividad empieza en tu tarjeta.
+
+Comparativa completa en [tarjeta NFC de PVC o de metal](@tarjeta-pvc-vs-metal).
+
+## Para inmobiliarias con equipo
+
+Una inmobiliaria con varios agentes gana:
+
+- Imagen uniforme con la marca de la agencia.
+- Perfiles individuales con propiedades de cada agente.
+- Visibilidad de leads de todo el equipo en un panel.
+- Reasignación de tarjetas cuando un agente se va.
+
+[[cta:equipos]]
+
+?? ¿Por qué un agente inmobiliario necesita una tarjeta NFC?
+Porque se presenta muchas veces por semana y el ciclo de decisión es largo. Una tarjeta que se guarda en la agenda y mide el interés aumenta las probabilidades de cerrar.
+
+?? ¿Puedo mostrar propiedades en mi perfil?
+Sí. Puedes agregar enlaces a fichas de propiedades, a tu portal o a tu catálogo.
+
+?? ¿Sirve en un open house?
+Mucho: sustituye la hoja de registro en papel por un formulario digital y te da métricas del interés generado.
+
+?? ¿Qué pasa si cambio de inmobiliaria?
+Actualizas tu perfil y tu tarjeta sigue funcionando. Si la tarjeta es de la agencia, puede reasignarse a otro agente.
+
+@@@ tarjeta-presentacion-freelancers
+title: Tarjetas de presentación para freelancers y creativos: tu portafolio en un toque
+seo: Tarjetas de presentación para freelancers y creativos
+desc: Cómo debe ser la tarjeta de presentación de un freelancer, diseñador, fotógrafo o consultor independiente: portafolio, tarifas, agenda y una tarjeta NFC que muestra tu trabajo al instante.
+cat: tarjetas
+product: pvc
+img: freelancer laptop coffee shop
+alt: Freelancer trabajando con su laptop en una cafetería
+dek: Como independiente, tú eres la marca. Tu tarjeta debe mostrar tu trabajo, no solo tu teléfono. Así se construye una que consiga clientes.
+tldr: Para un freelancer, la tarjeta debe llevar al portafolio en segundos. | El perfil digital puede mostrar trabajos, servicios, testimonios y agenda para una llamada. | Una tarjeta NFC bien diseñada demuestra tu criterio antes de que veas el portafolio. | Las métricas te dicen qué eventos y qué contenido generan más interés.
+---
+Si eres diseñador, fotógrafo, desarrollador, consultor, coach o cualquier tipo de profesional independiente, sabes que tu trabajo habla mejor que cualquier descripción. El problema es que en una tarjeta de papel tu trabajo no cabe. En un perfil digital, sí.
+
+## El reto del freelancer
+
+- Conoces a clientes potenciales en lugares inesperados: eventos, coworkings, reuniones de amigos.
+- Necesitas que **vean tu trabajo rápido**, mientras el interés está vivo.
+- No tienes un equipo de ventas que dé seguimiento: **tú lo haces todo**.
+- Tu marca personal es tu negocio. Lo exploramos en [marca personal: cómo construirla](@branding-personal).
+
+## Qué debe incluir tu perfil
+
+1. **Foto y una frase** que diga qué haces y para quién.
+2. **Portafolio**: tus mejores 5 a 10 trabajos, no todos.
+3. **Servicios** con una línea de descripción.
+4. **Testimonios** de clientes.
+5. **Botón de WhatsApp o correo.**
+6. **Agenda** para una llamada inicial.
+7. **Redes** donde muestras tu trabajo: Behance, Instagram, GitHub, LinkedIn.
+8. **Formulario**: "Cuéntame de tu proyecto."
+
+> Un portafolio que se abre en dos segundos convence más que uno que "te mando por correo después".
+
+## Tu tarjeta física también es portafolio
+
+Para un creativo, la tarjeta es una muestra de criterio. Una tarjeta mal diseñada dice "no cuido los detalles". Una tarjeta NFC con buen diseño dice tres cosas a la vez: **sé diseñar, estoy actualizado y me tomo en serio mi trabajo**. Te dejamos ideas en [12 reglas de diseño para una tarjeta que se recuerda](@diseno-tarjeta-presentacion).
+
+[[cta]]
+
+## Ventajas concretas para independientes
+
+| Situación | Con tarjeta de papel | Con tarjeta NFC |
+|---|---|---|
+| Alguien quiere ver tu trabajo | "Búscame en Instagram" | Lo ve en ese momento |
+| Cambias de tarifas o servicios | Reimprimes o tachas | Editas tu perfil |
+| Asistes a un evento | No sabes si sirvió | Ves visitas y clics de ese día |
+| Un cliente quiere agendar | Intercambian mensajes | Agenda desde tu perfil |
+
+## Cómo presentarte en un evento
+
+1. Escucha primero qué necesita la otra persona.
+2. Si hay afinidad, ofrece tu tarjeta: *"Acércala a tu celular, ahí está mi portafolio"*.
+3. Señala un trabajo relevante para su caso.
+4. Pide su contacto o invita a que te deje sus datos en el formulario.
+5. Escríbele en menos de 24 horas.
+
+Más tácticas en [networking para introvertidos](@networking-introvertidos), porque muchos creativos lo son.
+
+?? ¿Qué debe tener la tarjeta de un freelancer?
+Nombre, especialidad y una forma rápida de ver tu trabajo. Con una tarjeta NFC, el portafolio se abre con un toque.
+
+?? ¿Puedo cambiar mi portafolio después?
+Sí. Editas los enlaces de tu perfil cuando quieras, sin cambiar la tarjeta.
+
+?? ¿Vale la pena para un independiente?
+Si consigues clientes presentándote en persona, sí: aumenta las probabilidades de que te recuerden y te contacten.
+
+?? ¿Debo poner mis tarifas en el perfil?
+Depende de tu estrategia. Muchos prefieren un formulario para cotizar según el proyecto.
+
+@@@ perfil-digital-que-incluir
+title: Perfil digital: los 10 elementos que convierten una visita en cliente
+seo: Perfil digital profesional: 10 elementos que convierten
+desc: Cómo armar el perfil digital de tu tarjeta NFC para que convierta: foto, propuesta de valor, botón de guardar contacto, WhatsApp, formulario, orden de los enlaces y errores comunes.
+cat: tarjetas
+product: plataforma
+img: smartphone profile app screen
+alt: Celular mostrando una pantalla de perfil
+dek: La tarjeta abre la puerta; el perfil cierra la venta. Estos son los diez elementos que separan un perfil que solo se ve de uno que genera conversaciones.
+tldr: El perfil digital es lo que realmente ve tu prospecto: debe cargar rápido y decir qué haces en dos segundos. | Los elementos clave: foto, propuesta de valor, guardar contacto, WhatsApp, formulario y prueba social. | El orden importa: lo que más quieres que hagan va arriba. | Usa las métricas para reordenar según lo que de verdad funciona.
+---
+Hay un momento que define todo: la otra persona acerca su celular a tu tarjeta, se abre tu perfil y tiene unos segundos de atención. ¿Qué ve? Si la respuesta es "una lista de botones sin orden", estás desperdiciando la mejor oportunidad de tu tarjeta.
+
+## 1. Una foto profesional y reciente
+
+Las personas recuerdan caras, no nombres. Una foto bien iluminada, con fondo limpio y expresión amable ayuda a que, días después, te reconozcan en su agenda. Evita fotos de hace diez años o recortadas de una fiesta.
+
+## 2. Una propuesta de valor en una línea
+
+Debajo de tu nombre, en lugar de solo el puesto, prueba una frase que diga **qué resuelves y para quién**:
+
+- En lugar de "Asesor financiero": *"Ayudo a familias a planear su retiro sin sorpresas."*
+- En lugar de "Diseñadora": *"Identidades visuales para restaurantes que quieren destacar."*
+
+## 3. Botón de guardar contacto, arriba
+
+Es el elemento más valioso: convierte la visita en un contacto permanente en la agenda del otro. Debe estar visible sin hacer scroll. Te explicamos por qué en [vCard: por qué "Guardar contacto" vale más que un número](@guardar-contacto-vcard).
+
+## 4. WhatsApp
+
+En México, WhatsApp suele ser el canal más rápido para iniciar una conversación comercial. Un botón directo, con un mensaje predefinido, reduce la fricción a cero. Lo detallamos en [WhatsApp Business y tu tarjeta NFC](@whatsapp-business-tarjeta-nfc).
+
+## 5. Formulario de contacto o agenda
+
+No todos van a escribirte de inmediato. Un formulario sencillo ("Déjame tus datos y te contacto") captura a quienes están interesados pero no listos. En HolaTap esos datos llegan a tu bandeja de leads.
+
+## 6. Prueba social
+
+Reseñas, testimonios, logos de clientes o un enlace a tu ficha de Google. La gente confía en lo que otros dicen de ti más que en lo que tú dices.
+
+## 7. Tu contenido estrella
+
+Un solo enlace destacado a lo que mejor te vende: tu catálogo, tu portafolio, una propiedad, un video de presentación.
+
+## 8. Redes sociales, con criterio
+
+Solo las que usas profesionalmente y mantienes activas. Una red abandonada resta en lugar de sumar.
+
+## 9. Ubicación y horarios
+
+Si atiendes en un lugar físico, un enlace a mapas y tus horarios ahorran mensajes.
+
+## 10. Coherencia de marca
+
+Mismos colores, logo y tono que tu tarjeta física y tu sitio. La experiencia debe sentirse continua.
+
+> Pregunta de control: si alguien solo ve tu perfil durante tres segundos, ¿sabe quién eres, qué haces y cómo contactarte? Si no, simplifica.
+
+[[cta]]
+
+## El orden importa
+
+Pon arriba lo que más quieres que hagan. Para la mayoría:
+
+1. Guardar contacto.
+2. WhatsApp.
+3. Formulario o agenda.
+4. Contenido estrella.
+5. Redes y demás.
+
+Y luego **mide**. La plataforma de HolaTap muestra los clics por enlace: si descubres que nadie toca tu LinkedIn pero todos abren tu catálogo, sube el catálogo.
+
+## Errores comunes
+
+- **Demasiados botones**: más de 8 o 10 opciones paraliza.
+- **Enlaces rotos**: revisa tu perfil cada mes.
+- **Sin foto** o con logo pixelado.
+- **Textos largos**: el perfil no es tu currículum.
+- **No actualizarlo**: la gran ventaja del perfil es que puedes cambiarlo. Úsala.
+
+?? ¿Qué es un perfil digital profesional?
+Una página en línea con tu foto, datos de contacto, enlaces y botones de acción, que se abre al tocar tu tarjeta NFC o escanear tu QR.
+
+?? ¿Cuántos enlaces debo poner?
+Los necesarios, idealmente menos de diez. Prioriza los que generan conversaciones.
+
+?? ¿Puedo cambiar el orden de mis enlaces?
+Sí. Desde la plataforma editas tu perfil cuando quieras y el siguiente toque ya muestra el cambio.
+
+?? ¿Cómo sé qué enlace funciona mejor?
+La plataforma de HolaTap muestra los clics por enlace, para que pongas primero lo que más interesa.
+
+@@@ errores-tarjetas-de-presentacion
+title: 10 errores que arruinan una tarjeta de presentación (y cómo evitarlos)
+seo: 10 errores en tarjetas de presentación que debes evitar
+desc: Los errores más comunes en tarjetas de presentación: datos desactualizados, diseño saturado, mala calidad, QR ilegible, perfiles digitales vacíos y más. Cómo corregirlos.
+cat: tarjetas
+product: pvc
+img: crumpled paper trash
+alt: Papeles arrugados en un bote de basura
+dek: Una tarjeta puede abrirte puertas o cerrártelas sin que te enteres. Estos son los diez errores que vemos con más frecuencia y la forma de corregirlos hoy mismo.
+tldr: Los errores más dañinos son los datos desactualizados y la información ilegible. | Una tarjeta saturada se percibe barata; menos texto comunica más. | En tarjetas digitales, el error más común es un perfil incompleto o desordenado. | Una tarjeta NFC elimina de raíz los errores de actualización y de seguimiento.
+---
+Cada tarjeta que entregas habla por ti cuando ya no estás. A veces dice cosas que no quisieras. Revisa si la tuya comete alguno de estos errores.
+
+## 1. Datos tachados o desactualizados
+
+Tachar un número y escribir otro a mano es la forma más rápida de decir "no cuido los detalles". Si cambiaste de teléfono, de puesto o de correo, la tarjeta vieja hace daño.
+
+**Solución:** una tarjeta NFC abre un perfil que editas cuando quieras. La tarjeta física no se desactualiza.
+
+## 2. Información ilegible
+
+Letras de 5 puntos, grises claros sobre blanco, tipografías decorativas en el correo. Si no se lee, no sirve.
+
+**Solución:** texto mínimo de 7–8 puntos, buen contraste y tipografías sencillas. Más en [12 reglas de diseño](@diseno-tarjeta-presentacion).
+
+## 3. Diseño saturado
+
+Tres teléfonos, seis redes, dirección completa, lema y lista de servicios. Se ve barata y nada destaca.
+
+**Solución:** en la tarjeta, lo esencial; el resto, en tu perfil digital. Ver [qué poner en una tarjeta](@que-poner-en-tarjeta-de-presentacion).
+
+## 4. Calidad pobre
+
+Papel delgado que se dobla, impresión pixelada, cortes chuecos. La calidad física se asocia directamente con la calidad de tu trabajo.
+
+**Solución:** invierte en el material. Una tarjeta de PVC o metal durable no se maltrata.
+
+## 5. No tener tarjeta cuando la necesitas
+
+"Se me acabaron" o "las dejé en la oficina". La oportunidad se va con la persona.
+
+**Solución:** una tarjeta NFC vive en tu cartera y no se acaba, porque no la entregas: la acercas.
+
+## 6. Código QR que no funciona
+
+QR demasiado pequeño, sin contraste, impreso sobre una textura o apuntando a un enlace roto.
+
+**Solución:** QR de al menos 1.5–2 cm, sobre fondo claro, y un enlace que tú controles. Pruébalo antes de imprimir.
+
+## 7. Perfil digital vacío o desordenado
+
+Una tarjeta NFC espectacular que abre un perfil sin foto, con enlaces rotos y veinte botones. La decepción es inmediata.
+
+**Solución:** sigue [los 10 elementos de un perfil que convierte](@perfil-digital-que-incluir).
+
+## 8. No incluir una llamada a la acción
+
+La tarjeta dice quién eres, pero no qué debe hacer la otra persona.
+
+**Solución:** en el perfil, botones claros: "Guardar contacto", "Escríbeme por WhatsApp", "Agenda una llamada".
+
+## 9. Correos poco profesionales
+
+"elgatito_2005@…" no inspira confianza en un contexto de negocios.
+
+**Solución:** usa un correo con tu dominio o uno sobrio con tu nombre.
+
+## 10. Entregar y olvidarse
+
+El error más caro: no dar seguimiento. La tarjeta es el inicio de la conversación, no el final.
+
+**Solución:** con una plataforma de métricas y leads, sabes quién te visitó o te dejó sus datos. Escríbele en menos de 24 horas. Lo explicamos en [la regla de las 24 horas](@seguimiento-despues-evento).
+
+> Nueve de estos diez errores tienen la misma raíz: la tarjeta de papel es estática. Una tarjeta conectada a un perfil vivo resuelve casi todos.
+
+[[cta|Corrige los diez de una vez.|Una tarjeta HolaTap con diseño profesional, perfil completo, QR probado y métricas para que nunca más pierdas un seguimiento.]]
+
+?? ¿Qué es lo peor que puede tener una tarjeta de presentación?
+Datos desactualizados o ilegibles. Hacen que la tarjeta pierda su única función: que te contacten.
+
+?? ¿Cuánta información debe tener una tarjeta?
+La mínima necesaria: nombre, puesto, marca y una forma de contacto o acceso a tu perfil digital.
+
+?? ¿Cómo evito que mi tarjeta se desactualice?
+Usa una tarjeta NFC que abra un perfil editable. Cambias tus datos en línea sin reimprimir.
+
+?? ¿Qué tamaño debe tener el código QR?
+Al menos 1.5 a 2 cm de lado, con buen contraste, para escanearse cómodamente.
+
+@@@ qr-vs-nfc
+title: Código QR vs. NFC: ¿cuál es mejor para tu tarjeta de presentación?
+seo: QR vs NFC: cuál es mejor para tarjetas de presentación
+desc: Comparativa completa entre código QR y NFC: velocidad, compatibilidad, experiencia, seguridad, costo y casos de uso. Por qué la mejor tarjeta de presentación usa los dos.
+cat: guias
+product: pvc
+img: qr code scanning phone
+alt: Celular escaneando un código QR
+dek: QR es universal; NFC es instantáneo. Cada uno tiene ventajas claras y límites concretos. Te mostramos cuándo gana cada uno y por qué la respuesta inteligente es no elegir.
+tldr: El NFC es más rápido y memorable: se acerca la tarjeta y listo. | El QR funciona en prácticamente cualquier smartphone con cámara. | El NFC requiere hardware compatible; el QR requiere abrir la cámara y enfocar. | La mejor tarjeta combina ambos y los apunta al mismo perfil.
+---
+Cuando alguien considera una tarjeta de presentación digital, la pregunta aparece rápido: ¿NFC o QR? Es como preguntar si es mejor la puerta automática o la manija. Depende de quién entra, pero en un buen edificio hay las dos.
+
+## Cómo funciona cada uno
+
+**Código QR**: un patrón de cuadros que la cámara del celular lee para abrir un enlace. Lo inventó la empresa japonesa Denso Wave en 1994 para rastrear piezas automotrices y hoy es omnipresente.
+
+**NFC**: un chip con antena dentro de la tarjeta que transmite un enlace cuando lo acercas a un celular. Explicado en [qué es NFC](@que-es-nfc).
+
+## Comparativa detallada
+
+| Criterio | NFC | Código QR |
+|---|---|---|
+| Pasos para el usuario | Acercar el celular | Abrir cámara, enfocar, tocar el enlace |
+| Velocidad | Casi instantánea | Unos segundos |
+| Compatibilidad | iPhone XS+ automático; la mayoría de Android con NFC | Casi cualquier smartphone con cámara |
+| Funciona con poca luz | Sí | Depende de la cámara |
+| Funciona a distancia | No (centímetros) | Sí, desde donde se vea |
+| Factor sorpresa | Alto | Bajo: ya es común |
+| Se puede mostrar en pantalla | No | Sí |
+| Riesgo de suplantación en espacios públicos | Bajo | Existen QR falsos pegados sobre los reales |
+| Costo de implementación | Requiere chip | Imprimir |
+
+## Cuándo gana el NFC
+
+- **Entregas en persona**: un toque es más elegante que pedir que abran la cámara.
+- **Ambientes con poca luz**: eventos de noche, restaurantes.
+- **Impacto**: la primera vez que alguien ve abrirse tu perfil con un toque, te recuerda.
+- **Rapidez**: en una expo con fila, dos segundos marcan la diferencia.
+
+## Cuándo gana el QR
+
+- **Teléfonos sin NFC** o con NFC desactivado.
+- **A distancia**: en una presentación, en un póster, en una pantalla.
+- **Medios impresos y digitales**: folletos, firmas de correo, presentaciones.
+- **Usuarios que no saben dónde está la antena** de su teléfono.
+
+> El NFC gana en experiencia; el QR, en alcance. Juntos llegan a todos.
+
+## Por qué la respuesta inteligente es ambos
+
+Una tarjeta solo NFC deja fuera a quien no tiene NFC. Una tarjeta solo QR pierde el impacto y la velocidad del toque. Cuando la tarjeta tiene ambos y **apuntan al mismo perfil**:
+
+- Nadie se queda fuera.
+- Tienes una frase infalible: *"Acércala a tu celular o escanea el código."*
+- Tus métricas reflejan todas las visitas, sin importar el método.
+
+Por eso cada tarjeta HolaTap incluye NFC y QR. Si te preocupa la compatibilidad, lee [¿mi celular tiene NFC?](@mi-celular-tiene-nfc).
+
+[[cta]]
+
+## Un detalle de seguridad sobre los QR
+
+En espacios públicos se han reportado QR falsos pegados encima de los originales, por ejemplo en parquímetros o menús, para llevar a sitios fraudulentos. No aplica a una tarjeta que te entrega una persona en mano, pero es buena costumbre revisar la dirección que abre un QR antes de introducir datos. Más sobre seguridad en [¿es seguro el NFC?](@nfc-es-seguro).
+
+?? ¿Qué es mejor, NFC o QR?
+Para entregas en persona, el NFC ofrece mejor experiencia; el QR, mayor compatibilidad. Lo ideal es una tarjeta con ambos apuntando al mismo perfil.
+
+?? ¿Todos los celulares leen QR?
+Prácticamente todos los smartphones actuales leen QR desde la cámara, sin apps.
+
+?? ¿El NFC es más seguro que el QR?
+Ambos solo abren un enlace. El NFC es más difícil de suplantar en espacios públicos porque requiere reemplazar un chip, no pegar una imagen.
+
+?? ¿Puedo poner el QR de mi tarjeta en mi firma de correo?
+Sí. Como apunta al mismo perfil, puedes usarlo en firmas, presentaciones o redes.

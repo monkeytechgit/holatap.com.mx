@@ -1,0 +1,363 @@
+@@@ namedrop-vs-tarjeta-nfc
+title: ¿NameDrop del iPhone mata a las tarjetas NFC? Lo que sí hace y lo que no
+seo: NameDrop vs tarjeta NFC: ¿cuál conviene para negocios?
+desc: NameDrop permite compartir contactos acercando dos iPhone. ¿Hace innecesarias las tarjetas NFC? Comparamos compatibilidad, pasos, métricas, marca y uso profesional.
+cat: guias
+product: pvc
+img: two iphones close
+alt: Dos teléfonos inteligentes uno junto al otro sobre una mesa
+dek: Desde iOS 17, dos iPhone pueden intercambiar contactos con solo acercarse. Algunos dijeron que era el fin de las tarjetas NFC. La realidad es más interesante.
+tldr: NameDrop comparte tu tarjeta de contacto al acercar dos iPhone (o un iPhone y un Apple Watch) desbloqueados con iOS 17 o posterior. | Solo funciona entre dispositivos Apple compatibles: deja fuera a los usuarios de Android. | Comparte un contacto, pero no un perfil completo, ni capta leads, ni da métricas. | Es excelente entre amigos con iPhone; para vender, una tarjeta NFC + QR llega a todos y mide resultados.
+---
+En 2023, Apple presentó **NameDrop** con iOS 17: acercas tu iPhone al de otra persona y ambos pueden intercambiar sus tarjetas de contacto. Es elegante y funciona muy bien. Entonces surgió la pregunta: ¿para qué una tarjeta NFC?
+
+## Cómo funciona NameDrop
+
+1. Ambos tienen **iPhone con iOS 17 o posterior** (o un Apple Watch compatible).
+2. Ambos dispositivos están **desbloqueados**.
+3. Acercas la parte superior de los teléfonos.
+4. Aparece la opción de **recibir** el contacto del otro o **compartir** el tuyo.
+5. Eliges qué datos compartir.
+
+Es rápido, privado e intuitivo. Apple hizo un gran trabajo.
+
+## Lo que NameDrop no resuelve
+
+### Solo funciona entre Apple
+
+Si tu cliente usa Android, NameDrop no existe para él. En un país como México, donde Android tiene una presencia muy importante, eso deja fuera a una gran parte de tus prospectos.
+
+### Requiere que ambos saquen y desbloqueen el celular
+
+Funciona mejor entre conocidos que entre un vendedor y un prospecto en una expo.
+
+### Comparte un contacto, no un perfil
+
+NameDrop envía tu tarjeta de contacto. No muestra tu catálogo, tu portafolio, tus reseñas, tu WhatsApp con mensaje listo ni un formulario.
+
+### No hay métricas ni leads
+
+No sabes cuántas personas recibieron tu contacto, qué les interesó ni quién quiere que lo contactes.
+
+### No es un objeto de marca
+
+No hay diseño, material ni ese momento de "¡qué tarjeta tan buena!".
+
+## Comparativa
+
+| | NameDrop | Tarjeta NFC + QR |
+|---|---|---|
+| Compatibilidad | Solo iPhone/Apple Watch con iOS 17+ | iPhone, Android y cualquier celular con cámara |
+| El otro debe | Tener iPhone, desbloquearlo y acercarlo | Acercar su celular o escanear |
+| Qué recibe | Tu contacto | Tu perfil completo + guardar contacto |
+| Catálogo, portafolio, WhatsApp | No | Sí |
+| Formulario de leads | No | Sí |
+| Métricas | No | Sí |
+| Diseño de marca | No | Sí |
+| Funciona si tu batería se acaba | No | Sí |
+
+> NameDrop es una gran función de iPhone. Una tarjeta NFC es una herramienta de ventas. Resuelven problemas distintos.
+
+## ¿Cuándo usar cada uno?
+
+- **Entre amigos o colegas con iPhone**: NameDrop es perfecto.
+- **Con clientes y prospectos**, donde no sabes qué teléfono tienen y quieres mostrar más que un número: tarjeta NFC con QR.
+- **Ambos**: no son excluyentes. Puedes usar NameDrop con quien tenga iPhone y tu tarjeta con todos los demás.
+
+[[cta]]
+
+## La lección
+
+Cada nueva función de los celulares que facilita compartir contactos confirma algo: **intercambiar datos con un gesto rápido es lo que la gente quiere**. La pregunta es si quieres que ese gesto funcione solo con algunos o con todos, y si quieres que termine en un contacto o en una oportunidad medible. Si quieres comparar con otras alternativas, lee [apps de tarjetas digitales vs. tarjeta NFC](@apps-tarjetas-digitales-vs-nfc).
+
+?? ¿Qué es NameDrop?
+Una función de iOS 17 y posteriores que permite intercambiar tarjetas de contacto acercando dos iPhone o un iPhone y un Apple Watch compatibles.
+
+?? ¿NameDrop funciona con Android?
+No. Es una función exclusiva de dispositivos Apple compatibles.
+
+?? ¿NameDrop reemplaza a una tarjeta NFC?
+Entre usuarios de iPhone puede reemplazar el intercambio de contactos, pero no ofrece perfil completo, leads, métricas ni compatibilidad con Android.
+
+?? ¿Puedo usar NameDrop y una tarjeta NFC?
+Sí. Son complementarios: NameDrop con quien tenga iPhone y tu tarjeta con todos.
+
+@@@ apple-wallet-tarjeta-presentacion
+title: ¿Puedo poner mi tarjeta de presentación en Apple Wallet o Google Wallet?
+seo: Tarjeta de presentación en Apple Wallet o Google Wallet
+desc: Cómo funcionan las tarjetas de presentación en Apple Wallet y Google Wallet, qué pueden hacer (mostrar un QR) y qué no, y cómo combinarlas con una tarjeta física NFC.
+cat: guias
+product: pvc
+img: phone wallet app payment
+alt: Celular mostrando una billetera digital
+dek: Si tus boletos de avión y tus tarjetas de lealtad viven en tu billetera digital, ¿por qué no tu tarjeta de presentación? Se puede, con algunos matices. Te explicamos cómo y dónde encaja.
+tldr: Apple Wallet y Google Wallet permiten "pases" que pueden mostrar un código QR. | Algunos servicios generan un pase con el QR de tu perfil para mostrarlo desde la pantalla bloqueada. | El pase no emite NFC hacia otros teléfonos como lo hace una tarjeta física, y depende de tu celular y tu batería. | Lo ideal: tarjeta física NFC para el gesto y el QR de tu perfil a la mano en tu celular como respaldo.
+---
+La billetera digital del celular se convirtió en el lugar de los boletos, pases de abordar, tarjetas de lealtad y, por supuesto, las tarjetas de pago. Es natural preguntarse si tu tarjeta de presentación también puede vivir ahí.
+
+## Qué es un "pase" de Wallet
+
+Apple Wallet y Google Wallet admiten **pases**: tarjetas digitales con información y, generalmente, un **código de barras o QR**. Los usas para abordar un avión o entrar a un concierto. Se pueden mostrar rápidamente, incluso desde la pantalla de bloqueo en algunos casos.
+
+## Cómo sería una tarjeta de presentación en Wallet
+
+Algunos servicios crean un pase con:
+
+- Tu nombre, puesto y empresa.
+- Tu foto o logo.
+- **Un código QR** que abre tu perfil digital.
+
+Para compartir, abres el pase y la otra persona escanea el QR con su cámara.
+
+## Lo que puede y no puede hacer
+
+| | Pase en Wallet | Tarjeta física NFC + QR |
+|---|---|---|
+| Mostrar un QR | Sí | Sí, impreso |
+| Toque NFC hacia otro celular | No, en general | Sí |
+| Depende de tu batería | Sí | No |
+| Pasos para compartir | Desbloquear, abrir Wallet, mostrar QR | Acercar la tarjeta |
+| Objeto de marca | No | Sí |
+| Siempre contigo | Si llevas tu celular | Si llevas tu cartera |
+
+¿Por qué el pase no emite NFC hacia otro teléfono? El NFC de la billetera está pensado para pagos y accesos con terminales compatibles, no para que otro celular lea tu tarjeta de presentación por NFC como si fuera una etiqueta.
+
+> El pase de Wallet es un buen "plan B" en tu celular. La tarjeta física es tu "plan A" en la mano del cliente.
+
+## Cuándo es útil un pase o un QR en el celular
+
+- **Olvidaste tu tarjeta** física.
+- **Videollamadas**: puedes mostrar el QR en cámara.
+- **Presentaciones**: una diapositiva final con tu QR.
+
+Con HolaTap, tu perfil tiene un **enlace y un QR** que puedes guardar en tu celular (como imagen o en tus favoritos) y compartir por WhatsApp, correo o redes. Todo apunta al mismo perfil y se suma a tus métricas.
+
+[[cta]]
+
+## Lo mejor de ambos
+
+1. **Tarjeta física NFC** para presentarte en persona.
+2. **QR o enlace en tu celular** como respaldo y para compartir a distancia.
+3. **Un solo perfil** detrás de todo, que actualizas en un lugar.
+
+Si te interesa cómo evolucionarán estas tecnologías, lee [el futuro de las tarjetas de presentación](@futuro-tarjetas-presentacion).
+
+?? ¿Puedo guardar mi tarjeta de presentación en Apple Wallet?
+Algunos servicios generan un pase con el QR de tu perfil. El pase muestra el código; no funciona como una tarjeta NFC que otro celular pueda tocar.
+
+?? ¿Google Wallet permite tarjetas de presentación?
+Google Wallet admite pases genéricos que algunos servicios usan para mostrar un QR de contacto.
+
+?? ¿Es mejor el pase en Wallet que una tarjeta física?
+Es un buen respaldo, pero la tarjeta física es más rápida, no depende de tu batería y comunica tu marca.
+
+?? ¿Cómo comparto mi perfil HolaTap desde el celular?
+Con tu enlace o tu código QR, por mensaje, correo, redes o mostrándolo en pantalla.
+
+@@@ futuro-tarjetas-presentacion
+title: El futuro de las tarjetas de presentación: wallets, IA, NFC y lo que viene
+seo: El futuro de las tarjetas de presentación | HolaTap
+desc: Hacia dónde van las tarjetas de presentación: identidad digital en el celular, inteligencia artificial en el seguimiento, CRM conectado, sustentabilidad y por qué el objeto físico no desaparece.
+cat: guias
+product: metal
+img: futuristic technology hand
+alt: Mano interactuando con una interfaz tecnológica luminosa
+dek: Las tarjetas pasaron del grabado en cobre al chip NFC. ¿Qué sigue? Estas son las tendencias que ya se ven y nuestra apuesta sobre lo que no va a cambiar.
+tldr: Las credenciales y llaves digitales en el celular normalizan identificarse con un toque. | La inteligencia artificial ayudará a priorizar leads y redactar seguimientos personalizados. | Las tarjetas se conectarán cada vez más con CRM y herramientas de ventas. | El gesto físico de entregar algo seguirá importando: la tarjeta evoluciona, no desaparece.
+---
+Predecir el futuro es arriesgado, pero algunas tendencias ya están aquí. Esto es lo que vemos venir para la forma en que nos presentamos profesionalmente.
+
+## 1. Identidad y credenciales en el celular
+
+Cada vez más cosas que antes eran plásticos viven en el celular: tarjetas de pago, pases de abordar, boletos, llaves de auto y de hotel, y en algunos lugares hasta identificaciones oficiales. Esto **normaliza el gesto de identificarse con un toque**, lo que hace que una tarjeta de presentación NFC se sienta cada vez más natural.
+
+## 2. Inteligencia artificial en el seguimiento
+
+El momento del encuentro seguirá siendo humano. Pero lo que pasa después puede apoyarse en IA:
+
+- **Priorizar leads** según su interacción con tu perfil.
+- **Redactar borradores** de mensajes de seguimiento personalizados con lo que platicaron.
+- **Recordatorios inteligentes** para no dejar enfriar una oportunidad.
+
+El valor no estará en automatizar la relación, sino en que nadie se quede sin seguimiento. Ver [la regla de las 24 horas](@seguimiento-despues-evento).
+
+## 3. Tarjetas conectadas con el CRM
+
+Los leads capturados por una tarjeta NFC fluirán cada vez más directamente a los sistemas de ventas de las empresas. La tarjeta deja de ser un objeto aislado y se convierte en **el primer punto de un embudo medible**. Ver [9 formas de vender más con una tarjeta NFC](@vender-mas-tarjeta-nfc).
+
+## 4. Perfiles más inteligentes
+
+Perfiles que cambian según el contexto: un evento, una campaña, el idioma del visitante. Contenido que se ajusta a lo que más convierte según los datos.
+
+## 5. Sustentabilidad exigida, no opcional
+
+Clientes y grandes empresas pedirán cada vez más a sus proveedores datos reales de reducción de residuos. Las tarjetas que se reimprimen cada temporada se verán anticuadas. Pero también se exigirá honestidad: nada de greenwashing. Ver [cómo detectar greenwashing](@greenwashing-tarjetas-ecologicas).
+
+## 6. Nuevas interfaces
+
+Relojes, lentes inteligentes y otros dispositivos podrían intercambiar información de contacto de formas nuevas. Funciones como NameDrop entre iPhone ya muestran el camino. Ver [¿NameDrop mata a las tarjetas NFC?](@namedrop-vs-tarjeta-nfc).
+
+> Las tecnologías cambian cada pocos años. La necesidad de causar una buena impresión y de que te recuerden lleva siglos sin cambiar.
+
+## Lo que no va a cambiar
+
+- **El gesto humano**: entregar algo en mano, mirar a los ojos, cerrar una conversación con un compromiso.
+- **La importancia de la marca**: el material, el diseño y el cuidado comunican.
+- **El seguimiento**: las relaciones se construyen después del primer encuentro.
+
+Por eso creemos que la tarjeta física no desaparece. Evoluciona: conserva el ritual y se conecta con todo lo digital. Si quieres ver de dónde venimos, lee [la historia de las tarjetas de presentación](@historia-tarjetas-de-presentacion).
+
+[[cta|El futuro, hoy, en tu cartera.|Una tarjeta HolaTap une el gesto de siempre con un perfil digital, leads y métricas. La versión actual de algo que lleva siglos funcionando.]]
+
+?? ¿Las tarjetas de presentación van a desaparecer?
+La tarjeta de papel como único medio está en declive, pero el gesto de entregar algo que te represente evoluciona hacia formatos como las tarjetas NFC.
+
+?? ¿Cómo influirá la inteligencia artificial?
+Sobre todo en el seguimiento: priorizar leads, redactar mensajes personalizados y evitar que una oportunidad se enfríe.
+
+?? ¿Las tarjetas NFC se volverán obsoletas?
+El NFC es un estándar maduro presente en la mayoría de los celulares y en los pagos sin contacto. Combinado con QR y un perfil web, es una apuesta sólida.
+
+?? ¿Qué debo buscar en una tarjeta pensando en el futuro?
+Un perfil editable, métricas, captura de leads y un proveedor que no te obligue a reimprimir cuando cambie algo.
+
+@@@ preguntas-tarjetas-nfc
+title: 25 preguntas sobre tarjetas NFC, respondidas sin rodeos
+seo: 25 preguntas sobre tarjetas NFC respondidas | HolaTap
+desc: Respuestas claras a las preguntas más frecuentes sobre tarjetas de presentación NFC: funcionamiento, compatibilidad, seguridad, perfil, métricas, materiales, equipos, costos y entrega.
+cat: guias
+product: pvc
+img: question marks notebook
+alt: Libreta con preguntas escritas a mano
+dek: Recopilamos las preguntas que más nos hacen en ventas, en eventos y por WhatsApp. Respuestas cortas, directas y con enlace para profundizar en cada tema.
+tldr: Una tarjeta NFC abre tu perfil digital al acercarla a un celular, sin batería y sin apps. | Funciona en iPhone XS y posteriores, la mayoría de los Android con NFC y, con QR, en cualquier smartphone. | Tu información vive en tu perfil y la cambias cuando quieras sin reimprimir. | Con la plataforma ves visitas, taps, clics y leads.
+---
+Si es tu primera vez con tarjetas NFC, es normal tener muchas dudas. Aquí están las respuestas a las preguntas que más escuchamos.
+
+## Sobre la tecnología
+
+### 1. ¿Qué es una tarjeta NFC?
+
+Una tarjeta con un chip y una antena que, al acercarla a un celular, abre tu perfil digital. Guía completa: [qué es una tarjeta NFC](@que-es-una-tarjeta-nfc).
+
+### 2. ¿Necesita batería?
+
+No. El chip se alimenta del campo del celular durante el toque. Ver [qué es un chip NFC](@que-es-un-chip-nfc).
+
+### 3. ¿Se descarga o se gasta?
+
+No se descarga. Los chips están diseñados para miles de lecturas; lo que puede dañarla es doblarla con fuerza o perforarla.
+
+### 4. ¿A qué distancia funciona?
+
+A pocos centímetros. Hay que acercarla casi hasta tocar el teléfono. Ver [a qué distancia funciona el NFC](@distancia-lectura-nfc).
+
+### 5. ¿Qué guarda el chip?
+
+Un enlace a tu perfil. Tus datos viven en el perfil, no en el chip.
+
+## Compatibilidad
+
+### 6. ¿Funciona con iPhone?
+
+Sí. Del iPhone XS en adelante, automáticamente. Ver [NFC en iPhone](@nfc-en-iphone).
+
+### 7. ¿Funciona con Android?
+
+Sí, en la mayoría de los Android con NFC activado. Ver [cómo activar NFC en Android](@como-activar-nfc-android).
+
+### 8. ¿Y si el otro celular no tiene NFC?
+
+Escanea el código QR de la tarjeta, que abre el mismo perfil.
+
+### 9. ¿La otra persona necesita una app?
+
+No. El perfil se abre en el navegador.
+
+### 10. ¿Dónde se acerca en el celular?
+
+Arriba en iPhone; generalmente al centro en Android.
+
+## Seguridad y privacidad
+
+### 11. ¿Me pueden robar datos?
+
+La tarjeta solo contiene un enlace público. No hay datos sensibles. Ver [¿es seguro el NFC?](@nfc-es-seguro).
+
+### 12. ¿Pueden clonarla?
+
+Copiar el enlace solo crea otra forma de abrir tu perfil público. Ver [¿pueden clonar mi tarjeta NFC?](@pueden-clonar-tarjeta-nfc).
+
+### 13. ¿Hace daño a la salud?
+
+No hay evidencia de daño a los niveles de uso cotidiano. Ver [¿el NFC hace daño a la salud?](@nfc-y-salud).
+
+### 14. ¿Sé quién abrió mi perfil?
+
+Una visita no identifica a la persona. Ves sus datos solo si decide dejarlos en tu formulario.
+
+## Perfil y plataforma
+
+### 15. ¿Puedo cambiar mis datos después?
+
+Sí, desde la plataforma web, cuando quieras. La tarjeta física sigue igual.
+
+### 16. ¿Qué puedo poner en mi perfil?
+
+Foto, datos, WhatsApp, redes, sitio, catálogo, ubicación, formulario y más. Ver [perfil digital: los 10 elementos](@perfil-digital-que-incluir).
+
+### 17. ¿Qué métricas veo?
+
+Visitas, taps NFC, clics por enlace y leads.
+
+### 18. ¿Me guardan en su agenda?
+
+Sí, con el botón de guardar contacto, que descarga tu vCard completa. Ver [vCard](@guardar-contacto-vcard).
+
+## Materiales y diseño
+
+### 19. ¿PVC o metal?
+
+PVC para diseño a color y uso diario; metal para un posicionamiento premium. Ver [PVC vs. metal](@tarjeta-pvc-vs-metal).
+
+### 20. ¿Puedo poner mi diseño?
+
+Sí. Usamos tu logo y colores y te enviamos una propuesta antes de producir.
+
+### 21. ¿Qué tamaño tiene?
+
+El de una tarjeta bancaria (CR80). Ver [medidas de una tarjeta de presentación](@medidas-tarjeta-presentacion-mexico).
+
+## Equipos, costos y pedidos
+
+### 22. ¿Sirve para equipos?
+
+Sí: diseño uniforme, perfiles individuales y panel de equipo. Ver [tarjetas NFC para equipos de ventas](@tarjeta-nfc-para-vendedores).
+
+### 23. ¿Tiene mensualidad?
+
+En HolaTap, no: el perfil y la plataforma vienen incluidos. Ver [¿mensualidad o pago único?](@tarjeta-nfc-sin-mensualidad).
+
+### 24. ¿Hay precio por volumen?
+
+Sí, a partir de 10 tarjetas preparamos una cotización especial.
+
+### 25. ¿Cómo hago mi pedido?
+
+Presiona "Solicitar cotización", cuéntanos qué necesitas y te respondemos con precio, tiempos y una propuesta de diseño.
+
+[[cta|¿Te quedó alguna duda?|Escríbenos con tu pregunta o pide tu cotización. Te respondemos con precio, tiempos y una propuesta de diseño, sin compromiso.]]
+
+> ¿No encontraste tu pregunta? Revisa también nuestras [preguntas frecuentes](/preguntas-frecuentes.html) o [escríbenos](#cotizar).
+
+?? ¿La tarjeta NFC necesita batería?
+No. El chip se alimenta del celular que la lee y no se descarga.
+
+?? ¿Funciona con todos los celulares?
+Con NFC funciona en iPhone XS y posteriores y en la mayoría de los Android. Para el resto, el código QR abre el mismo perfil.
+
+?? ¿Puedo cambiar mis datos después de recibirla?
+Sí. Editas tu perfil desde la plataforma web y la tarjeta física sigue funcionando igual.
+
+?? ¿HolaTap cobra mensualidad?
+No. Pagas tu tarjeta una sola vez y el perfil digital y la plataforma vienen incluidos.

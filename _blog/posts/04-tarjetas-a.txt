@@ -1,0 +1,619 @@
+@@@ que-es-tarjeta-presentacion-digital
+title: ¿Qué es una tarjeta de presentación digital y por qué está reemplazando al papel?
+seo: ¿Qué es una tarjeta de presentación digital? Guía 2027
+desc: Qué es una tarjeta de presentación digital, tipos (NFC, QR, apps, vCard), cómo funciona, ventajas frente al papel y cómo elegir la mejor para ti o tu empresa en México.
+cat: tarjetas
+product: pvc
+img: business meeting handshake
+alt: Dos profesionales dándose la mano en una reunión de negocios
+dek: Es tu tarjeta de siempre, pero viva: se actualiza, se guarda en la agenda con un toque y te dice quién se interesó en ti. Te explicamos qué es, qué tipos existen y cuál conviene.
+tldr: Una tarjeta de presentación digital es un perfil en línea con tus datos y enlaces que se comparte por NFC, QR o enlace. | Las más prácticas combinan una tarjeta física con NFC y QR, y un perfil web editable. | Frente al papel: siempre está actualizada, se guarda en la agenda con un toque y genera métricas. | Lo que la vuelve herramienta de ventas son el botón de guardar contacto, el formulario de leads y la analítica.
+---
+Durante siglos, presentarse profesionalmente significó entregar un rectángulo de cartulina. Funcionaba, pero tenía problemas que todos conocemos: se acaban, se desactualizan, se pierden y casi nunca sabes si alguien las usó. La tarjeta de presentación digital resuelve esos cuatro problemas a la vez.
+
+## La definición
+
+Una **tarjeta de presentación digital** es un **perfil en línea** con tu información profesional (nombre, puesto, empresa, teléfono, correo, WhatsApp, redes, sitio web y más) que compartes de forma electrónica. La otra persona lo abre en su celular y puede guardarte en su agenda, escribirte o visitar tus enlaces con un toque.
+
+## Tipos de tarjetas digitales
+
+No todas funcionan igual. Estas son las variantes más comunes:
+
+| Tipo | Cómo se comparte | Ventaja | Limitación |
+|---|---|---|---|
+| Tarjeta física NFC + QR | Acercando la tarjeta o escaneando | La experiencia más rápida y memorable | Requiere tarjeta física |
+| Solo código QR | Imagen en pantalla, papel o sticker | Universal y barato | Más pasos, menos impacto |
+| App de tarjetas | Desde una app en tu celular | No requiere objeto físico | A veces exige que el otro instale algo |
+| Archivo vCard | Enviado por mensaje o correo | Se importa directo a contactos | No se actualiza ni mide nada |
+| Firma o enlace | En correo o redes | Gratis | Pasivo, depende de que alguien haga clic |
+
+La opción que más usan los profesionales en ventas es la primera: una **tarjeta física con NFC y QR** que abre un perfil web. Conserva el ritual de entregar algo en la mano y le suma todo lo digital. Si quieres entender la tecnología, lee [qué es una tarjeta NFC](@que-es-una-tarjeta-nfc).
+
+## Cómo funciona, paso a paso
+
+1. **Configuras tu perfil** con tu foto, datos y enlaces.
+2. **Acercas tu tarjeta** al celular de la otra persona, o le muestras el QR.
+3. **Se abre tu perfil** en su navegador, sin apps.
+4. **Te guarda en su agenda** con un botón, con todos tus datos.
+5. **Te escribe o te deja sus datos** en tu formulario.
+6. **Revisas tu plataforma** para ver visitas, clics y leads, y das seguimiento.
+
+## Ventajas frente a la tarjeta de papel
+
+### Siempre actualizada
+
+¿Cambiaste de teléfono, de puesto o de empresa? Lo editas en tu perfil y la próxima persona ya ve lo nuevo. Se acabaron las cajas de tarjetas viejas.
+
+### Llega a la agenda, no al cajón
+
+La tarjeta de papel depende de que alguien teclee tus datos. La digital los guarda con un botón. Lo explicamos en [vCard: por qué "Guardar contacto" vale más que un número](@guardar-contacto-vcard).
+
+### Dice mucho más
+
+Tu portafolio, tu catálogo, tus reseñas, tu ubicación, un video, tu agenda para reuniones. Nada de eso cabe en 9 × 5 cm.
+
+### Se mide
+
+Sabes cuántas personas abrieron tu perfil, cuántas fue con un toque y qué enlaces les interesaron. Eso convierte tu tarjeta en una herramienta comercial.
+
+### Menos papel
+
+Una sola tarjeta física sustituye cientos o miles de impresas. Lo calculamos en [cómo calcular el papel que tu equipo deja de imprimir](@calcular-papel-ahorrado).
+
+> La tarjeta de papel termina su trabajo cuando sale de tu mano. La digital empieza ahí.
+
+[[cta]]
+
+## ¿Y las desventajas?
+
+Seamos honestos:
+
+- **Depende de internet** en el celular de quien la abre. Hoy es la norma, pero vale tenerlo en cuenta en zonas sin señal.
+- **Requiere una mínima explicación** la primera vez. Una frase basta: *"acércala a tu celular o escanea el código"*.
+- **Tiene un costo inicial mayor** que un millar de tarjetas de papel, aunque se compensa con el tiempo. Hicimos las cuentas en [cuánto cuesta realmente imprimir tarjetas](@roi-tarjetas-nfc).
+
+## Cómo elegir una buena tarjeta digital
+
+Revisa que incluya:
+
+1. Perfil editable sin reimprimir.
+2. NFC y QR en la misma tarjeta.
+3. Botón para guardar el contacto completo.
+4. Formulario para capturar leads.
+5. Métricas de visitas, taps y clics.
+6. Diseño personalizado con tu marca.
+7. Gestión de equipo si son varias personas.
+
+Si quieres el checklist completo, ve a [cómo elegir una tarjeta NFC](@como-elegir-tarjeta-nfc).
+
+## ¿Para quién es?
+
+Para cualquier persona que se presenta seguido: vendedores, asesores, agentes inmobiliarios, abogados, médicos, consultores, emprendedores, freelancers y equipos comerciales completos. Tenemos guías específicas para [agentes inmobiliarios](@tarjeta-presentacion-inmobiliaria), [abogados](@tarjeta-presentacion-abogados) y [médicos](@tarjeta-presentacion-medicos).
+
+?? ¿Qué es una tarjeta de presentación digital?
+Un perfil en línea con tus datos profesionales que compartes por NFC, código QR o enlace, y que la otra persona puede guardar en su agenda con un toque.
+
+?? ¿La otra persona necesita una app?
+No. Con una tarjeta NFC o un QR, el perfil se abre en el navegador del celular.
+
+?? ¿Puedo seguir usando tarjetas de papel?
+Claro. Muchas personas usan ambas durante la transición. Pero la mayoría deja de reimprimir cuando ve que la digital se guarda y se mide.
+
+?? ¿Cuánto dura una tarjeta de presentación digital?
+El perfil dura mientras lo mantengas activo y la tarjeta física, años de uso diario, según el material.
+
+@@@ tarjeta-digital-vs-papel
+title: Tarjeta de presentación digital vs. impresa: la comparativa honesta
+seo: Tarjeta digital vs tarjeta de papel: comparativa honesta
+desc: Comparamos tarjetas de presentación digitales NFC y tarjetas impresas en costo, impacto, actualización, sustentabilidad, métricas y etiqueta. Cuándo conviene cada una.
+cat: tarjetas
+product: pvc
+img: stack of business cards
+alt: Pila de tarjetas de presentación impresas
+dek: No vamos a decirte que el papel está muerto. Vamos a ponerlas lado a lado, con sus ventajas y sus límites, para que decidas con datos y no con modas.
+tldr: La tarjeta de papel gana en costo por unidad y en universalidad; la digital, en actualización, contacto guardado, métricas y sustentabilidad. | Si te presentas pocas veces al año, el papel puede bastar; si te presentas seguido, la digital se paga sola. | La combinación más efectiva hoy es una tarjeta física con NFC y QR que abre un perfil editable. | El verdadero costo del papel está en las reimpresiones y en los contactos que nunca te escriben.
+---
+Si buscas en internet "tarjeta digital vs. papel", encontrarás dos tipos de artículos: los que dicen que el papel está muerto y los que dicen que lo digital es una moda. Ninguno de los dos ayuda. Aquí va una comparación seria.
+
+## La comparativa completa
+
+| Criterio | Tarjeta impresa | Tarjeta digital NFC + QR |
+|---|---|---|
+| Costo por unidad | Muy bajo | Mayor, pero es una sola tarjeta |
+| Costo a lo largo del tiempo | Crece con cada reimpresión | Prácticamente fijo |
+| Actualización de datos | Reimprimir | Editar en línea, al instante |
+| Información que comparte | Lo que cabe impreso | Perfil completo: enlaces, redes, catálogo, agenda |
+| Llegar a la agenda del otro | Depende de que la capture a mano | Un botón guarda el contacto completo |
+| Métricas | Ninguna | Visitas, taps, clics y leads |
+| Impacto memorable | Depende del diseño | Alto: el toque sorprende |
+| Compatibilidad | Universal | NFC en la mayoría de celulares + QR para el resto |
+| Sustentabilidad | Una tarjeta por persona que conoces | Una tarjeta para cientos de encuentros |
+| Etiqueta en culturas formales | Tradicional y aceptada | Cada vez más aceptada; se puede combinar |
+
+## Donde el papel todavía gana
+
+Sería deshonesto no reconocerlo:
+
+- **Costo inicial**: mil tarjetas de papel cuestan poco.
+- **No depende de nada**: ni batería, ni internet, ni compatibilidad.
+- **Rituales formales**: en algunos contextos, como reuniones con empresas japonesas, el intercambio de tarjetas impresas es parte del protocolo. Lo vemos en [etiqueta para entregar tarjetas de presentación](@etiqueta-intercambio-tarjetas).
+
+## Donde la digital gana con claridad
+
+### El contacto se queda
+
+El problema real de la tarjeta de papel no es que se imprima, es lo que pasa después: termina en una bolsa, en un cajón o en la basura. La digital se guarda en la agenda con un toque, con foto, puesto, teléfono y correo. Ese es el punto donde se ganan o se pierden ventas.
+
+### Nunca está vieja
+
+Cambiar de número, de puesto o de logo significa tirar cajas completas de papel. Con un perfil digital, la misma tarjeta física sigue vigente años.
+
+### Sabes qué funciona
+
+Con el papel, nunca sabes si alguien te buscó. Con la plataforma, ves cuántas visitas tuvo tu perfil después de un evento y en qué hicieron clic. Hablamos de esto en [qué datos te da una tarjeta NFC](@vender-mas-tarjeta-nfc).
+
+### Una tarjeta, no mil
+
+La tarjeta digital regresa a tu bolsillo después de cada toque. Si te interesa el lado ambiental, revisa [el impacto ambiental de las tarjetas de papel](@impacto-ambiental-tarjetas-papel).
+
+> El costo de una tarjeta de papel no es lo que pagas en la imprenta. Es el cliente que no te escribió porque nunca te guardó.
+
+[[cta|Lo mejor de ambos mundos, en una tarjeta.|Una tarjeta física con tu diseño, que se entrega en mano como siempre, pero abre tu perfil digital, te guarda en la agenda y te da métricas.]]
+
+## Entonces, ¿cuál te conviene?
+
+### Si te presentas pocas veces al año
+
+Un paquete de tarjetas de papel puede bastar. Aun así, considera tener un perfil digital con QR para compartir por WhatsApp.
+
+### Si te presentas varias veces por semana
+
+Vendedores, asesores, agentes inmobiliarios, consultores: la tarjeta digital se paga sola. Hicimos las cuentas en [cuánto cuesta realmente imprimir tarjetas vs. una NFC](@roi-tarjetas-nfc).
+
+### Si tienes un equipo
+
+La diferencia se multiplica: imagen uniforme, cero reimpresiones por rotación y leads de todos en un panel. Lo explicamos en [tarjetas NFC para equipos de ventas](@tarjeta-nfc-para-vendedores).
+
+## La opción híbrida
+
+Muchos profesionales hacen la transición así: usan su tarjeta NFC como principal y conservan unas pocas impresas para situaciones muy formales o para quien expresamente las pida. Con el tiempo, la mayoría deja de reimprimir.
+
+?? ¿Es poco profesional usar una tarjeta digital?
+Al contrario: hoy transmite que estás actualizado. Una tarjeta física con buen diseño, NFC y QR combina lo formal de entregarla en mano con lo práctico de lo digital.
+
+?? ¿Qué pasa si la otra persona prefiere papel?
+Puedes llevar unas pocas impresas para esos casos. En la práctica, la mayoría prefiere guardar el contacto directamente en su celular.
+
+?? ¿La tarjeta digital sale más cara?
+El costo inicial es mayor, pero no hay reimpresiones. Si te presentas seguido o cambias de datos, a mediano plazo suele salir más barata.
+
+?? ¿Puedo poner el QR de mi perfil en mi tarjeta de papel?
+Sí, es una buena forma de empezar. Pero pierdes la experiencia del toque y el impacto de una tarjeta que nadie tira.
+
+@@@ historia-tarjetas-de-presentacion
+title: De las tarjetas de visita del siglo XVII al NFC: la historia de presentarse
+seo: Historia de las tarjetas de presentación | HolaTap
+desc: La historia de las tarjetas de presentación: tarjetas de visita en la Europa aristocrática, las trade cards de comerciantes, el meishi japonés, la era de la imprenta y la llegada de las tarjetas digitales NFC.
+cat: tarjetas
+product: metal
+img: vintage calligraphy card
+alt: Papeles y cartas antiguas sobre un escritorio de madera
+dek: Antes de ser una herramienta de ventas, la tarjeta de presentación fue un símbolo de estatus, un anuncio y un protocolo social. Su historia explica por qué sigue existiendo y hacia dónde va.
+tldr: Las tarjetas de visita se popularizaron en la Europa de los siglos XVII y XVIII como símbolo de etiqueta social. | En paralelo, los comerciantes usaban "trade cards" como publicidad y mapa para encontrar su tienda. | En Japón, el meishi se convirtió en un ritual de negocios que sigue vigente. | La tarjeta NFC conserva el ritual de entregar algo en mano y le añade un perfil vivo y medible.
+---
+Pocas herramientas de negocios han sobrevivido tantos siglos casi sin cambios como la tarjeta de presentación. Entender de dónde viene ayuda a entender por qué la versión digital no la elimina, sino que la continúa.
+
+## Las tarjetas de visita: etiqueta aristocrática
+
+En la Europa de los siglos XVII y XVIII, las clases altas usaban **tarjetas de visita** como parte de un elaborado protocolo social. Al visitar una casa, el visitante entregaba su tarjeta al servicio, que la llevaba en una bandeja de plata. La respuesta, recibirlo o no, comunicaba mucho sin palabras.
+
+Las esquinas dobladas, los tipos de papel, el grabado y hasta la forma de dejar la tarjeta tenían significado. Era, en esencia, un sistema de comunicación social. Las tarjetas más finas se grababan en cobre y se imprimían en cartulina de calidad: la tarjeta ya era una declaración de estatus.
+
+## Las trade cards: el primer marketing de bolsillo
+
+Al mismo tiempo, en ciudades como Londres, los comerciantes usaban **trade cards** o tarjetas comerciales. En una época sin numeración de calles uniforme, estas tarjetas solían incluir pequeños mapas o indicaciones para encontrar el negocio, además de ilustraciones de los productos.
+
+Eran publicidad, directorio y, a veces, comprobante de compra. Su espíritu es el antecedente directo de la tarjeta de presentación comercial moderna: **ayudar a que el cliente te encuentre de nuevo**.
+
+> La trade card del siglo XVIII y el perfil digital de hoy resuelven el mismo problema: que, después del primer encuentro, el cliente sepa cómo volver a ti.
+
+## El meishi: el ritual japonés
+
+En Japón, la tarjeta de presentación, **meishi**, se convirtió en un ritual de negocios con reglas precisas que se mantienen hasta hoy: se entrega y recibe con ambas manos, se lee con atención, se coloca sobre la mesa durante la reunión y nunca se guarda en el bolsillo trasero ni se escribe sobre ella. La tarjeta representa a la persona. Lo explicamos en [etiqueta para entregar tarjetas de presentación](@etiqueta-intercambio-tarjetas).
+
+## El siglo XX: la tarjeta se democratiza
+
+Con la imprenta comercial barata, la tarjeta dejó de ser exclusiva de las élites. Se volvió estándar para profesionistas, vendedores y empleados de cualquier nivel. Su contenido también cambió: al nombre y la dirección se sumaron el teléfono, el fax, luego el correo electrónico, el sitio web y las redes sociales.
+
+Cada nueva línea hizo la tarjeta más saturada y más fácil de desactualizar. Y el formato físico, 9 × 5 cm en México, nunca creció.
+
+## La era digital: intentos y aprendizajes
+
+Hubo varios intentos de digitalizarla:
+
+- **Escáneres de tarjetas** que digitalizaban las de papel.
+- **Archivos vCard** enviados por correo.
+- **Apps de tarjetas digitales** que exigían que ambos tuvieran la misma app.
+- **Códigos QR** impresos en la tarjeta tradicional.
+
+Todos resolvían una parte, pero ninguno combinaba lo esencial: el gesto humano de entregar algo en mano y la riqueza de un perfil digital vivo.
+
+## La tarjeta NFC: el ritual, actualizado
+
+La tarjeta NFC une ambas cosas. Sigue siendo un objeto que entregas, que se siente, que comunica tu marca con su material y su diseño. Pero al acercarla a un celular, abre un perfil completo, actualizable, que se guarda en la agenda con un toque y que te dice cuántas personas se interesaron. Puedes conocer la tecnología en [breve historia del NFC](@historia-del-nfc).
+
+En cierto sentido, la tarjeta metálica de hoy es la heredera de la tarjeta grabada en cobre del siglo XVIII: un objeto que transmite cuidado y estatus, pero ahora con una puerta digital.
+
+[[cta|La tarjeta grabada, versión siglo XXI.|La tarjeta metálica HolaTap conserva la elegancia del grabado y le suma un perfil digital que nunca se desactualiza.]]
+
+## Lo que nunca cambió
+
+Después de trescientos años, la esencia sigue igual: **la tarjeta es una promesa de continuidad**. Dice "aquí estoy, búscame". La diferencia es que ahora puedes saber si te buscaron. Si quieres ver si las tarjetas tienen futuro, lee [¿están muertas las tarjetas de presentación?](@tarjetas-de-presentacion-muertas).
+
+?? ¿Cuándo se inventaron las tarjetas de presentación?
+Las tarjetas de visita se popularizaron en Europa entre los siglos XVII y XVIII, aunque hay antecedentes de tarjetas de identificación en China desde siglos antes.
+
+?? ¿Qué eran las trade cards?
+Tarjetas que los comerciantes entregaban como publicidad, a menudo con un pequeño mapa para encontrar su tienda. Son el antecedente de la tarjeta comercial moderna.
+
+?? ¿Qué es un meishi?
+El nombre japonés de la tarjeta de presentación, cuyo intercambio sigue un protocolo formal muy respetado en los negocios.
+
+?? ¿La tarjeta NFC reemplaza la tradición?
+La continúa. Conserva el gesto de entregar una tarjeta en mano y le suma un perfil digital actualizable y medible.
+
+@@@ que-poner-en-tarjeta-de-presentacion
+title: Qué poner en una tarjeta de presentación (y qué ya no) en 2027
+seo: Qué poner en una tarjeta de presentación: guía 2027
+desc: Qué datos incluir en una tarjeta de presentación, qué eliminar, cómo jerarquizar la información y qué poner en el perfil digital de una tarjeta NFC para que convierta.
+cat: tarjetas
+product: pvc
+img: designer desk business card mockup
+alt: Escritorio de diseñador con maqueta de tarjetas de presentación
+dek: Fax, tres teléfonos y seis redes sociales en 9 × 5 cm. Sabemos que lo has visto. Esta es la guía para decidir qué va en la tarjeta física, qué va en tu perfil digital y qué sobra.
+tldr: En la tarjeta física: logo, nombre, puesto y una forma de llegar a tu perfil (NFC + QR). | En el perfil digital: teléfono, WhatsApp, correo, redes, sitio, ubicación, catálogo y un botón para guardar el contacto. | Elimina lo que ya nadie usa: fax, teléfonos duplicados, redes inactivas. | Menos texto impreso significa más impacto visual y menos razones para reimprimir.
+---
+La tarjeta de presentación tradicional tenía un problema de espacio: todo lo que querías decir debía caber en un rectángulo pequeño. Con una tarjeta NFC, el problema se invierte: la tarjeta física puede ser minimalista porque **la información completa vive en tu perfil digital**.
+
+## La regla de oro: separar lo físico de lo digital
+
+Piensa en la tarjeta física como una **portada** y en tu perfil digital como el **libro completo**. La portada debe ser atractiva y decir quién eres; el libro tiene todo el detalle.
+
+## Qué poner en la tarjeta física
+
+### Imprescindible
+
+- **Logo** de tu empresa o marca personal.
+- **Tu nombre**, bien legible.
+- **Tu puesto o especialidad**, en pocas palabras.
+- **Indicación del NFC** (el ícono de ondas) y **código QR**.
+
+### Opcional, según tu caso
+
+- **Un dato de contacto principal**, como tu teléfono o tu sitio, para quien quiera verlo sin tocar nada.
+- **Un lema** o propuesta de valor muy breve.
+- **Tu cédula profesional**, si eres médico, abogado u otro profesionista que la deba mostrar.
+
+> Menos texto impreso = más impacto visual y menos motivos para reimprimir. Si tu teléfono cambia, tu tarjeta no tiene que cambiar.
+
+## Qué poner en tu perfil digital
+
+Aquí no hay límite de espacio, pero sí de atención. Prioriza:
+
+1. **Foto profesional** reciente.
+2. **Nombre, puesto y empresa.**
+3. **Botón de guardar contacto**, el más importante.
+4. **WhatsApp**, que en México suele ser el canal preferido.
+5. **Teléfono y correo.**
+6. **Sitio web** y **ubicación** si atiendes en un lugar físico.
+7. **Redes sociales activas**: solo las que usas profesionalmente.
+8. **Catálogo, portafolio o menú**.
+9. **Agenda o formulario** para que te dejen sus datos o pidan una reunión.
+10. **Reseñas o testimonios**, si los tienes.
+
+Detallamos cómo armarlo en [perfil digital: los 10 elementos que convierten una visita en cliente](@perfil-digital-que-incluir).
+
+## Qué ya no deberías poner
+
+| Elemento | Por qué quitarlo |
+|---|---|
+| Fax | Prácticamente nadie lo usa ya |
+| Tres teléfonos | Confunde; elige uno principal y pon el resto en el perfil |
+| Todas tus redes | Solo las activas y profesionales, y mejor en el perfil |
+| Direcciones largas | Un enlace a Google Maps en el perfil es más útil |
+| Textos pequeños para que "quepa todo" | Si no se lee, no sirve |
+| Correos personales poco profesionales | Usa un correo con tu dominio o uno sobrio |
+
+## Jerarquía visual: qué se ve primero
+
+En una tarjeta bien diseñada, el ojo debe recorrer:
+
+1. **Logo o nombre** (quién eres).
+2. **Puesto** (qué haces).
+3. **NFC / QR** (cómo seguir la conversación).
+
+Todo lo demás es secundario. Si quieres profundizar en diseño, lee [12 reglas de diseño para una tarjeta que se recuerda](@diseno-tarjeta-presentacion).
+
+[[cta|Diseño limpio por fuera, perfil completo por dentro.|En HolaTap te proponemos un diseño con tu logo y configuramos tu perfil con todos tus datos, enlaces y botón de guardar contacto.]]
+
+## Casos especiales
+
+- **Profesionistas de la salud o derecho**: incluye tu cédula y especialidad. Ver [tarjetas para médicos](@tarjeta-presentacion-medicos) y [para abogados](@tarjeta-presentacion-abogados).
+- **Agentes inmobiliarios**: tu perfil puede mostrar propiedades destacadas. Ver [tarjetas para inmobiliarias](@tarjeta-presentacion-inmobiliaria).
+- **Freelancers y creativos**: tu portafolio es tu mejor argumento. Ver [tarjetas para freelancers](@tarjeta-presentacion-freelancers).
+
+?? ¿Qué datos debe tener una tarjeta de presentación?
+Como mínimo: nombre, puesto, empresa o marca y una forma de contacto. En una tarjeta NFC, el resto puede vivir en tu perfil digital.
+
+?? ¿Debo poner mi dirección en la tarjeta?
+Solo si atiendes en un lugar físico. Es más útil un enlace a Google Maps en tu perfil digital.
+
+?? ¿Es mejor poner el teléfono o el WhatsApp?
+En México, WhatsApp suele ser el canal preferido. En el perfil digital puedes poner ambos con botones separados.
+
+?? ¿Cuántas redes sociales debo incluir?
+Solo las que uses activamente con fines profesionales. Mejor dos redes activas que seis abandonadas.
+
+@@@ diseno-tarjeta-presentacion
+title: 12 reglas de diseño para una tarjeta de presentación que sí se recuerda
+seo: Diseño de tarjetas de presentación: 12 reglas | HolaTap
+desc: Reglas prácticas de diseño para tarjetas de presentación: jerarquía, tipografía, color, espacio en blanco, materiales, acabados y cómo integrar NFC y QR sin arruinar el diseño.
+cat: tarjetas
+product: metal
+img: graphic designer workspace
+alt: Espacio de trabajo de un diseñador gráfico con muestras de color
+dek: Una tarjeta mal diseñada se olvida en segundos; una bien diseñada se guarda y se presume. Estas doce reglas te ayudan a lograr la segunda, sea en papel, PVC o metal.
+tldr: Menos es más: logo, nombre, puesto y una forma de seguir la conversación. | Jerarquía clara, tipografía legible (no menor a 7–8 pt) y mucho espacio en blanco. | Usa los colores de tu marca y elige un material que comunique tu posicionamiento. | Integra el NFC y el QR como parte del diseño, no como parche.
+---
+Una tarjeta de presentación tiene unos tres segundos para causar impresión. En ese tiempo, la otra persona decide si eres alguien que cuida los detalles o no. Estas reglas aplican a cualquier formato, y especialmente a las tarjetas NFC, donde la tarjeta física puede ser más limpia porque la información completa vive en tu perfil.
+
+## 1. Define un solo mensaje
+
+¿Qué quieres que recuerden? Normalmente: tu nombre y lo que haces. Todo lo demás es secundario. Si quieres comunicar cinco cosas, no comunicarás ninguna.
+
+## 2. Jerarquía visual clara
+
+El ojo debe recorrer la tarjeta en orden: **marca → nombre → puesto → cómo contactarte**. Usa tamaño, peso tipográfico y color para marcar ese orden.
+
+## 3. Tipografía legible
+
+- No uses menos de **7–8 puntos** para el texto más pequeño.
+- Máximo **dos familias tipográficas**.
+- Evita las tipografías decorativas para datos de contacto.
+
+## 4. Respeta el espacio en blanco
+
+El espacio vacío no es desperdicio: da aire, elegancia y foco. Las tarjetas saturadas se perciben baratas, aunque estén impresas en el mejor material.
+
+## 5. Usa los colores de tu marca
+
+Tu tarjeta debe reconocerse como parte de tu identidad. Si tu marca es verde, tu tarjeta también. La consistencia genera recordación.
+
+## 6. Cuida los márgenes de seguridad
+
+Deja al menos **3 mm** entre el texto y el borde de la tarjeta. Los cortes nunca son perfectos al milímetro, y un texto pegado al borde se ve descuidado.
+
+## 7. Elige el material según tu posicionamiento
+
+| Material | Qué comunica | Ideal para |
+|---|---|---|
+| Papel estándar | Económico, funcional | Volumen alto, uso esporádico |
+| Papel texturizado | Cuidado, artesanal | Creativos, marcas boutique |
+| PVC impreso a color | Moderno, duradero, colorido | Profesionales, equipos, día a día |
+| Metal grabado | Premium, sólido, memorable | Directivos, consultores, alto valor |
+| Madera o bambú | Natural, consciente | Marcas con enfoque ambiental |
+
+Comparamos los dos más populares en [tarjeta NFC de PVC o de metal](@tarjeta-pvc-vs-metal).
+
+## 8. Integra el NFC y el QR desde el diseño
+
+El código QR y el ícono NFC deben sentirse **parte del diseño**, no un sticker pegado al final. Ubícalos en una zona limpia, con buen contraste y tamaño suficiente (un QR de al menos 1.5–2 cm de lado se escanea cómodamente).
+
+> El ícono de ondas NFC cumple una función: le dice a la otra persona "acércame a tu celular". Si no está, mucha gente no sabrá que puede hacerlo.
+
+## 9. Usa el reverso con intención
+
+El reverso puede llevar solo tu logo grande, un patrón de marca o el QR. Un reverso bien pensado es lo que hace que la tarjeta se sienta completa.
+
+## 10. Acabados con moderación
+
+Barniz selectivo, grabado, bordes de color: un acabado bien elegido eleva la tarjeta; cinco acabados juntos la vuelven confusa. Elige uno.
+
+## 11. Piensa en cómo se ve en la mano
+
+Prueba la tarjeta impresa, no solo en pantalla. Los colores, el tamaño del texto y el contraste se perciben distinto en físico.
+
+## 12. Que la tarjeta lleve a un perfil igual de cuidado
+
+De nada sirve una tarjeta impecable si abre un perfil desordenado. Tu perfil digital debe usar los mismos colores, la misma foto profesional y los mismos mensajes. Te ayudamos con eso en [perfil digital: los 10 elementos que convierten](@perfil-digital-que-incluir).
+
+[[cta|Diseñamos tu tarjeta contigo.|Envíanos tu logo y tus colores. Te mandamos una propuesta de diseño para aprobar antes de producir, en PVC a color o metal grabado.]]
+
+## Errores de diseño que vemos seguido
+
+- Logos pixelados por usar archivos de baja resolución.
+- Texto gris claro sobre fondo blanco que no se lee.
+- QR diminutos o sobre fondos con poco contraste.
+- Demasiada información "por si acaso".
+
+Tenemos una lista completa en [10 errores que arruinan una tarjeta de presentación](@errores-tarjetas-de-presentacion).
+
+?? ¿Qué tamaño de letra debe tener una tarjeta de presentación?
+El texto más pequeño no debería ser menor a 7–8 puntos. Tu nombre puede ir entre 10 y 14 puntos, según el diseño.
+
+?? ¿Qué colores funcionan mejor?
+Los de tu marca, con buen contraste entre texto y fondo. Evita combinaciones que dificulten la lectura.
+
+?? ¿Qué formato de logo necesito?
+Idealmente vectorial (SVG, AI, PDF) o un PNG de alta resolución con fondo transparente.
+
+?? ¿Dónde va el código QR?
+En una zona limpia de la tarjeta, normalmente en el reverso o en una esquina, con tamaño suficiente para escanearse sin esfuerzo.
+
+@@@ medidas-tarjeta-presentacion-mexico
+title: Medidas de una tarjeta de presentación en México: tamaños, formatos y el estándar de las tarjetas NFC
+seo: Medidas de tarjeta de presentación en México (cm y mm)
+desc: Medidas estándar de tarjetas de presentación en México (9 × 5 cm), comparadas con EE. UU., Europa y Japón, y el formato CR80 de las tarjetas NFC de PVC y metal.
+cat: tarjetas
+product: pvc
+img: ruler measuring paper
+alt: Regla midiendo una hoja de papel
+dek: En México la medida más común es 9 × 5 cm, pero no es la única. Y las tarjetas NFC usan otro estándar, el mismo de tu tarjeta bancaria. Te explicamos las diferencias y cuál conviene.
+tldr: La medida más común en México es 9 × 5 cm. | En EE. UU. se usa 3.5 × 2 pulgadas (88.9 × 50.8 mm); en buena parte de Europa, 85 × 55 mm; en Japón, 91 × 55 mm. | Las tarjetas NFC de PVC y metal suelen usar el formato CR80 (85.6 × 54 mm), igual que las tarjetas bancarias. | El formato CR80 cabe en cualquier cartera y tarjetero.
+---
+Parece una pregunta menor, pero la medida de tu tarjeta afecta cómo se guarda, cómo se percibe y qué tan fácil es de cargar. Aquí tienes todas las referencias.
+
+## La medida estándar en México
+
+La medida más usada en México para tarjetas de presentación impresas es **9 × 5 cm** (90 × 50 mm). Es la que ofrecen la mayoría de las imprentas y la que esperan los tarjeteros tradicionales.
+
+## Medidas en otros países
+
+| Región | Medida | En milímetros |
+|---|---|---|
+| México y gran parte de Latinoamérica | 9 × 5 cm | 90 × 50 mm |
+| Estados Unidos y Canadá | 3.5 × 2 in | 88.9 × 50.8 mm |
+| Gran parte de Europa | 8.5 × 5.5 cm | 85 × 55 mm |
+| Japón | 9.1 × 5.5 cm | 91 × 55 mm |
+| Formato tarjeta bancaria (ISO/IEC 7810 ID-1, CR80) | 8.56 × 5.4 cm | 85.6 × 53.98 mm |
+
+Las diferencias son pequeñas, pero se notan cuando intentas guardar una tarjeta extranjera en un tarjetero mexicano.
+
+## El formato de las tarjetas NFC: CR80
+
+Las tarjetas NFC de PVC y metal suelen fabricarse en formato **CR80**, definido por la norma **ISO/IEC 7810 ID-1**: **85.6 × 53.98 mm**, con un grosor típico de **0.76 mm** en PVC. Es exactamente el tamaño de tu tarjeta de crédito, tu credencial de elector o tu licencia.
+
+¿Por qué ese formato?
+
+1. **La industria de tarjetas con chip ya está montada sobre él**: maquinaria, inlays NFC y laminados.
+2. **Cabe en cualquier cartera**, en la ranura de las tarjetas bancarias.
+3. **La antena NFC aprovecha toda la superficie**, lo que mejora la lectura. Lo explicamos en [a qué distancia funciona el NFC](@distancia-lectura-nfc).
+
+> Una tarjeta NFC no se guarda en un tarjetero junto a cien tarjetas de papel. Se guarda en tu cartera, junto a tus tarjetas más importantes.
+
+## Grosor y gramaje
+
+- **Papel**: se mide en gramos por metro cuadrado. Una tarjeta típica usa cartulina de 300 a 350 g/m². Una tarjeta de 9 × 5 cm en 300 g/m² pesa alrededor de **1.35 gramos**.
+- **PVC**: alrededor de **0.76 mm** de grosor, flexible y resistente.
+- **Metal**: varía según el fabricante; es más delgado que la suma de capas de PVC en algunos casos, pero mucho más pesado.
+
+## Formas especiales
+
+Existen tarjetas cuadradas, con esquinas redondeadas, verticales o con troqueles. Pueden ser memorables, pero:
+
+- **No caben bien en carteras y tarjeteros** estándar.
+- **En NFC**, cambiar la forma implica cambiar la antena, lo que encarece y puede afectar la lectura.
+
+Un diseño vertical en formato CR80 es una buena forma de diferenciarte sin perder practicidad. Más ideas en [12 reglas de diseño para una tarjeta que se recuerda](@diseno-tarjeta-presentacion).
+
+[[cta|Formato de tarjeta bancaria, impacto de tarjeta premium.|Las tarjetas HolaTap usan el formato que cabe en cualquier cartera, con tu diseño a color en PVC o grabado en metal.]]
+
+## Medidas para el archivo de diseño
+
+Si diseñas una tarjeta impresa en 9 × 5 cm, prepara tu archivo con:
+
+- **Sangrado** de 2 a 3 mm por lado (archivo de 9.4–9.6 × 5.4–5.6 cm).
+- **Margen de seguridad** de 3 mm hacia adentro.
+- **Resolución** de 300 ppp o vectores.
+- **Modo de color** CMYK para impresión.
+
+Si es una tarjeta NFC con HolaTap, no te preocupes: nosotros preparamos el archivo y te enviamos una propuesta para aprobar.
+
+?? ¿Cuál es la medida estándar de una tarjeta de presentación en México?
+9 × 5 cm (90 × 50 mm).
+
+?? ¿Las tarjetas NFC miden lo mismo que las de papel?
+No exactamente. Suelen usar el formato CR80 de 85.6 × 54 mm, el de las tarjetas bancarias.
+
+?? ¿Cuánto pesa una tarjeta de presentación de papel?
+Una de 9 × 5 cm en cartulina de 300 g/m² pesa alrededor de 1.35 gramos.
+
+?? ¿Puedo hacer una tarjeta NFC de forma especial?
+Es posible, pero cambia la antena y puede encarecerla o afectar la lectura. El formato CR80 es el más práctico.
+
+@@@ tarjeta-pvc-vs-metal
+title: Tarjeta NFC de PVC o de metal: cuál elegir según tu perfil y tu presupuesto
+seo: Tarjeta NFC PVC vs metal: cuál elegir | HolaTap
+desc: Comparativa entre tarjetas NFC de PVC y metálicas: diseño, durabilidad, lectura, peso, percepción y para quién conviene cada una. Guía para elegir sin arrepentirte.
+cat: tarjetas
+product: metal
+img: credit cards wallet
+alt: Tarjetas en una cartera de piel
+dek: Las dos abren el mismo perfil y usan la misma plataforma. La diferencia está en cómo se sienten, qué comunican y cómo se ven en tu mano. Te ayudamos a elegir.
+tldr: PVC: impresión a todo color, ligera, ideal para el día a día y para equipos completos. | Metal: negro mate con grabado, peso y textura premium, ideal para directivos y clientes de alto valor. | Ambas tienen NFC, QR, perfil editable y plataforma de métricas. | Muchas empresas combinan: metal para dirección y PVC para el equipo comercial.
+---
+Es la pregunta que más nos hacen después de "¿funciona con iPhone?". Y la respuesta honesta es: **las dos funcionan igual de bien**. La elección depende de lo que quieres transmitir.
+
+## Lo que tienen en común
+
+Antes de las diferencias, lo importante: en HolaTap, ambas tarjetas incluyen:
+
+- Chip NFC compatible con iPhone y Android.
+- Código QR que abre el mismo perfil.
+- Perfil digital editable sin reimprimir.
+- Plataforma web con visitas, taps, clics y leads.
+- Botón para guardar contacto, WhatsApp, redes y formulario.
+
+Así que no eliges entre "mejor" y "peor" tecnología. Eliges **material y mensaje**.
+
+## Comparativa lado a lado
+
+| | PVC | Metal |
+|---|---|---|
+| Diseño | Impresión a todo color, degradados, fotos | Negro mate con grabado en gris metálico |
+| Personalización | Logo, colores, datos, por uno o ambos lados | Logo, nombre y puesto grabados |
+| Peso | Ligera | Notablemente más pesada |
+| Sensación | Moderna y práctica | Sólida, fría, premium |
+| Durabilidad | Alta, resistente al uso diario | Muy alta |
+| Lectura NFC | Muy fácil en cualquier zona | Igual de efectiva, con zona de lectura más precisa |
+| Percepción | Profesional, colorida, de marca | Exclusiva, memorable, de alto nivel |
+| Ideal para | Profesionales, equipos, eventos | Directivos, consultores, regalos corporativos |
+
+## Cuándo elegir PVC
+
+- **Tu marca vive del color.** Si tu identidad usa degradados o varios colores, el PVC los reproduce fielmente.
+- **Vas a equipar a un equipo.** Imagen uniforme, buen costo por persona y cero reimpresiones.
+- **La usas todo el día**, en eventos, visitas y ferias.
+- **Quieres datos impresos** de ambos lados.
+
+[[cta:pvc]]
+
+## Cuándo elegir metal
+
+- **Tu cliente es de alto valor.** Un director, un inversionista o un cliente corporativo nota la diferencia al tomarla.
+- **Tu posicionamiento es premium.** Consultoría, despachos, bienes raíces de lujo, banca privada.
+- **Quieres que nadie la tire.** Una tarjeta metálica casi siempre se guarda y se comenta.
+- **Es un regalo**: para socios, clientes clave o tu propio equipo directivo.
+
+> Una tarjeta metálica no es un gasto en un objeto, es una inversión en el primer segundo de una relación comercial.
+
+## ¿Y la lectura NFC en metal?
+
+Es una duda razonable, porque el metal interfiere con las ondas. Las tarjetas metálicas NFC usan una construcción especial para que el chip se lea correctamente. Lo explicamos en [por qué el metal interfiere con el NFC](@nfc-en-metal).
+
+## La estrategia combinada
+
+Muchas empresas hacen esto:
+
+- **Metal** para dirección, socios y ejecutivos de cuentas clave.
+- **PVC** para el equipo comercial, recepción y eventos.
+
+Todos comparten la misma plataforma y el mismo diseño de perfil, así que la marca se ve consistente. Lo vemos en [tarjetas NFC para equipos de ventas](@tarjeta-nfc-para-vendedores).
+
+## ¿Y lo ecológico?
+
+Ninguna tarjeta física es "cero impacto". La clave es que una sola tarjeta duradera reemplaza cientos o miles de tarjetas de papel. El metal dura muchísimo; el PVC también, aunque su reciclaje es más complejo. Abrimos ese debate con honestidad en [¿una tarjeta de PVC puede ser ecológica?](@pvc-es-ecologico).
+
+[[cta:metal]]
+
+?? ¿Cuál es mejor, la tarjeta NFC de PVC o la de metal?
+Funcionan igual. El PVC permite diseño a todo color y es ligero; el metal transmite exclusividad y se siente premium. Depende de tu marca y tu público.
+
+?? ¿La tarjeta metálica se lee igual que la de PVC?
+Sí, está diseñada para ello. Solo conviene acercarla plana y por la cara correcta.
+
+?? ¿Puedo poner mi logo a color en la tarjeta metálica?
+La tarjeta metálica HolaTap lleva grabado en gris metálico sobre negro mate. Para mostrar tu marca a color, usa tu perfil digital o la tarjeta de PVC.
+
+?? ¿Puedo pedir algunas de metal y otras de PVC para mi equipo?
+Sí. Es una combinación muy común: metal para dirección y PVC para el resto del equipo.

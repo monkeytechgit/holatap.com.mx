@@ -1,0 +1,493 @@
+@@@ nfc-en-iphone
+title: NFC en iPhone: qué modelos leen tarjetas, dónde acercarlas y cómo solucionar fallas
+seo: NFC en iPhone: modelos compatibles y cómo usarlo | HolaTap
+desc: Qué iPhone tienen NFC, cuáles leen etiquetas automáticamente, dónde está la antena, cómo usar el lector del Centro de control y qué hacer si tu iPhone no lee una tarjeta NFC.
+cat: nfc
+product: pvc
+img: iphone hand
+alt: Mano sosteniendo un iPhone
+dek: Todos los iPhone desde el 7 tienen NFC, pero no todos lo usan igual. Esta guía te dice exactamente qué pasa con cada modelo y cómo lograr que tu tarjeta se lea a la primera.
+tldr: Todos los iPhone desde el iPhone 7 tienen NFC. | Del iPhone XS y XR en adelante, leen etiquetas NFC automáticamente, sin apps ni ajustes. | En iPhone 7, 8 y X se usa el Lector de etiquetas NFC del Centro de control (iOS 14 o posterior). | La antena está en la parte superior trasera, cerca de la cámara.
+---
+"¿Pero funciona con iPhone?" Es la primera pregunta que nos hacen cuando alguien ve una tarjeta NFC por primera vez. La respuesta corta es **sí**. La respuesta completa tiene algunos matices que vale la pena conocer, sobre todo si vas a entregar tu tarjeta a muchas personas.
+
+## Qué iPhone tienen NFC
+
+Apple incluyó NFC por primera vez en el **iPhone 6** (2014), pero solo para Apple Pay. La lectura de etiquetas llegó después:
+
+| Modelo | NFC para pagos | Lectura de etiquetas | Cómo se lee |
+|---|---|---|---|
+| iPhone 6 / 6s / SE (1.ª gen.) | Sí | No | — |
+| iPhone 7 / 7 Plus | Sí | Sí | Lector del Centro de control (iOS 14+) o app |
+| iPhone 8 / 8 Plus / X | Sí | Sí | Lector del Centro de control (iOS 14+) o app |
+| iPhone XS / XS Max / XR | Sí | Sí | Automática, en segundo plano |
+| iPhone 11 en adelante y SE (2.ª gen.+) | Sí | Sí | Automática, en segundo plano |
+
+La función clave se llama **lectura de etiquetas en segundo plano** (*background tag reading*) y llegó con el iPhone XS y XR en 2018. Gracias a ella, el iPhone detecta una etiqueta NFC con solo acercarla, sin abrir ninguna app, y muestra una notificación para abrir el enlace.
+
+## Dónde acercar la tarjeta en un iPhone
+
+La antena NFC del iPhone está en la **parte superior trasera**, alrededor de la cámara. Ese detalle es la diferencia entre "no funciona" y "¡wow!":
+
+1. Asegúrate de que la pantalla esté **encendida** (no hace falta desbloquear para ver la notificación, aunque sí para abrir el enlace).
+2. Acerca la tarjeta a la **parte superior de la espalda del teléfono**, casi tocándola.
+3. Mantenla quieta un segundo.
+4. Toca la notificación que aparece en la parte superior de la pantalla.
+
+> Error clásico: acercar la tarjeta a la parte de abajo del iPhone, como si fuera un lector de huella. En iPhone, siempre arriba.
+
+## Cómo leer NFC en iPhone 7, 8 y X
+
+Estos modelos tienen el hardware, pero no la lectura automática. Desde iOS 14 se puede usar el **Lector de etiquetas NFC** del Centro de control:
+
+1. Ve a **Ajustes > Centro de control** y agrega "Lector de etiquetas NFC".
+2. Abre el Centro de control y toca el ícono.
+3. Acerca la tarjeta a la parte superior trasera.
+
+Para estos casos, y para cualquier persona que no sepa usar el lector, el **código QR** de tu tarjeta es la salida inmediata. Por eso todas las tarjetas HolaTap lo incluyen.
+
+## Cuándo el iPhone no lee etiquetas automáticamente
+
+Apple documenta situaciones en las que la lectura en segundo plano se desactiva temporalmente:
+
+- Cuando la **cámara** está en uso.
+- Cuando **Apple Pay / Wallet** está abierto.
+- Cuando el teléfono está en **modo avión**.
+- Cuando el iPhone se acaba de reiniciar y **no se ha desbloqueado** ni una vez.
+- Cuando otra app tiene una **sesión de lectura NFC** activa.
+
+Si la tarjeta "no hace nada", casi siempre es una de estas razones o la posición. Tenemos una guía completa en [mi tarjeta NFC no se lee: 10 soluciones](@no-funciona-tarjeta-nfc).
+
+## ¿Las fundas afectan?
+
+Las fundas normales de plástico, silicón o piel **no afectan**. Las que pueden causar problemas son:
+
+- Fundas con **placas metálicas** para soportes magnéticos de auto.
+- Fundas tipo cartera muy gruesas o con **tarjetas dentro** que interfieren entre sí.
+- Algunos accesorios **MagSafe** con metal en la zona de la antena.
+
+Si el iPhone tiene una funda gruesa, acerca la tarjeta con un poco más de cuidado o prueba sin ella.
+
+[[cta|Probada en iPhone antes de llegar a tus manos.|Cada tarjeta HolaTap se prueba en iPhone y Android, y lleva un QR de respaldo para los modelos que no leen NFC automáticamente.]]
+
+## ¿Un iPhone puede escribir tarjetas NFC?
+
+Sí. Desde iOS 13, con apps como NFC Tools o la app Atajos para algunas automatizaciones, el iPhone puede grabar etiquetas NFC compatibles. Pero si tu tarjeta es profesional, **no necesitas programarla**: el chip guarda un enlace a tu perfil y lo editas desde la plataforma web. Lo explicamos en [¿puedo programar una tarjeta NFC yo mismo?](@programar-tarjeta-nfc).
+
+## Automatizaciones con NFC en iPhone
+
+Un uso poco conocido: la app **Atajos** permite crear automatizaciones personales que se disparan al tocar una etiqueta NFC. Por ejemplo, poner el modo No molestar al llegar a tu escritorio o iniciar una playlist al subir al auto. Si te interesan más ideas, revisa [15 usos del NFC en la vida diaria](@usos-nfc-vida-diaria).
+
+## En resumen: sí funciona, y muy bien
+
+Más del grueso de los iPhone en uso hoy leen NFC automáticamente. Para el resto, el QR cubre la diferencia. Lo único que necesitas es saber dónde acercar la tarjeta, y ahora ya lo sabes. Si usas Android, la guía equivalente está en [cómo activar NFC en Android](@como-activar-nfc-android).
+
+?? ¿Cómo sé si mi iPhone lee NFC sin apps?
+Si es iPhone XS, XR o cualquier modelo posterior, incluido el SE de segunda generación, lo hace automáticamente con la pantalla encendida.
+
+?? ¿Tengo que activar el NFC en el iPhone?
+No. En iPhone no existe un interruptor de NFC: la lectura está activa siempre que la pantalla esté encendida y no se cumpla alguna de las excepciones, como tener la cámara abierta.
+
+?? ¿Por qué mi iPhone no detecta la tarjeta NFC?
+Lo más común es acercarla en la parte de abajo del teléfono. Acércala arriba, cerca de la cámara, con la pantalla encendida y sin la cámara ni Wallet abiertos.
+
+?? ¿Funciona con el iPhone bloqueado?
+Con la pantalla encendida, el iPhone puede mostrar la notificación incluso bloqueado; para abrir el enlace te pedirá desbloquearlo.
+
+@@@ como-activar-nfc-android
+title: Cómo activar NFC en Android: Samsung, Xiaomi, Motorola, Huawei, Oppo y más
+seo: Cómo activar NFC en Android paso a paso | HolaTap
+desc: Guía para activar NFC en Android por marca: Samsung, Xiaomi, Redmi, Motorola, Huawei, Oppo, Realme y Google Pixel. Dónde está la antena y qué hacer si no aparece la opción.
+cat: nfc
+product: pvc
+img: android smartphone settings
+alt: Teléfono Android sobre una mesa con la pantalla encendida
+dek: En la mayoría de los Android, el NFC se activa con un toque desde los ajustes rápidos. Aquí tienes la ruta exacta para cada marca y los trucos para que la tarjeta se lea a la primera.
+tldr: La forma más rápida: desliza desde arriba y toca el ícono "NFC" en los ajustes rápidos. | Si no aparece, búscalo en Ajustes escribiendo "NFC". | La antena suele estar al centro de la parte trasera, aunque varía por modelo. | Si tu Android no tiene NFC, el código QR de la tarjeta abre el mismo perfil.
+---
+A diferencia del iPhone, donde la lectura NFC está siempre activa, en Android el NFC tiene un **interruptor**. En muchos teléfonos viene encendido de fábrica; en otros, el usuario lo apagó o nunca lo activó. Si alguien acerca tu tarjeta y "no pasa nada", lo más probable es que sea eso.
+
+## El método universal: ajustes rápidos
+
+Funciona en casi todos los Android modernos:
+
+1. Desliza el dedo desde la parte superior de la pantalla, una o dos veces, para ver los **ajustes rápidos**.
+2. Busca el ícono **NFC** (a veces dice "NFC" o muestra una N estilizada).
+3. Tócalo para que quede encendido.
+
+Si no lo ves, toca el ícono de lápiz o "Editar" para agregarlo a la lista. Si ni así aparece, usa el buscador de Ajustes y escribe **NFC**.
+
+## Ruta por marca
+
+Las rutas pueden cambiar ligeramente según la versión de Android y la capa de personalización, pero estas son las más comunes:
+
+| Marca | Ruta habitual en Ajustes |
+|---|---|
+| Samsung | Ajustes > Conexiones > NFC y pagos sin contacto |
+| Xiaomi / Redmi / POCO | Ajustes > Conexión y uso compartido > NFC |
+| Motorola | Ajustes > Dispositivos conectados > Preferencias de conexión > NFC |
+| Google Pixel | Ajustes > Dispositivos conectados > Preferencias de conexión > NFC |
+| Huawei / Honor | Ajustes > Más conexiones > NFC |
+| Oppo / Realme / OnePlus | Ajustes > Conexión y uso compartido > NFC |
+
+> Atajo: en casi cualquier Android, abrir Ajustes y escribir "NFC" en el buscador te lleva directo a la opción.
+
+## Dónde está la antena NFC en Android
+
+Aquí es donde Android es menos predecible que el iPhone. La antena puede estar:
+
+- **Al centro de la parte trasera**: lo más común en Samsung y muchos otros.
+- **En la parte superior trasera**, cerca de la cámara: frecuente en algunos Xiaomi y Motorola.
+- **Rodeando el módulo de cámara** en ciertos modelos.
+
+Si no sabes dónde está, **desliza la tarjeta lentamente** por la espalda del teléfono, de arriba hacia abajo, a menos de un centímetro. Cuando el teléfono vibre o suene, ahí está la antena. Algunos fabricantes también lo indican en el manual o en una ilustración dentro de los ajustes de NFC.
+
+## Qué hacer si tu Android no tiene la opción NFC
+
+Si buscaste en Ajustes y no aparece, tu teléfono probablemente **no tiene chip NFC**. Pasa con algunos modelos de entrada. No es problema: todas las tarjetas HolaTap incluyen un **código QR** que abre exactamente el mismo perfil. Solo abre la cámara y apunta.
+
+[[cta|Con NFC o sin él, tu perfil se abre.|Las tarjetas HolaTap combinan NFC y QR para que ningún celular se quede fuera.]]
+
+## Problemas frecuentes en Android
+
+### La tarjeta se lee pero no abre nada
+
+Algunos navegadores o configuraciones bloquean la apertura automática. Revisa que haya un navegador predeterminado configurado y que la notificación no se haya descartado.
+
+### Se abre la app de pagos en lugar del enlace
+
+Ocurre si la tarjeta se acerca mientras la app de pagos está en primer plano o si hay otra tarjeta bancaria cerca. Cierra la app y acerca solo la tarjeta de presentación.
+
+### Funciona a veces sí y a veces no
+
+Casi siempre es la posición. Mantén la tarjeta quieta, plana contra la espalda del teléfono, durante un segundo. Más soluciones en [mi tarjeta NFC no se lee](@no-funciona-tarjeta-nfc).
+
+## ¿El NFC encendido gasta batería?
+
+El consumo es mínimo. El teléfono solo busca etiquetas cuando la pantalla está encendida y, en muchos modelos, solo cuando está desbloqueada. Puedes dejarlo encendido sin preocuparte.
+
+## Para quienes entregan tarjetas: un tip de ventas
+
+Si vendes en persona, no esperes a que tu cliente descubra si su NFC está activo. Ofrece la tarjeta y di algo como: *"Acércala a la espalda de tu celular; si no reacciona, escanea el QR con la cámara"*. Con esa frase cubres el 100% de los casos y te ves como alguien que domina su herramienta. Más ideas en [cómo usar tu tarjeta NFC: guía para el primer día](@como-usar-tarjeta-nfc).
+
+?? ¿Todos los Android tienen NFC?
+No todos, pero sí la gran mayoría de los de gama media y alta. Algunos modelos de entrada no lo incluyen.
+
+?? ¿Es peligroso dejar el NFC activado?
+No. Su alcance es de pocos centímetros y solo actúa cuando algo se acerca intencionalmente.
+
+?? ¿Necesito una app para leer tarjetas NFC en Android?
+No. Con el NFC activo, Android abre el enlace de la tarjeta automáticamente o desde una notificación.
+
+?? ¿Dónde se acerca la tarjeta en un Samsung?
+Generalmente al centro de la parte trasera. Si no responde, desliza la tarjeta lentamente de arriba abajo.
+
+@@@ mi-celular-tiene-nfc
+title: ¿Mi celular tiene NFC? 5 formas de saberlo en menos de un minuto
+seo: ¿Mi celular tiene NFC? Cómo saberlo rápido | HolaTap
+desc: Cinco formas rápidas de saber si tu celular tiene NFC: ajustes, ajustes rápidos, ficha técnica, apps de prueba y Google Wallet. Válido para iPhone y Android.
+cat: nfc
+product: pvc
+img: smartphone settings screen hand
+alt: Persona revisando su celular en la calle
+dek: Antes de pagar con el celular, usar una tarjeta NFC o comprarle una a tu equipo, conviene saber si tu teléfono tiene NFC. Estas son las cinco maneras más rápidas de comprobarlo.
+tldr: Si tienes iPhone 7 o posterior, tienes NFC; desde el XS lee tarjetas automáticamente. | En Android, busca "NFC" en Ajustes o en los ajustes rápidos. | Si tu celular puede pagar con Google Wallet acercándolo a la terminal, tiene NFC. | Si no tiene NFC, puedes usar el código QR de las tarjetas digitales.
+---
+Saber si tu celular tiene NFC es más fácil de lo que parece. No necesitas abrirlo ni buscar el manual. Prueba estos métodos en orden y en menos de un minuto tendrás la respuesta.
+
+## 1. Si tienes iPhone: revisa el modelo
+
+En iPhone la respuesta depende solo del modelo:
+
+- **iPhone 7 o posterior**: tiene NFC.
+- **iPhone XS, XR o posterior** (incluido el SE de 2.ª generación en adelante): lee tarjetas NFC **automáticamente**, sin apps.
+- **iPhone 6 o 6s**: tiene NFC solo para Apple Pay; no lee tarjetas.
+
+Para ver tu modelo, entra a **Ajustes > General > Información > Nombre del modelo**. Más detalles en [NFC en iPhone](@nfc-en-iphone).
+
+## 2. En Android: busca "NFC" en Ajustes
+
+Abre **Ajustes** y escribe **NFC** en el buscador. Si aparece una opción como "NFC", "NFC y pagos sin contacto" o "Pagos sin contacto", tu teléfono lo tiene. Si no aparece nada, lo más probable es que no.
+
+## 3. Revisa los ajustes rápidos
+
+Desliza desde la parte superior de la pantalla. Si ves un ícono que dice **NFC**, tienes NFC. Si no lo ves, toca "Editar" para buscarlo entre los íconos ocultos. Te explicamos cómo encenderlo por marca en [cómo activar NFC en Android](@como-activar-nfc-android).
+
+## 4. Prueba con Google Wallet o la app de tu banco
+
+Si la app de tu banco o Google Wallet te permite **agregar una tarjeta para pagar acercando el celular** a la terminal, tu teléfono tiene NFC. Estas apps verifican el hardware antes de ofrecer la función.
+
+## 5. Haz la prueba real con una tarjeta NFC
+
+La forma más divertida: acerca una tarjeta NFC a la espalda de tu celular, con la pantalla encendida.
+
+- Si aparece una notificación o se abre una página, **tienes NFC y está funcionando**.
+- Si no pasa nada en Android, revisa que el NFC esté activado y desliza la tarjeta lentamente para encontrar la antena.
+
+> ¿Tu tarjeta bancaria tiene el símbolo de ondas? Ese mismo símbolo, en el celular o en la terminal, indica NFC.
+
+## ¿Y si mi celular no tiene NFC?
+
+No pasa nada. Puedes seguir:
+
+- **Pagando** con tarjeta física sin contacto.
+- **Abriendo perfiles digitales** con el **código QR** de la tarjeta, usando la cámara.
+
+Por eso las tarjetas HolaTap siempre llevan QR: tu perfil se abre en cualquier smartphone, tenga o no NFC. Si quieres saber por qué combinamos ambos, lee [código QR vs. NFC](@qr-vs-nfc).
+
+[[cta|Tu perfil, compatible con todos los celulares.|NFC para un toque instantáneo y QR para cualquier otro teléfono. Ambos abren el mismo perfil digital HolaTap.]]
+
+## Por qué importa saberlo si vas a usar tarjetas NFC
+
+Si eres quien entrega la tarjeta, no necesitas saber qué teléfono tiene cada persona. Basta con decir: *"acércala a tu celular o escanea el código"*. Pero si estás comprando tarjetas para tu equipo, ayuda saber que **prácticamente todos los smartphones recientes** pueden leerlas, y que el QR cubre a los demás.
+
+?? ¿Cómo sé si mi Samsung tiene NFC?
+Ve a Ajustes > Conexiones. Si aparece "NFC y pagos sin contacto", lo tiene.
+
+?? ¿Todos los iPhone tienen NFC?
+Desde el iPhone 6 tienen NFC para pagos, y desde el iPhone 7 pueden leer etiquetas. La lectura automática empezó con el iPhone XS y XR.
+
+?? ¿Se puede agregar NFC a un celular que no lo tiene?
+No de forma práctica. La alternativa es usar códigos QR, que funcionan con la cámara.
+
+?? ¿El NFC del celular sirve para pagar y para leer tarjetas al mismo tiempo?
+Sí. Es el mismo hardware con distintos modos: emula una tarjeta para pagar y actúa como lector para abrir etiquetas.
+
+@@@ nfc-es-seguro
+title: ¿Es seguro el NFC? Mitos y realidades sobre robos de datos por proximidad
+seo: ¿Es seguro el NFC? Mitos, riesgos reales y cómo protegerte
+desc: ¿Pueden robarte datos con NFC? Analizamos los videos virales de "robos por proximidad", los riesgos reales en pagos y tarjetas, y qué guarda realmente una tarjeta de presentación NFC.
+cat: nfc
+product: pvc
+img: cyber security lock
+alt: Candado digital representando seguridad informática
+dek: En redes circulan videos de personas que "roban" dinero acercando una terminal a tu bolsillo. ¿Qué tanto hay de cierto? Revisamos la evidencia con calma y sin alarmismo.
+tldr: El NFC tiene un alcance de pocos centímetros, lo que hace muy difícil cualquier ataque en la vida real. | Los pagos sin contacto usan tokens y criptogramas de un solo uso; los datos interceptados no sirven para clonar tu tarjeta. | Los cobros "por proximidad" virales requieren una terminal registrada y dejan rastro; los bancos tienen límites y mecanismos de aclaración. | Una tarjeta de presentación NFC solo guarda un enlace público: no hay datos sensibles que robar.
+---
+Cada cierto tiempo se vuelve viral un video: alguien acerca una terminal de pago a la bolsa trasera de un desconocido en el metro y, supuestamente, le cobra. Los comentarios se llenan de miedo y de recomendaciones de fundas antirrobo. ¿Debería preocuparte? Vamos a separar lo posible de lo probable.
+
+## Por qué el NFC es difícil de atacar
+
+El NFC tiene una defensa física integrada: **el alcance**. Para que una etiqueta o tarjeta responda, el lector tiene que estar a menos de unos 4 centímetros en condiciones normales. A más distancia, la energía del campo no alcanza para encender el chip.
+
+Investigadores han demostrado en laboratorio que, con antenas grandes y equipo especializado, se puede ampliar algo ese rango. Pero en un pasillo, en un vagón o en una fila, intentar leer la tarjeta de alguien implica **prácticamente tocar su bolsillo**, con una terminal visible, durante el tiempo suficiente.
+
+## El mito del "robo por proximidad" en pagos
+
+Analicemos el escenario viral:
+
+1. **Para cobrar se necesita una terminal registrada** a nombre de un comercio con cuenta bancaria. Cada cobro deja rastro de quién lo recibió.
+2. **Los pagos sin contacto tienen límites** de monto sin NIP que define cada banco o red. Por encima de ese monto, se pide autenticación.
+3. **Los datos que viajan están tokenizados**: incluyen un criptograma de un solo uso. Aunque alguien los capture, no puede reutilizarlos para hacer otra compra ni fabricar una copia funcional de tu tarjeta.
+4. **Tienes derecho a aclaraciones**: un cargo que no reconoces se puede disputar con tu banco.
+
+¿Es *imposible*? Ningún sistema lo es. Existen ataques de retransmisión (*relay attacks*) estudiados por la academia. Pero son complejos, poco rentables y raros frente a fraudes mucho más simples, como el *phishing* o el robo de datos en sitios web. En la práctica, **la tarjeta sin contacto es más segura que la banda magnética** que se usaba antes.
+
+> La pregunta útil no es "¿es posible?", sino "¿es probable y rentable?". Para el NFC de pagos, la respuesta es casi siempre no.
+
+## ¿Y las fundas o carteras con bloqueo RFID?
+
+Funcionan: una capa metálica bloquea el campo electromagnético. Si te dan tranquilidad, úsalas. Solo ten en cuenta que, por lo explicado arriba, el riesgo que mitigan es bajo. Y si guardas tu tarjeta de presentación NFC en una de ellas, tendrás que sacarla para usarla.
+
+## Qué guarda una tarjeta de presentación NFC
+
+Aquí está el punto clave para quien piensa en una tarjeta como las de HolaTap: **el chip solo contiene un enlace** a tu perfil digital. Es la misma información que compartes a propósito con cada persona a la que le entregas tu tarjeta.
+
+- No guarda contraseñas.
+- No guarda datos bancarios.
+- No tiene acceso a tu celular ni a tu cuenta.
+- No puede "infectar" el teléfono que la lee: el celular solo abre una página web, como cualquier enlace.
+
+Y como tú decides qué aparece en tu perfil, tú controlas qué se comparte. Si mañana quieres ocultar tu teléfono y dejar solo tu correo, lo cambias desde la plataforma.
+
+## Riesgos reales (y cómo los manejamos)
+
+Siendo honestos, hay escenarios a considerar en cualquier tarjeta NFC:
+
+### Que alguien reescriba el chip
+
+Si una etiqueta NFC queda sin protección, alguien con una app podría cambiar el enlace. Por eso las tarjetas profesionales **bloquean o protegen con contraseña** el chip después de programarlo.
+
+### Que alguien copie el enlace
+
+Cualquiera que toque tu tarjeta obtiene tu enlace; es su propósito. Copiarlo a otra etiqueta solo serviría para… compartir tu perfil. Lo explicamos en [¿pueden clonar mi tarjeta NFC?](@pueden-clonar-tarjeta-nfc).
+
+### Etiquetas maliciosas en espacios públicos
+
+Un sticker NFC pegado en un lugar público podría abrir un sitio fraudulento, igual que un QR falso. La regla es la misma que con cualquier enlace: **revisa la dirección** antes de introducir datos. Una tarjeta que te entrega una persona en mano no tiene ese problema.
+
+[[cta|Comparte solo lo que tú decides.|Tu tarjeta HolaTap guarda un enlace protegido. Lo que aparece en tu perfil lo eliges y lo cambias tú desde la plataforma web.]]
+
+## Privacidad: ¿quién ve tus datos y los de tus contactos?
+
+Otra pregunta legítima: ¿la plataforma sabe quién abrió mi perfil? En HolaTap, **una visita no identifica a la persona**. Ves cuántas visitas, taps y clics hubo, pero el nombre y los datos de contacto solo aparecen cuando alguien decide dejarlos en tu formulario. Creemos que así debe ser.
+
+## Conclusión: más miedo que riesgo
+
+El NFC es una de las tecnologías inalámbricas más seguras para el uso cotidiano. Los videos virales exageran escenarios poco probables, y en el caso de una tarjeta de presentación, simplemente no hay nada sensible que robar. Si te preocupa la salud, que es otra duda frecuente, la abordamos en [¿el NFC hace daño a la salud?](@nfc-y-salud).
+
+?? ¿Me pueden vaciar la cuenta acercando una terminal a mi bolsillo?
+Es muy improbable. Se necesita una terminal registrada que deja rastro, hay límites de monto sin NIP y los datos de cada pago son de un solo uso. Cualquier cargo no reconocido se puede aclarar con tu banco.
+
+?? ¿Una tarjeta de presentación NFC puede hackear mi celular?
+No. El teléfono solo lee un enlace y lo abre en el navegador, como cualquier página web.
+
+?? ¿Necesito funda antirrobo para mi tarjeta NFC de presentación?
+No. Contiene un enlace público que compartes a propósito. Una funda bloqueadora solo te obligaría a sacarla para usarla.
+
+?? ¿Pueden cambiar el enlace de mi tarjeta HolaTap?
+El chip se protege después de programarlo, y tu información vive en tu perfil, que solo tú editas desde la plataforma.
+
+@@@ pueden-clonar-tarjeta-nfc
+title: ¿Pueden clonar mi tarjeta de presentación NFC? Lo que de verdad se puede copiar
+seo: ¿Se puede clonar una tarjeta NFC? La respuesta honesta | HolaTap
+desc: Qué significa clonar una tarjeta NFC, qué se puede copiar de una tarjeta de presentación, por qué no es un riesgo real y cuándo sí importa la protección anticlonación.
+cat: nfc
+product: metal
+img: keys copy locksmith
+alt: Juego de llaves sobre una superficie
+dek: Técnicamente, el contenido de una etiqueta NFC sencilla se puede copiar. Pero en una tarjeta de presentación eso no significa lo que crees. Te explicamos por qué y cuándo sí conviene preocuparse.
+tldr: Copiar una tarjeta de presentación NFC solo duplica un enlace público que tú mismo compartes. | El riesgo real está en sistemas de acceso o pagos con chips antiguos, no en tarjetas de presentación. | Lo importante es que nadie pueda reescribir tu chip y que solo tú controles tu perfil. | Para autenticación de productos existen chips anticlonación como el NTAG 424 DNA.
+---
+"¿Y si alguien clona mi tarjeta?" Es una pregunta razonable en una época en la que escuchamos de clonación de tarjetas bancarias, de llaves de hotel y de credenciales. Vamos a responderla con precisión.
+
+## Qué significa clonar una tarjeta NFC
+
+Clonar es **copiar el contenido de un chip a otro** para que el segundo se comporte igual que el original. Que esto sea posible y útil depende de dos cosas:
+
+1. **Qué contiene el chip.**
+2. **Qué protección tiene.**
+
+## Qué contiene una tarjeta de presentación NFC
+
+Una tarjeta de presentación moderna guarda **un enlace**, por ejemplo a tu perfil digital. Ese enlace es público por diseño: cada persona que toca tu tarjeta lo recibe. Copiarlo a otra etiqueta solo produce otra etiqueta que… abre tu perfil.
+
+Es como fotocopiar una tarjeta de papel. Técnicamente es una copia, pero no le da a nadie acceso a nada que no tuviera ya.
+
+> Clonar una tarjeta de presentación NFC equivale a guardar tu página web en favoritos. No es un ataque: es el uso previsto.
+
+## Donde la clonación sí importa
+
+La clonación es un problema real cuando el chip funciona como **llave**, es decir, cuando poseerlo da acceso a algo:
+
+- **Credenciales de acceso** a oficinas o estacionamientos.
+- **Llaves de hotel** y tarjetas de gimnasio.
+- **Tarjetas de transporte** con saldo.
+- **Sistemas antiguos** con chips MIFARE Classic, cuyo cifrado fue roto públicamente en 2008.
+
+En esos casos, la industria migró a chips con criptografía moderna (como MIFARE DESFire) y autenticación mutua. Para tu tarjeta de presentación, esa complejidad no hace falta.
+
+## Lo que sí debes proteger
+
+Hay dos riesgos que una buena tarjeta resuelve:
+
+### 1. Que alguien reescriba tu chip
+
+Si el chip queda abierto, alguien con una app de NFC podría cambiar el enlace por otro. Las tarjetas profesionales **bloquean o protegen con contraseña** la memoria después de programarla. Así, nadie más puede alterarla.
+
+### 2. Que alguien controle tu perfil
+
+Tu información no vive en el chip, sino en tu perfil. Lo que importa es que **solo tú** puedas editarlo, desde una plataforma con tu acceso. En HolaTap, tu perfil y tu panel se gestionan desde la plataforma web.
+
+## ¿Y si alguien se hace pasar por mí?
+
+Para suplantarte, alguien tendría que crear un perfil falso con tu nombre y entregarlo como si fuera tuyo. Eso es tan posible con una tarjeta de papel impresa como con una NFC, y en ambos casos es fraude. La ventaja del perfil digital es que tu enlace oficial, con tu dominio y tus redes verificadas, es fácil de comprobar.
+
+## Chips anticlonación: cuándo tienen sentido
+
+Para casos de autenticidad existen chips como el **NTAG 424 DNA**, que generan un código cifrado distinto cada vez que se leen (con AES-128). Un servidor verifica ese código y sabe si la etiqueta es original. Se usan en:
+
+- Productos de lujo, vinos y cosméticos contra falsificaciones.
+- Boletos y credenciales de eventos.
+- Documentos y certificados.
+
+Si tienes una necesidad así, vale la pena explorarlo. Para presentarte, el enfoque correcto es otro: un chip compatible con todos los celulares, protegido contra reescritura, y un perfil que controlas tú. Puedes ver las diferencias entre chips comunes en [NTAG213, NTAG215 y NTAG216](@ntag213-ntag215-ntag216).
+
+[[cta|Tu tarjeta, protegida. Tu perfil, solo tuyo.|Programamos y protegemos el chip de cada tarjeta HolaTap. Tu información vive en tu perfil, que editas solo tú desde la plataforma.]]
+
+## Conclusión
+
+Sí, el contenido de una etiqueta NFC sencilla se puede copiar. No, eso no pone en riesgo a quien usa una tarjeta de presentación NFC, porque su propósito es justamente compartir un enlace. Lo que debes exigir a tu proveedor es protección contra reescritura y control total de tu perfil. Para ampliar el tema de seguridad, revisa [¿es seguro el NFC?](@nfc-es-seguro).
+
+?? ¿Se puede copiar una tarjeta NFC con un celular?
+Con apps especializadas se puede leer el enlace de una etiqueta sencilla y grabarlo en otra. En una tarjeta de presentación eso solo crea otra forma de abrir tu perfil público.
+
+?? ¿Clonar mi tarjeta permite acceder a mis datos privados?
+No. El chip no guarda datos privados ni da acceso a tu cuenta. Solo contiene el enlace a tu perfil.
+
+?? ¿Mi tarjeta bancaria se puede clonar por NFC?
+Los pagos sin contacto usan criptogramas de un solo uso, por lo que capturar una transacción no permite crear una copia funcional de la tarjeta.
+
+?? ¿Qué chip es anticlonación?
+El NTAG 424 DNA es uno de los más usados: genera un mensaje cifrado diferente en cada lectura que un servidor puede verificar.
+
+@@@ nfc-y-salud
+title: ¿El NFC hace daño a la salud? Lo que dice la ciencia sobre radiofrecuencia
+seo: ¿El NFC es dañino para la salud? Lo que dice la ciencia
+desc: ¿La radiación del NFC es peligrosa? Explicamos qué tipo de energía usa, cómo se compara con el wifi y el celular, qué dicen la OMS y la ICNIRP y por qué una tarjeta NFC no emite nada por sí sola.
+cat: nfc
+product: eco
+img: doctor stethoscope desk
+alt: Estetoscopio sobre un escritorio médico
+dek: La palabra "radiación" asusta. Pero no toda radiación es igual. Revisamos qué energía usa el NFC, cuánta, durante cuánto tiempo y qué concluyen los organismos internacionales.
+tldr: El NFC usa radiación no ionizante de radiofrecuencia, la misma familia que la radio FM, el wifi y el celular, pero a potencias mucho menores. | Una tarjeta NFC no emite nada por sí sola: solo refleja el campo del celular durante el instante del toque. | Los organismos internacionales fijan límites de exposición muy por encima de lo que produce un lector NFC. | No hay evidencia de que el NFC, a los niveles de uso cotidiano, cause daños a la salud.
+---
+Es una pregunta que aparece en comentarios, grupos de WhatsApp y hasta en reuniones de ventas: *"¿Eso no da cáncer?"*. Merece una respuesta seria, sin burlas y con datos.
+
+## Primero: qué es "radiación"
+
+En física, *radiación* es cualquier energía que viaja en forma de ondas o partículas. La luz del sol es radiación. El calor de una estufa también. La diferencia crítica está entre dos tipos:
+
+- **Radiación ionizante**: rayos X, rayos gamma y parte del ultravioleta. Tiene energía suficiente para romper enlaces químicos y dañar el ADN. Por eso se regula estrictamente.
+- **Radiación no ionizante**: ondas de radio, microondas, infrarrojo y luz visible. No tiene energía suficiente para romper enlaces químicos. Su efecto biológico conocido, a niveles altos, es el **calentamiento** de tejidos.
+
+El NFC funciona a **13.56 MHz**, dentro de las ondas de radio. Es radiación no ionizante, de la misma familia que la radio de onda corta.
+
+## Cuánta energía usa el NFC
+
+El NFC trabaja con un campo magnético de muy baja potencia y **alcance de centímetros**. Comparado con otras fuentes cotidianas:
+
+| Fuente | Tipo de onda | Alcance | Exposición típica |
+|---|---|---|---|
+| NFC del celular | Radiofrecuencia, 13.56 MHz | Pocos centímetros | Fracciones de segundo por lectura |
+| Wifi | Microondas, 2.4/5 GHz | Decenas de metros | Continua en casa u oficina |
+| Celular en llamada | Microondas, varias bandas | Kilómetros hasta la antena | Minutos u horas pegado a la cabeza |
+| Radio FM | Radiofrecuencia, ~100 MHz | Decenas de kilómetros | Constante en ciudades |
+
+El campo NFC decae muy rápido con la distancia, y el celular solo lo activa cuando la pantalla está encendida. La exposición total es mínima.
+
+## ¿Y la tarjeta NFC?
+
+Aquí hay un detalle que mucha gente no sabe: **la tarjeta no emite nada por sí sola**. No tiene batería. Solo "despierta" cuando entra en el campo del celular, y responde modulando ese mismo campo durante una fracción de segundo. Una tarjeta NFC en tu cartera es tan inerte como una tarjeta de papel.
+
+## Qué dicen los organismos internacionales
+
+- La **Comisión Internacional de Protección contra la Radiación No Ionizante (ICNIRP)** publica límites de exposición a campos electromagnéticos de 100 kHz a 300 GHz, con amplios márgenes de seguridad. Los dispositivos NFC comerciales operan muy por debajo de esos límites.
+- La **Organización Mundial de la Salud (OMS)** mantiene que, con la evidencia disponible, no se ha establecido que la exposición a campos de radiofrecuencia por debajo de los límites internacionales cause efectos adversos para la salud.
+- En 2011, la **Agencia Internacional para la Investigación del Cáncer (IARC)** clasificó los campos de radiofrecuencia como "posiblemente cancerígenos" (grupo 2B), principalmente por estudios sobre uso intensivo del celular pegado a la cabeza. En ese mismo grupo hay sustancias de uso diario, y la clasificación indica evidencia limitada, no un riesgo demostrado.
+
+> La clasificación 2B significa "no podemos descartarlo del todo con la evidencia actual", no "está comprobado que causa daño". Y se refiere a exposiciones mucho más largas e intensas que un toque NFC de un segundo.
+
+## Entonces, ¿hay motivo de preocupación?
+
+Con lo que sabemos hoy, **no**. Si te preocupa la radiofrecuencia, tendría más sentido revisar cuánto tiempo pasas con el celular pegado a la oreja que preocuparte por una tarjeta que se lee durante un segundo, unas pocas veces al día.
+
+Dicho esto, la ciencia sigue estudiando los efectos de largo plazo de la radiofrecuencia, y es sano mantenerse informado por fuentes serias como la OMS o la ICNIRP, no por videos virales.
+
+[[cta:pvc|Tecnología cotidiana, usada con inteligencia.|Las tarjetas HolaTap usan el mismo NFC que los pagos sin contacto. Un toque de un segundo, sin batería y sin apps.]]
+
+## Por qué vale la pena hablar de esto
+
+Si vendes con tarjetas NFC, alguna vez te harán esta pregunta. La mejor respuesta es tranquila y sencilla: *"La tarjeta no tiene batería ni emite nada; usa la misma tecnología que tu tarjeta del banco cuando pagas sin contacto."* Casi todos ya la usan a diario sin pensarlo. Si quieres entender más sobre cómo funciona, revisa [qué es NFC](@que-es-nfc).
+
+?? ¿El NFC emite radiación?
+El celular genera un campo de radiofrecuencia de baja potencia y corto alcance cuando busca etiquetas. Es radiación no ionizante, que no rompe enlaces químicos ni daña el ADN.
+
+?? ¿Llevar una tarjeta NFC en el bolsillo es peligroso?
+No. La tarjeta no tiene batería ni emite nada por sí sola; solo responde cuando un lector está a centímetros.
+
+?? ¿Es peor el NFC o el wifi?
+Ambos son radiofrecuencia no ionizante dentro de límites internacionales. La exposición al NFC es mucho más breve y de menor alcance que la del wifi.
+
+?? ¿Las personas con marcapasos pueden usar NFC?
+Los fabricantes de dispositivos médicos suelen recomendar mantener celulares y otros emisores a cierta distancia del implante. Ante cualquier duda, sigue la indicación de tu médico y del fabricante del dispositivo.
