@@ -384,7 +384,7 @@ Los tres comparten arquitectura. Lo que cambia es cuántos datos puedes guardar:
 | Compatibilidad | Universal | Universal | Universal |
 | Uso típico | Enlaces, tarjetas, reseñas | Enlaces largos, figuras de juegos | Contactos, varios registros |
 
-Un detalle técnico que ayuda: cuando guardas una URL en formato NDEF, el prefijo "https://" se comprime en un solo byte. Así que en 144 bytes cabe sin problema una dirección como *holatap.com.mx/tunombre* y mucho más.
+Un detalle técnico que ayuda: cuando guardas una URL en formato NDEF, el prefijo "https://" se comprime en un solo byte. Así que en 144 bytes cabe sin problema una dirección como *www.holatap.com.mx/tunombre* y mucho más.
 
 ## Lo que tienen en común
 

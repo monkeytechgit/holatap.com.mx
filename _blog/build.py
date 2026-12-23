@@ -7,7 +7,7 @@ para que el blog se vea igual que el resto del sitio.
 
 Uso:  python3 _blog/build.py
 Escribe: blog/index.html, blog/<slug>.html, blog/tema-<tema>.html,
-         blog/feed.xml y actualiza sitemap.xml.
+         blog/feed.xml y regenera los sitemaps (ver sitemap.py).
 
 Formato de cada artículo (ver posts/*.txt):
   @@@ slug
@@ -37,7 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = Path(__file__).resolve().parent
 OUT = ROOT / "blog"
-SITE = "https://holatap.com.mx"
+SITE = "https://www.holatap.com.mx"
 TODAY = date(2026, 12, 22)
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 
@@ -645,16 +645,6 @@ def build_feed(posts):
         f"{items}</channel></rss>\n")
 
 
-def build_sitemap(posts):
-    sm = (ROOT / "sitemap.xml").read_text()
-    sm = re.sub(r"<url><loc>https://holatap\.com\.mx/blog/[^<]*</loc>.*?</url>\n?", "", sm)
-    add = [f"<url><loc>{SITE}/blog/</loc><lastmod>{TODAY}</lastmod><priority>0.8</priority></url>"]
-    add += [f"<url><loc>{SITE}/blog/tema-{c}.html</loc><lastmod>{TODAY}</lastmod><priority>0.6</priority></url>" for c in CATS]
-    add += [f"<url><loc>{SITE}/blog/{p['slug']}.html</loc><lastmod>{p['date']}</lastmod><priority>0.6</priority></url>" for p in posts]
-    sm = sm.replace("</urlset>", "\n".join(add) + "\n</urlset>")
-    (ROOT / "sitemap.xml").write_text(sm)
-
-
 def main():
     posts = parse_posts()
     imgs_path = SRC / "images.json"
@@ -672,7 +662,8 @@ def main():
     for c in CATS:
         build_topic(c, posts, images)
     build_feed(posts)
-    build_sitemap(posts)
+    import sitemap
+    sitemap.main()
     words = sum(p["words"] for p in posts)
     print(f"{len(posts)} artículos · {words:,} palabras · promedio {words // max(1, len(posts))} · sin foto: "
           f"{[p['slug'] for p in posts if p['slug'] not in images]}")

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://holatap.com.mx/sitemap.xml
+Sitemap: https://www.holatap.com.mx/sitemap.xml
