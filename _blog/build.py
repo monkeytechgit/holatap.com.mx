@@ -344,8 +344,11 @@ def head(title, desc, canonical, image, og_type="article", extra_ld=None, prefix
 <link rel="canonical" href="{canonical}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" type="image/png" sizes="512x512" href="{prefix}assets/HolaTap-favicon-512.png">
-<link rel="apple-touch-icon" href="{prefix}assets/HolaTap-favicon-512.png">
+<link rel="icon" href="{prefix}favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="{prefix}assets/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{prefix}assets/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/apple-touch-icon.png">
+<link rel="manifest" href="{prefix}site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Blog HolaTap" href="{SITE}/blog/feed.xml">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="HolaTap">
