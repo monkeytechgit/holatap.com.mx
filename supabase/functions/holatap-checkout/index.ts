@@ -36,7 +36,7 @@ const supabase = createClient(
 
 type ProductId = 'pvc' | 'metal' | 'google';
 interface Tier { min: number; price: number; stripePriceId: string; label: string }
-interface Product { id: ProductId; name: string; stripeProductId: string; max: number; tiers: Tier[] }
+interface Product { id: ProductId; name: string; stripeProductId: string; max: number; compareAt: number; tiers: Tier[] }
 
 // El precio por pieza depende del TOTAL de piezas de ese producto en el pedido.
 // Tiers de mayor a menor cantidad mínima.
@@ -45,6 +45,7 @@ export const CATALOG: Record<ProductId, Product> = {
     id: 'pvc',
     name: 'Tarjeta de presentación digital NFC en PVC',
     stripeProductId: 'prod_VsmysJAB2s7UNb',
+    compareAt: 1149, // precio regular por pieza (se muestra tachado)
     max: 9, // 10 o más: cotización para equipos
     tiers: [
       { min: 5, price: 549, stripePriceId: 'price_1Ur1RDBJOaE1s33QTYXoF2Sc', label: '5_o_mas' },
@@ -56,6 +57,7 @@ export const CATALOG: Record<ProductId, Product> = {
     id: 'metal',
     name: 'Tarjeta de presentación digital NFC metálica',
     stripeProductId: 'prod_VsmzCYw51RVjcZ',
+    compareAt: 1599,
     max: 9,
     tiers: [
       { min: 5, price: 749, stripePriceId: 'price_1Ur1TqBJOaE1s33Qxpm6diHl', label: '5_o_mas' },
@@ -67,6 +69,7 @@ export const CATALOG: Record<ProductId, Product> = {
     id: 'google',
     name: 'Tarjeta NFC para reseñas de Google',
     stripeProductId: 'prod_Vsmz55tvVqvNPj',
+    compareAt: 899,
     max: 50, // más de 50: cotización
     tiers: [
       { min: 10, price: 200, stripePriceId: 'price_1Ur1UbBJOaE1s33QT8bJIf4j', label: '10_o_mas' },
@@ -266,6 +269,7 @@ Deno.serve(async (request) => {
       quantity: item.quantity,
       cards_count: item.quantity,
       unit_price: item.tier.price,
+      compare_at_unit_price: item.product.compareAt,
       line_total: item.lineTotal,
       // Las tarjetas de presentación de HolaTap siempre llevan la marca del cliente.
       design: item.product.id === 'google' ? null : 'custom',

@@ -25,6 +25,7 @@
       page: "tarjeta-nfc.html",
       img: "assets/producto1pvc.webp",
       quote: "Tarjeta digital NFC (PVC)",
+      compare: 1149, // precio regular por pieza
       max: 9,
       tiers: [
         [5, 549],
@@ -38,6 +39,7 @@
       page: "tarjeta-metalica.html",
       img: "assets/producto1metal.webp",
       quote: "Tarjeta NFC metálica",
+      compare: 1599,
       max: 9,
       tiers: [
         [5, 749],
@@ -51,6 +53,7 @@
       page: "tarjeta-resenas-google.html",
       img: "assets/google-nfc.webp",
       quote: "Tarjeta de reseñas de Google",
+      compare: 899,
       max: 50,
       tiers: [
         [10, 200],
@@ -183,6 +186,7 @@
     <div class="cart-body" data-cart-body></div>
     <div class="cart-foot" data-cart-foot>
       <div class="cart-row"><span>Subtotal</span><b data-cart-subtotal></b></div>
+      <div class="cart-row cart-save" data-cart-save-row><span>Ahorras</span><b data-cart-save></b></div>
       <div class="cart-row"><span>Envío</span><b>Gratis a todo México</b></div>
       <div class="cart-row cart-total"><span>Total</span><b data-cart-total></b></div>
       <p class="cart-notice" data-cart-notice role="alert" hidden></p>
@@ -227,7 +231,7 @@
           </div>
           ${next ? `<p class="cart-tip">Con ${next[0] - total} más pagas ${money(next[1])} por pieza</p>` : ""}
         </div>
-        <div class="cart-price"><b>${money(l.line)}</b><small>${money(l.unit)} c/u</small></div>
+        <div class="cart-price"><b>${money(l.line)}</b><small><s>${money(p.compare)}</s> ${money(l.unit)} c/u</small></div>
       </li>`;
   };
 
@@ -254,6 +258,9 @@
     body.innerHTML = `<ul class="cart-lines">${s.lines.map((l) => lineHtml(l, s)).join("")}</ul>`;
     $("[data-cart-subtotal]", drawer).textContent = money(s.total) + " MXN";
     $("[data-cart-total]", drawer).textContent = money(s.total) + " MXN";
+    const saved = s.lines.reduce((n, l) => n + (PRODUCTS[l.product].compare - l.unit) * l.qty, 0);
+    $("[data-cart-save]", drawer).textContent = "−" + money(saved) + " MXN";
+    $("[data-cart-save-row]", drawer).hidden = saved <= 0;
     const pay = $("[data-checkout]", drawer);
     if (s.over.length) {
       const id = s.over[0];
@@ -392,10 +399,11 @@
     const id = box.dataset.buy;
     const p = PRODUCTS[id];
     if (!p) return;
-    const qtyIn = $("[data-qty]", box);
+    const qtyIn = $("input[data-qty]", box);
     const priceEl = $("[data-price]", box);
     const noteEl = $("[data-price-note]", box);
     const totalEl = $("[data-total]", box);
+    const saveEl = $("[data-save]", box);
     const fileIn = $("[data-logo]", box);
     const fileName = $("[data-logo-name]", box);
     const reviewIn = $("[data-review]", box);
@@ -410,6 +418,7 @@
       const unit = unitPrice(id, Math.min(qty + inCart, p.max));
       priceEl.textContent = money(unit);
       noteEl.textContent = qty + inCart > 1 ? "MXN por pieza" : "MXN";
+      if (saveEl) saveEl.textContent = `Ahorra ${Math.round((1 - unit / p.compare) * 100)}%`;
       totalEl.textContent = money(unit * qty);
       // El escalón marcado es el que se cobra (lo del carrito también cuenta)
       const active = [...tiers].reverse().find((r) => Math.min(qty + inCart, p.max) >= Number(r.value));

@@ -576,6 +576,18 @@ $$("[data-quiz]").forEach((q) => {
   const done = $(".quote-done", dlg);
   const extra = $('[name="nota"]', form);
 
+  // 10 o más: solicitud de precio especial para equipos
+  const qtyField = $('[name="cantidad"]', form)?.closest("fieldset");
+  const teamNote = document.createElement("p");
+  teamNote.className = "quote-team";
+  teamNote.hidden = true;
+  teamNote.innerHTML = "<b>Precio especial para equipos.</b> Con 10 tarjetas o más te enviamos una propuesta con precio por volumen, diseño unificado y alta de todo tu equipo en la plataforma.";
+  if (qtyField) qtyField.after(teamNote);
+  const syncTeam = () => {
+    teamNote.hidden = $('[name="cantidad"]:checked', form)?.value !== "10 o más";
+  };
+  form.addEventListener("change", (e) => e.target.name === "cantidad" && syncTeam());
+
   const open = (product, note = "", qty) => {
     form.hidden = false;
     done.hidden = true;
@@ -588,6 +600,7 @@ $$("[data-quiz]").forEach((q) => {
       if (r) r.checked = true;
     }
     if (note) extra.value = note;
+    syncTeam();
     dlg.showModal();
     setTimeout(() => $('[name="nombre"]', form).focus(), 300);
   };
@@ -613,7 +626,9 @@ $$("[data-quiz]").forEach((q) => {
 
   const saveQuote = (f) => {
     const clean = (v) => (v || "").trim() || null;
+    const team = f.cantidad === "10 o más";
     const message = [
+      team ? "SOLICITUD DE PRECIO ESPECIAL PARA EQUIPO (10 o más tarjetas)" : null,
       clean(f.nota),
       `Producto: ${f.producto}`,
       `Cantidad elegida: ${f.cantidad}`,
@@ -645,7 +660,9 @@ $$("[data-quiz]").forEach((q) => {
     const f = Object.fromEntries(new FormData(form));
     const saved = saveQuote(f);
     const msg = [
-      "Hola HolaTap, quiero una cotización.",
+      f.cantidad === "10 o más"
+        ? "Hola HolaTap, quiero precio especial para mi equipo (10 o más tarjetas)."
+        : "Hola HolaTap, quiero una cotización.",
       "",
       `Producto: ${f.producto}`,
       `Cantidad: ${f.cantidad}`,
