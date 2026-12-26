@@ -9,6 +9,25 @@
   const CART_KEY = "holatapCart";
   const PENDING_KEY = "holatapPendingOrder";
   const MAX_FILE = 10 * 1024 * 1024;
+  // Formatos que acepta la cubeta order-files de Supabase. El tipo se decide por la
+  // extensión (los navegadores a veces lo mandan vacío o distinto, p. ej. en .ai).
+  const FILE_TYPES = {
+    png: "image/png",
+    jpg: "image/jpeg",
+    jpeg: "image/jpeg",
+    webp: "image/webp",
+    gif: "image/gif",
+    svg: "image/svg+xml",
+    pdf: "application/pdf",
+    ai: "application/postscript",
+    eps: "application/postscript",
+  };
+  const fileType = (name) => FILE_TYPES[String(name || "").split(".").pop().toLowerCase()] || null;
+  const fileProblem = (f) =>
+    !f ? null
+    : !fileType(f.name) ? "Ese formato no lo podemos recibir. Usa PNG, JPG, SVG, PDF, AI o EPS (o envíalo después del pago)."
+    : f.size > MAX_FILE ? "Ese archivo pesa más de 10 MB. Elige uno más ligero o envíalo después."
+    : null;
   let busy = false; // pago en preparación
 
   // Raíz del sitio (funciona igual en / y en /blog/)
@@ -306,6 +325,10 @@
   });
   // Otro tab cambió el carrito
   window.addEventListener("storage", (e) => e.key === CART_KEY && render());
+  // Página precargada o restaurada desde el historial: el carrito pudo cambiar mientras tanto.
+  const resync = () => window.dispatchEvent(new StorageEvent("storage", { key: CART_KEY }));
+  document.addEventListener("prerenderingchange", resync);
+  window.addEventListener("pageshow", (e) => e.persisted && resync());
 
   /* ---------- Pago ---------- */
   const utm = () => {
@@ -347,7 +370,7 @@
         items: items.map((i, n) => ({
           product: i.product,
           qty: i.qty,
-          file: files[n] ? { name: i.logo.name, size: files[n].size, type: files[n].type || "application/octet-stream" } : null,
+          file: files[n] && fileType(i.logo.name) ? { name: i.logo.name, size: files[n].size, type: fileType(i.logo.name) } : null,
           reviewLink: i.reviewLink || null,
           notes: i.notes || null,
         })),
@@ -367,14 +390,20 @@
           out.uploads.map(async (u) => {
             const f = files[u.position - 1];
             if (!f) return;
-            try {
-              await fetch(u.signedUrl, {
-                method: "PUT",
-                headers: { "Content-Type": f.type || "application/octet-stream", "x-upsert": "true" },
-                body: f,
-              });
-            } catch {
-              /* si falla, el pedido queda con logo pendiente y te lo pedimos */
+            const type = fileType(items[u.position - 1].logo.name);
+            // Hasta 3 intentos; si aun así falla, el pedido queda con "logo pendiente"
+            // (el webhook lo revisa) y se lo pedimos al cliente.
+            for (let attempt = 0; attempt < 3; attempt++) {
+              try {
+                const r = await fetch(u.signedUrl, {
+                  method: "PUT",
+                  headers: { "Content-Type": type, "x-upsert": "true" },
+                  body: f,
+                });
+                if (r.ok) return;
+                if (r.status < 500 && r.status !== 408 && r.status !== 429) return;
+              } catch {}
+              await new Promise((ok) => setTimeout(ok, 700 * (attempt + 1)));
             }
           })
         );
@@ -444,9 +473,11 @@
     if (fileIn) {
       fileIn.addEventListener("change", () => {
         const f = fileIn.files[0];
-        if (f && f.size > MAX_FILE) {
+        const problem = fileProblem(f);
+        if (problem) {
           fileIn.value = "";
-          fileName.textContent = "Ese archivo pesa más de 10 MB. Elige uno más ligero o envíalo después.";
+          fileName.textContent = problem;
+          box.classList.remove("has-logo");
           return;
         }
         fileName.textContent = f ? `Listo: ${f.name}` : "";
@@ -498,7 +529,7 @@
       const file = $('[name="cfg-logo"]', cfg)?.files[0] || null;
       const notes = typeof cfg.describe === "function" ? cfg.describe().replace(/\s*\(lo envío por este medio\)/, "") : "";
       btn.disabled = true;
-      await add({ product, qty: 1, file: file && file.size <= MAX_FILE ? file : null, notes });
+      await add({ product, qty: 1, file: file && !fileProblem(file) ? file : null, notes });
       btn.disabled = false;
       openCart();
     });

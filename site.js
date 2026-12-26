@@ -23,6 +23,43 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 document.documentElement.classList.remove("no-js");
 
+/* ---------- Navegación instantánea ----------
+   Al pasar el cursor (o tocar) un enlace del sitio, el navegador prepara la página
+   en segundo plano; al hacer clic aparece al instante. Las animaciones de esa página
+   esperan a que el visitante llegue. */
+if (document.prerendering) {
+  document.documentElement.classList.add("prerendering");
+  document.addEventListener(
+    "prerenderingchange",
+    () => document.documentElement.classList.remove("prerendering"),
+    { once: true },
+  );
+}
+if (HTMLScriptElement.supports?.("speculationrules") && location.protocol.startsWith("http")) {
+  const rules = document.createElement("script");
+  rules.type = "speculationrules";
+  rules.textContent = JSON.stringify({
+    prerender: [
+      {
+        where: {
+          and: [
+            { href_matches: "/*" },
+            { not: { href_matches: "/*compra-exitosa*" } },
+            { not: { href_matches: "/*\\?*" } },
+            { not: { selector_matches: "[target], [download], [data-no-prerender]" } },
+          ],
+        },
+        eagerness: "moderate",
+      },
+    ],
+  });
+  document.head.append(rules);
+}
+const whenVisible = (fn) =>
+  document.prerendering
+    ? document.addEventListener("prerenderingchange", fn, { once: true })
+    : fn();
+
 /* ---------- Header: estado, ocultar al bajar, progreso ---------- */
 (() => {
   const header = $(".site-header");
@@ -121,8 +158,10 @@ const io = new IntersectionObserver(
   },
   { rootMargin: "0px 0px -12% 0px" },
 );
-$$("[data-reveal], .split, .reveal-group, .timeline, .dash, .versus").forEach((el) =>
-  io.observe(el),
+whenVisible(() =>
+  $$("[data-reveal], .split, .reveal-group, .timeline, .dash, .versus").forEach((el) =>
+    io.observe(el),
+  ),
 );
 $$("[data-stagger]").forEach((g) =>
   [...g.children].forEach((c, k) => c.style.setProperty("--k", k)),
@@ -154,7 +193,7 @@ const countIO = new IntersectionObserver((entries) =>
     countIO.unobserve(en.target);
   }),
 );
-$$("[data-count]").forEach((el) => countIO.observe(el));
+whenVisible(() => $$("[data-count]").forEach((el) => countIO.observe(el)));
 
 /* ---------- La escena del toque (hero) ---------- */
 $$(".stage[data-tap]").forEach((stage) => {
@@ -244,13 +283,14 @@ $$(".stage[data-tap]").forEach((stage) => {
   }
 
   let inView = false;
-  new IntersectionObserver(([e]) => {
+  const stageIO = new IntersectionObserver(([e]) => {
     inView = e.isIntersecting;
     if (inView && !busy && !stage.dataset.started) {
       stage.dataset.started = 1;
       loopTimer = setTimeout(play, 1400);
     }
-  }, { threshold: 0.4 }).observe(stage);
+  }, { threshold: 0.4 });
+  whenVisible(() => stageIO.observe(stage));
 
   addEventListener("resize", target);
 
@@ -510,7 +550,14 @@ if (vines.length) {
       v._leaves.forEach((l) => l.classList.toggle("on", prog >= Number(l.dataset.at)));
     });
   };
-  addEventListener("scroll", () => requestAnimationFrame(draw), { passive: true });
+  let vTick = false;
+  addEventListener(
+    "scroll",
+    () => {
+      if (!vTick) (vTick = true), requestAnimationFrame(() => (draw(), (vTick = false)));
+    },
+    { passive: true },
+  );
   draw();
 }
 
