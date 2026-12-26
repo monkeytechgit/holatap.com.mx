@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.holatap.com.mx/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto1pvc.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto1metal.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/google-nfc.webp</image:loc></image:image>
@@ -14,14 +14,14 @@
   </url>
   <url>
     <loc>https://www.holatap.com.mx/catalogo.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto1pvc.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto1metal.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/google-nfc.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.holatap.com.mx/tarjeta-nfc.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto1pvc.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/tumarcapvc.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto3pvc.webp</image:loc></image:image>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://www.holatap.com.mx/tarjeta-metalica.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto1metal.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/tumarcametal.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/pvc-metal.webp</image:loc></image:image>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://www.holatap.com.mx/tarjeta-resenas-google.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image><image:loc>https://www.holatap.com.mx/assets/google-nfc.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto1pvc.webp</image:loc></image:image>
     <image:image><image:loc>https://www.holatap.com.mx/assets/producto1metal.webp</image:loc></image:image>

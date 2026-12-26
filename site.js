@@ -9,6 +9,14 @@ const CONFIG = {
   email: "",
 };
 
+/* Base de datos de cotizaciones (Supabase compartido con TapLoop).
+   Cada solicitud se guarda en quote_requests con platform = "holatap".
+   La llave es la pública (publishable): solo permite INSERTAR cotizaciones, no leerlas. */
+const DB = {
+  url: "https://ejhkjyofrazyxtxkohfo.supabase.co",
+  key: "sb_publishable_ribBhkoG7aMUFCYPdTz31A_771e34uJ",
+};
+
 const $ = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -595,9 +603,47 @@ $$("[data-quiz]").forEach((q) => {
   $(".close", dlg).addEventListener("click", () => dlg.close());
   dlg.addEventListener("click", (e) => e.target === dlg && dlg.close());
 
+  // Valores que entiende quote_requests (los mismos que usa TapLoop)
+  const SOLUTION = {
+    "Tarjeta digital NFC (PVC)": "pvc",
+    "Tarjeta NFC metálica": "metalica",
+    "Tarjeta de reseñas de Google": "google",
+  };
+  const QTY = { 1: 1, "2 a 4": 2, "5 a 9": 5, "10 o más": 10 };
+
+  const saveQuote = (f) => {
+    const clean = (v) => (v || "").trim() || null;
+    const message = [
+      clean(f.nota),
+      `Producto: ${f.producto}`,
+      `Cantidad elegida: ${f.cantidad}`,
+      `Página: ${location.pathname}`,
+    ]
+      .filter(Boolean)
+      .join("\n");
+    // WhatsApp abre en otra pestaña y mailto: no descarga la página: el envío termina solo
+    return fetch(`${DB.url}/rest/v1/quote_requests`, {
+      method: "POST",
+      headers: { apikey: DB.key, "Content-Type": "application/json", Prefer: "return=minimal" },
+      body: JSON.stringify({
+        platform: "holatap",
+        solution_type: SOLUTION[f.producto] || f.producto,
+        approximate_quantity: QTY[f.cantidad] || parseInt(f.cantidad, 10) || 1,
+        full_name: f.nombre.trim(),
+        company: clean(f.empresa),
+        phone: clean(f.telefono),
+        email: f.correo.trim(),
+        message,
+      }),
+    })
+      .then((r) => r.ok)
+      .catch(() => false);
+  };
+
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(form));
+    const saved = saveQuote(f);
     const msg = [
       "Hola HolaTap, quiero una cotización.",
       "",
@@ -633,10 +679,25 @@ $$("[data-quiz]").forEach((q) => {
       copy.hidden = true;
       location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Cotización HolaTap · " + f.producto)}&body=${encodeURIComponent(msg)}`;
     } else {
-      title.textContent = "Tu solicitud está lista";
-      p.textContent = "Cópiala y envíala por el canal que prefieras.";
-      ta.hidden = false;
-      copy.hidden = false;
+      // Sin WhatsApp ni correo configurados: la base de datos es el canal
+      title.textContent = "Enviando tu solicitud…";
+      p.textContent = "";
+      ta.hidden = true;
+      copy.hidden = true;
+      $(".again", done).hidden = true;
+      const ok = await saved;
+      $(".again", done).hidden = false;
+      if (ok) {
+        title.textContent = "¡Recibimos tu solicitud!";
+        p.textContent = `Te contactamos pronto al ${f.telefono.trim()} o a ${f.correo.trim()} con tu cotización.`;
+        ta.hidden = true;
+        copy.hidden = true;
+      } else {
+        title.textContent = "No pudimos enviarla";
+        p.textContent = "Revisa tu conexión e inténtalo de nuevo, o copia tu solicitud y envíanosla por el canal que prefieras.";
+        ta.hidden = false;
+        copy.hidden = false;
+      }
     }
   });
   $(".copy", done).addEventListener("click", async (e) => {

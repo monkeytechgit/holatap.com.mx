@@ -365,6 +365,7 @@ def head(title, desc, canonical, image, og_type="article", extra_ld=None, prefix
 <link rel="stylesheet" href="{prefix}style.css">
 <link rel="stylesheet" href="{prefix}blog.css">
 <script defer src="{prefix}site.js"></script>
+<script defer src="{prefix}tienda.js"></script>
 <script defer src="{prefix}blog.js"></script>
 <script type="application/ld+json">{ld}</script>
 </head>

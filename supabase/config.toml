@@ -1,0 +1,11 @@
+# HolaTap usa el mismo proyecto de Supabase que TapLoop (quote_requests, orders…).
+# Cada renglón de HolaTap lleva platform = 'holatap'.
+project_id = "ejhkjyofrazyxtxkohfo"
+
+# Stripe no envía un JWT de Supabase: la seguridad la da la firma del webhook.
+[functions.holatap-stripe-webhook]
+verify_jwt = false
+
+# Tienda: la llave publicable del sitio no es un JWT; la función valida todo lo que recibe.
+[functions.holatap-checkout]
+verify_jwt = false
