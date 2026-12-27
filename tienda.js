@@ -45,7 +45,7 @@
       img: "assets/producto1pvc.webp",
       quote: "Tarjeta digital NFC (PVC)",
       compare: 1149, // precio regular por pieza
-      max: 9,
+      max: 999, // tope técnico por pedido; equipos grandes también pueden cotizar
       tiers: [
         [5, 549],
         [2, 649],
@@ -59,7 +59,7 @@
       img: "assets/producto1metal.webp",
       quote: "Tarjeta NFC metálica",
       compare: 1599,
-      max: 9,
+      max: 999, // tope técnico por pedido; equipos grandes también pueden cotizar
       tiers: [
         [5, 749],
         [2, 849],
@@ -73,7 +73,7 @@
       img: "assets/google-nfc.webp",
       quote: "Tarjeta de reseñas de Google",
       compare: 899,
-      max: 50,
+      max: 999,
       tiers: [
         [10, 200],
         [5, 260],

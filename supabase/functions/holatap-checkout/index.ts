@@ -46,7 +46,7 @@ export const CATALOG: Record<ProductId, Product> = {
     name: 'Tarjeta de presentación digital NFC en PVC',
     stripeProductId: 'prod_VsmysJAB2s7UNb',
     compareAt: 1149, // precio regular por pieza (se muestra tachado)
-    max: 9, // 10 o más: cotización para equipos
+    max: 999, // tope técnico por pedido; equipos grandes también pueden pedir cotización
     tiers: [
       { min: 5, price: 549, stripePriceId: 'price_1Ur1RDBJOaE1s33QTYXoF2Sc', label: '5_o_mas' },
       { min: 2, price: 649, stripePriceId: 'price_1Ur1RDBJOaE1s33QnWatkPVK', label: '2_a_4' },
@@ -58,7 +58,7 @@ export const CATALOG: Record<ProductId, Product> = {
     name: 'Tarjeta de presentación digital NFC metálica',
     stripeProductId: 'prod_VsmzCYw51RVjcZ',
     compareAt: 1599,
-    max: 9,
+    max: 999,
     tiers: [
       { min: 5, price: 749, stripePriceId: 'price_1Ur1TqBJOaE1s33Qxpm6diHl', label: '5_o_mas' },
       { min: 2, price: 849, stripePriceId: 'price_1Ur1TqBJOaE1s33QBiXFn4U1', label: '2_a_4' },
@@ -70,7 +70,7 @@ export const CATALOG: Record<ProductId, Product> = {
     name: 'Tarjeta NFC para reseñas de Google',
     stripeProductId: 'prod_Vsmz55tvVqvNPj',
     compareAt: 899,
-    max: 50, // más de 50: cotización
+    max: 999,
     tiers: [
       { min: 10, price: 200, stripePriceId: 'price_1Ur1UbBJOaE1s33QT8bJIf4j', label: '10_o_mas' },
       { min: 5, price: 260, stripePriceId: 'price_1Ur1UbBJOaE1s33QIi9w15Ua', label: '5_a_9' },
