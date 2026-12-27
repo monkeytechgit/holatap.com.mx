@@ -3603,9 +3603,15 @@ dialog.quote::backdrop {
   cursor: default;
 }
 .stepper input {
-  width: 46px;
+  flex: none;
+  width: 50px;
+  min-width: 0;
   height: 44px;
+  margin: 0;
+  padding: 0;
   border: 0;
+  border-radius: 0;
+  font-variant-numeric: tabular-nums;
   text-align: center;
   font-size: 17px;
   font-weight: 750;
@@ -3623,7 +3629,7 @@ dialog.quote::backdrop {
   font-size: 18px;
 }
 .stepper.sm input {
-  width: 34px;
+  width: 40px;
   height: 34px;
   font-size: 15px;
 }
