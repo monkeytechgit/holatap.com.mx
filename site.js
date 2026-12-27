@@ -17,6 +17,14 @@ const DB = {
   key: "sb_publishable_ribBhkoG7aMUFCYPdTz31A_771e34uJ",
 };
 
+/* Aviso por correo de cada cotización (EmailJS). La public key es pública por diseño:
+   en el panel de EmailJS limita los dominios permitidos a www.holatap.com.mx. */
+const EMAILJS = {
+  service: "service_gshjpyg",
+  template: "template_y4y0gl8",
+  publicKey: "5vTFdcXJ0G3y7ZaPs",
+};
+
 const $ = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -702,10 +710,48 @@ $$("[data-quiz]").forEach((q) => {
       .catch(() => false);
   };
 
+  // Correo al equipo con la misma solicitud (plantilla de EmailJS)
+  const emailQuote = (f) => {
+    const team = f.cantidad === "10 o más";
+    const descripcion = [
+      team ? "SOLICITUD DE PRECIO ESPECIAL PARA EQUIPO (10 o más tarjetas)." : null,
+      (f.nota || "").trim() || "Sin comentarios adicionales.",
+      `Enviada desde: ${location.href.split("#")[0]}`,
+    ]
+      .filter(Boolean)
+      .join(" · ");
+    return fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        service_id: EMAILJS.service,
+        template_id: EMAILJS.template,
+        user_id: EMAILJS.publicKey,
+        template_params: {
+          title: `HolaTap · ${team ? "Precio especial para equipo" : "Nueva solicitud de cotización"} · ${f.producto}`,
+          nombre: f.nombre.trim(),
+          empresa: (f.empresa || "").trim() || "Sin empresa",
+          correo: f.correo.trim(),
+          telefono: f.telefono.trim(),
+          producto: f.producto,
+          cantidad: f.cantidad,
+          entrega: "No especificada",
+          descripcion,
+          reply_to: f.correo.trim(),
+        },
+      }),
+    })
+      .then((r) => r.ok)
+      .catch(() => false);
+  };
+
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const f = Object.fromEntries(new FormData(form));
-    const saved = saveQuote(f);
+    const db = saveQuote(f);
+    const mail = emailQuote(f);
+    // Basta con que llegue por uno de los dos canales
+    const saved = Promise.all([db, mail]).then(([a, b]) => a || b);
     const msg = [
       f.cantidad === "10 o más"
         ? "Hola HolaTap, quiero precio especial para mi equipo (10 o más tarjetas)."
